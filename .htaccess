@@ -1,0 +1,98 @@
+# FRIDRICK CYBER TECH - Hostinger (Apache / LiteSpeed). Canonical host: https://fridrickcybertech.com/
+# If a WordPress .htaccess already exists in public_html, MERGE these rules into it; do not overwrite it.
+
+Options -Indexes -MultiViews
+ServerSignature Off
+DirectoryIndex index.html
+ErrorDocument 400 /404.html
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# ---- HTTPS + single canonical host --------------------------------------------------------
+RewriteCond %{HTTPS} !=on [NC]
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://fridrickcybertech.com%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.fridrickcybertech\.com$ [NC]
+RewriteRule ^ https://fridrickcybertech.com%{REQUEST_URI} [L,R=301]
+
+# ---- Only safe HTTP methods (blocks TRACE/TRACK/PUT/DELETE/CONNECT etc.) ------------------
+RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|POST|OPTIONS)$ [NC]
+RewriteRule ^ - [F,L]
+
+# ---- Hide internal / source files if they are ever uploaded by mistake ---------------------
+RewriteRule ^(\.git|\.claude|memory|qa|tools)(/|$) - [F,L]
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule \.(md|ps1|py|sh|bak|old|orig|log|sql|env|ini|yml|yaml|lock|map|psd|zip|tar|gz|7z)$ - [F,L,NC]
+RewriteRule ^(pages|seo-data)\.json$ - [F,L,NC]
+
+# ---- Crude injection / traversal probes in URL or query string (SQLi, XSS, LFI, RFI) -------
+RewriteCond %{QUERY_STRING} (\<|%3C)\s*script [NC,OR]
+RewriteCond %{QUERY_STRING} (javascript|vbscript):  [NC,OR]
+RewriteCond %{QUERY_STRING} (onerror|onload|onmouseover)\s*= [NC,OR]
+RewriteCond %{QUERY_STRING} (union(\s|%20|\+)+(all(\s|%20|\+)+)?select|select(\s|%20|\+)+.+from|insert(\s|%20|\+)+into|drop(\s|%20|\+)+table|information_schema|sleep\(|benchmark\() [NC,OR]
+RewriteCond %{QUERY_STRING} (\.\./|%2e%2e|%252e) [NC,OR]
+RewriteCond %{QUERY_STRING} (etc/passwd|boot\.ini|proc/self|php://|data://|expect://|file://) [NC,OR]
+RewriteCond %{QUERY_STRING} (base64_encode|eval\(|\$\{jndi:) [NC,OR]
+RewriteCond %{QUERY_STRING} (GLOBALS|_REQUEST|_SERVER)(=|\[|%5B) [NC]
+RewriteRule ^ - [F,L]
+RewriteCond %{REQUEST_URI} (\.\./|%2e%2e|%00|\\x00) [NC]
+RewriteRule ^ - [F,L]
+
+# ---- Known attack tools, scrapers and empty user agents -------------------------------------
+# (search engines and AI answer engines are NOT blocked - see robots.txt)
+RewriteCond %{HTTP_USER_AGENT} (sqlmap|nikto|nmap|masscan|acunetix|nessus|openvas|w3af|havij|wpscan|dirbuster|gobuster|ffuf|wfuzz|hydra|zgrab|nuclei|burpcollaborator|metasploit|jaeles|commix|python-requests/2\.[0-9]+\.[0-9]+$|libwww-perl|curl/7\.[0-4]|Go-http-client/1\.1$) [NC,OR]
+RewriteCond %{HTTP_USER_AGENT} ^$
+RewriteRule ^ - [F,L]
+
+# ---- Hot-link protection for PDFs and downloads ---------------------------------------------
+RewriteCond %{REQUEST_URI} ^/assets/downloads/ [NC]
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^https://(www\.)?fridrickcybertech\.com/ [NC]
+RewriteRule ^ - [F,L]
+</IfModule>
+
+# ---- Request limits (large bodies are a DoS vector; the site has no uploads) ----------------
+LimitRequestBody 1048576
+
+# ---- Security headers -------------------------------------------------------------------------
+# Per-page script allow-list (SHA-256 hashes) is in each page's CSP <meta>; this header adds the
+# directives a <meta> CSP cannot enforce and is combined with it (the stricter result applies).
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self' https:; upgrade-insecure-requests"
+  Header always set X-Frame-Options "DENY"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set Permissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-site"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  Header always set X-Robots-Tag "index, follow"
+  Header always unset X-Powered-By
+  Header always unset Server
+  # Downloads: never let the browser sniff or render them in-site context
+  <FilesMatch "\.(pdf|csv)$">
+    Header always set Content-Disposition "attachment"
+    Header always set Content-Security-Policy "default-src 'none'; sandbox"
+  </FilesMatch>
+  # security.txt must be readable cross-origin by scanners
+  <FilesMatch "^security\.txt$">
+    Header always set Content-Type "text/plain; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+
+# ---- Compression and caching ------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/ld+json image/svg+xml text/plain application/xml
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>

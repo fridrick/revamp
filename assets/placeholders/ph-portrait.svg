@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 640" width="520" height="640" role="img" aria-label="Portrait placeholder in a glass frame">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07131c"/><stop offset=".6" stop-color="#0b2029"/><stop offset="1" stop-color="#04090f"/></linearGradient>
+<radialGradient id="g1" cx=".5" cy=".38" r=".55"><stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".15" cy=".95" r=".6"><stop offset="0" stop-color="#00D929" stop-opacity=".3"/><stop offset="1" stop-color="#00D929" stop-opacity="0"/></radialGradient>
+<linearGradient id="fig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9f6ff" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".07"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#00D929"/></linearGradient>
+</defs>
+<rect width="520" height="640" fill="url(#bg)"/><rect width="520" height="640" fill="url(#g1)"/><rect width="520" height="640" fill="url(#g2)"/>
+<circle cx="260" cy="250" r="190" fill="none" stroke="url(#ln)" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="3 9"/>
+<circle cx="260" cy="250" r="150" fill="none" stroke="#fff" stroke-opacity=".1"/>
+<g fill="url(#fig)" stroke="#bff7ff" stroke-opacity=".55" stroke-width="1.4"><circle cx="260" cy="228" r="76"/><path d="M96 600c0-110 76-176 164-176s164 66 164 176z"/></g>
+<rect x="36" y="470" width="448" height="134" rx="20" fill="url(#gl)" stroke="#fff" stroke-opacity=".22"/>
+<rect x="64" y="500" width="150" height="10" rx="5" fill="url(#ln)"/><rect x="64" y="526" width="250" height="7" rx="3.5" fill="#fff" fill-opacity=".28"/><rect x="64" y="546" width="190" height="7" rx="3.5" fill="#fff" fill-opacity=".16"/>
+<polygon points="410,60 462,48 486,92 436,108" fill="#22d3ee" fill-opacity=".16" stroke="#bff7ff" stroke-opacity=".7"/>
+<rect x="38" y="120" width="46" height="46" rx="9" transform="rotate(-14 61 143)" fill="#22d3ee" fill-opacity=".14" stroke="#bff7ff" stroke-opacity=".6"/>
+</svg>

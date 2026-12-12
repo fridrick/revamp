@@ -1,0 +1,168 @@
+# .gitignore - FRIDRICK CYBER TECH static site (FCT-Multipage)
+# Patterns are not anchored, so they also work if the repository root is the parent folder.
+#
+# KEEP in the repo (do NOT ignore): all *.html, assets/ (incl. downloads/*.pdf, *.csv,
+# site.css source and site.min.css), industries/, tools/, pages.json, sitemap.xml, robots.txt,
+# llms.txt, site.webmanifest, .htaccess, .well-known/, and the project docs (*.md).
+
+# ---------------------------------------------------------------- secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.ppk
+.htpasswd
+wp-config.php
+credentials.json
+secrets.*
+service-account*.json
+*.token
+auth.json
+.npmrc
+.netrc
+ftp-config.json
+sftp-config.json
+.ftpconfig
+.ftppass
+
+# ---------------------------------------------------------------- Claude / AI assistant local files
+.claude/
+CLAUDE.local.md
+memory/
+.cursor/
+.aider*
+.continue/
+.copilot/
+
+# ---------------------------------------------------------------- operating-system junk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------------------------------------------------------------- editors and IDEs
+.vscode/
+.idea/
+.history/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.suo
+*.user
+
+# ---------------------------------------------------------------- logs, temp and scratch files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+tmp/
+temp/
+scratch/
+scratchpad/
+*.tmp
+*.temp
+*.cache
+# throw-away test harness files (for example the local contrast scanner and framed mobile tests)
+__*.html
+__*.js
+__*.css
+
+# ---------------------------------------------------------------- backups, copies and archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*_old.*
+*_backup.*
+* - Copy.*
+* - Copy (*).*
+*-copy.*
+archieve/
+archive/
+Revamp/
+
+# ---------------------------------------------------------------- dependencies, build and test output
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnpm-store/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+.playwright/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ---------------------------------------------------------------- QA screenshots and generated images
+qa/screenshots/
+qa/*.jpg
+qa/*.jpeg
+qa/*.png
+qa/*.webp
+*.gif.tmp
+
+# ---------------------------------------------------------------- design sources (keep these outside the repo)
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd
+*.afdesign
+*.indd
+*.eps
+*.blend
+*.mp4.tmp
+*.mov
+*.wav
+
+# ---------------------------------------------------------------- local helper scripts
+# security-stamp / seo-stamp are generators and stay in tools/. Ignore only ad-hoc copies.
+serve.ps1
+expand.ps1
+index_kw.ps1
+dial_patch.ps1
+menu.ps1
+dedupe.ps1
+d2.ps1
+
+# ---------------------------------------------------------------- optional: internal documents
+# Uncomment these if the repository is (or will become) public, so internal notes, QA reports
+# and handover files are not published.
+#qa/
+#CHANGES_NEEDING_APPROVAL.md
+#PLACEHOLDERS.md
+#LAUNCH_CHECKLIST.md
+#README_FORMS.md
+#HOSTINGER_UPLOAD_INSTRUCTIONS.md
+#CLAUDE.md

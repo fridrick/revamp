@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Abstract award stage placeholder">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06101a"/><stop offset=".6" stop-color="#0a1d27"/><stop offset="1" stop-color="#04090f"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ff3ff" stop-opacity=".5"/><stop offset="1" stop-color="#9ff3ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9fbff" stop-opacity=".85"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".2"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<radialGradient id="g2" cx=".5" cy="1" r=".7"><stop offset="0" stop-color="#00D929" stop-opacity=".35"/><stop offset="1" stop-color="#00D929" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="520" fill="url(#bg)"/><rect width="800" height="520" fill="url(#g2)"/>
+<polygon points="340,0 460,0 620,430 180,430" fill="url(#beam)"/>
+<g opacity=".7"><ellipse cx="400" cy="430" rx="230" ry="30" fill="#22d3ee" fill-opacity=".18" stroke="#bff7ff" stroke-opacity=".5"/><ellipse cx="400" cy="420" rx="170" ry="20" fill="#fff" fill-opacity=".06" stroke="#bff7ff" stroke-opacity=".4"/></g>
+<g fill="url(#tr)" stroke="#e6fdff" stroke-opacity=".8" stroke-width="1.6" stroke-linejoin="round"><path d="M340 140h120v62c0 36-26 62-60 66-34-4-60-30-60-66z"/><path d="M340 160c-34 0-46 8-46 28 0 20 18 36 50 38M460 160c34 0 46 8 46 28 0 20-18 36-50 38" fill="none"/><path d="M392 268h16v50h-16z"/><path d="M356 318h88l8 24h-104z"/></g>
+<path d="M376 176l8 18 20-2-14 14 6 20-20-10-18 10 6-20-14-14 20 2z" fill="#00D929" fill-opacity=".85" transform="translate(16 -8) scale(.82)"/>
+<g stroke="#bff7ff" stroke-opacity=".7"><polygon points="90,110 140,96 166,136 116,154" fill="#22d3ee" fill-opacity=".14"/><polygon points="650,300 698,288 722,330 674,346" fill="#22d3ee" fill-opacity=".14"/></g>
+<rect x="60" y="360" width="190" height="90" rx="14" fill="url(#gl)" stroke="#fff" stroke-opacity=".2"/><rect x="82" y="384" width="100" height="8" rx="4" fill="#fff" fill-opacity=".35"/><rect x="82" y="404" width="140" height="6" rx="3" fill="#fff" fill-opacity=".16"/><rect x="82" y="420" width="90" height="6" rx="3" fill="#fff" fill-opacity=".16"/>
+</svg>

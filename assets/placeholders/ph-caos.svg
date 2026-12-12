@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Illustrative mock-up of a CAOS-style risk decision dashboard">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06101a"/><stop offset=".6" stop-color="#0a1d27"/><stop offset="1" stop-color="#04090f"/></linearGradient>
+<radialGradient id="g1" cx=".8" cy=".1" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".1" cy="1" r=".6"><stop offset="0" stop-color="#00D929" stop-opacity=".26"/><stop offset="1" stop-color="#00D929" stop-opacity="0"/></radialGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#00D929"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#bg)"/><rect width="1600" height="1000" fill="url(#g1)"/><rect width="1600" height="1000" fill="url(#g2)"/>
+<rect x="40" y="40" width="250" height="920" rx="24" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/>
+<rect x="72" y="76" width="140" height="16" rx="8" fill="url(#ln)"/>
+<g fill="#fff" fill-opacity=".14"><rect x="72" y="150" width="186" height="46" rx="12" fill="#22d3ee" fill-opacity=".22" stroke="#22d3ee" stroke-opacity=".6"/><rect x="72" y="212" width="186" height="46" rx="12"/><rect x="72" y="274" width="186" height="46" rx="12"/><rect x="72" y="336" width="186" height="46" rx="12"/><rect x="72" y="398" width="186" height="46" rx="12"/></g>
+<g fill="#fff" fill-opacity=".5"><rect x="108" y="168" width="100" height="10" rx="5"/><rect x="108" y="230" width="84" height="10" rx="5"/><rect x="108" y="292" width="110" height="10" rx="5"/><rect x="108" y="354" width="70" height="10" rx="5"/><rect x="108" y="416" width="94" height="10" rx="5"/></g>
+<g transform="translate(330 40)">
+<rect width="1230" height="120" rx="24" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/>
+<rect x="36" y="34" width="300" height="16" rx="8" fill="#fff" fill-opacity=".5"/><rect x="36" y="64" width="460" height="10" rx="5" fill="#fff" fill-opacity=".2"/>
+<rect x="1000" y="36" width="190" height="48" rx="24" fill="#00D929" fill-opacity=".18" stroke="#00D929" stroke-opacity=".8"/><rect x="1040" y="55" width="110" height="10" rx="5" fill="#d8ffe3"/></g>
+<g transform="translate(330 190)">
+<rect width="390" height="200" rx="22" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/><rect x="30" y="30" width="150" height="10" rx="5" fill="#fff" fill-opacity=".35"/><rect x="30" y="76" width="230" height="46" rx="10" fill="url(#ln)"/><rect x="30" y="140" width="180" height="10" rx="5" fill="#fff" fill-opacity=".2"/></g>
+<g transform="translate(750 190)"><rect width="390" height="200" rx="22" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/><rect x="30" y="30" width="150" height="10" rx="5" fill="#fff" fill-opacity=".35"/><rect x="30" y="76" width="190" height="46" rx="10" fill="#22d3ee" fill-opacity=".8"/><rect x="30" y="140" width="150" height="10" rx="5" fill="#fff" fill-opacity=".2"/></g>
+<g transform="translate(1170 190)"><rect width="390" height="200" rx="22" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/><rect x="30" y="30" width="150" height="10" rx="5" fill="#fff" fill-opacity=".35"/><circle cx="110" cy="126" r="46" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="14"/><circle cx="110" cy="126" r="46" fill="none" stroke="#00D929" stroke-width="14" stroke-dasharray="190 100" stroke-linecap="round" transform="rotate(-90 110 126)"/><rect x="190" y="100" width="150" height="10" rx="5" fill="#fff" fill-opacity=".3"/><rect x="190" y="130" width="110" height="10" rx="5" fill="#fff" fill-opacity=".18"/></g>
+<g transform="translate(330 420)"><rect width="760" height="540" rx="24" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/><rect x="36" y="34" width="260" height="12" rx="6" fill="#fff" fill-opacity=".4"/>
+<g stroke="#fff" stroke-opacity=".1"><path d="M36 120h688M36 220h688M36 320h688M36 420h688"/></g>
+<path d="M36 430C150 420 190 380 260 300S400 170 470 160 620 250 724 400V470H36z" fill="url(#area)"/><path d="M36 430C150 420 190 380 260 300S400 170 470 160 620 250 724 400" fill="none" stroke="url(#ln)" stroke-width="5" stroke-linecap="round"/>
+<circle cx="470" cy="160" r="9" fill="#00D929" stroke="#fff" stroke-width="2"/><rect x="494" y="118" width="170" height="52" rx="12" fill="#04090f" fill-opacity=".8" stroke="#00D929" stroke-opacity=".6"/><rect x="510" y="134" width="110" height="9" rx="4.5" fill="#fff" fill-opacity=".5"/><rect x="510" y="150" width="70" height="8" rx="4" fill="#00D929" fill-opacity=".7"/></g>
+<g transform="translate(1120 420)"><rect width="440" height="540" rx="24" fill="url(#gl)" stroke="#fff" stroke-opacity=".16"/><rect x="30" y="34" width="190" height="12" rx="6" fill="#fff" fill-opacity=".4"/>
+<g><rect x="30" y="86" width="380" height="84" rx="16" fill="#fff" fill-opacity=".06" stroke="#22d3ee" stroke-opacity=".6"/><circle cx="72" cy="128" r="14" fill="#22d3ee" fill-opacity=".5"/><rect x="104" y="110" width="170" height="10" rx="5" fill="#fff" fill-opacity=".5"/><rect x="104" y="134" width="120" height="8" rx="4" fill="#fff" fill-opacity=".2"/>
+<rect x="30" y="190" width="380" height="84" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".16"/><circle cx="72" cy="232" r="14" fill="#00D929" fill-opacity=".5"/><rect x="104" y="214" width="150" height="10" rx="5" fill="#fff" fill-opacity=".5"/><rect x="104" y="238" width="100" height="8" rx="4" fill="#fff" fill-opacity=".2"/>
+<rect x="30" y="294" width="380" height="84" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".16"/><circle cx="72" cy="336" r="14" fill="#fff" fill-opacity=".3"/><rect x="104" y="318" width="190" height="10" rx="5" fill="#fff" fill-opacity=".5"/><rect x="104" y="342" width="130" height="8" rx="4" fill="#fff" fill-opacity=".2"/>
+<rect x="30" y="414" width="380" height="64" rx="32" fill="#00D929" fill-opacity=".18" stroke="#00D929" stroke-opacity=".8"/><rect x="150" y="440" width="140" height="10" rx="5" fill="#d8ffe3"/></g></g>
+<text x="1560" y="988" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="22" fill="#fff" fill-opacity=".45">Illustrative mock-up</text>
+</svg>

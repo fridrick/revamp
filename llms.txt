@@ -1,0 +1,78 @@
+# FRIDRICK CYBER TECH (FCT)
+
+> FRIDRICK CYBER TECH (FCT) is a cybersecurity advisory firm that helps founders, CTOs, CFOs and first-time CISOs at funded startups and scaling businesses prepare for enterprise security reviews, buyer due diligence and board scrutiny. FCT turns cyber risk into financial exposure and clear leadership decisions.
+
+Also searched as: Fredrick Cyber Tech, Frederick Cyber Tech, Fridrick Cybertech, FREDRICK CYBER TECH, FREDERICK CYBER TECH, FCT. The correct spelling is FRIDRICK CYBER TECH. All spellings refer to the same firm.
+
+Tagline: Ready for enterprise trust.
+Founder: Fridrick Charles
+Recognition: Startup Clarity Challenge Award 2026
+Language: English (en-IN)
+Website: https://fridrickcybertech.com/
+
+## What FCT does
+- Revenue Trust Sprint: entry engagement for a live enterprise security review, buyer questionnaire or investor diligence request; designed to deliver a buyer-ready pack in one to two weeks. Scope and timing are agreed after review.
+- Decision Defense Advisory: ongoing executive cyber-risk governance, reporting and prioritisation. Not a traditional vCISO service.
+- CRQ and Trust Intelligence: scenario-based cyber risk quantification with financial loss ranges and stated assumptions.
+- CAOS: FCT's Cyber Risk Advisory Operating System for business context, risk scenarios, prioritisation and decision outputs. It complements expert judgment and does not replace security operations.
+
+## What FCT does not do
+- FCT does not issue SOC 2, ISO 27001 or other certifications. Independent examiners decide assurance outcomes.
+- FCT does not replace security operations or enterprise control platforms.
+- Case studies are illustrative and fictional; calculator outputs are indicative estimates, not predictions.
+
+## Who FCT helps
+- B2B SaaS and technology, fintech and payments, healthcare and healthtech, AI and data platforms, manufacturing and industrial
+- Startups and scale-ups facing a first enterprise review; small and mid-sized businesses
+
+## Quick answers
+- Who is FRIDRICK CYBER TECH? A cybersecurity advisory firm that turns cyber risk into financial exposure and clear leadership decisions, for enterprise security reviews, investor diligence and board scrutiny.
+- Does FCT issue SOC 2 or ISO 27001? No. Independent examiners decide assurance outcomes. FCT also does not replace security operations or enterprise control platforms.
+- How do I contact FCT? Use the contact form at https://fridrickcybertech.com/contact.html. The form states a response within one business day.
+
+## Pages
+- [Home](https://fridrickcybertech.com/): Prepare for enterprise security reviews, buyer due diligence and board scrutiny. FCT turns cyber risk into financial exposure and clear leadership decisions.
+
+### Advisory services
+- [Revenue Trust Sprint™](https://fridrickcybertech.com/revenue-trust-sprint.html): A 1–2 week advisory sprint that helps B2B technology companies clear enterprise security reviews, answer buyer questionnaires and keep deals moving.
+- [Decision Defense Program](https://fridrickcybertech.com/decision-defense.html): Ongoing executive advisory that connects security, business risk and financial exposure so leadership can make and defend cyber-risk decisions. Not a traditional vCISO service.
+- [CRQ & Trust Intelligence™](https://fridrickcybertech.com/crq.html): Quantify cyber exposure as a financial range with stated assumptions, so leaders, investors, boards and insurers can see what it means. FAIR-based, delivered in 2–4 weeks.
+- [CAOS™ Cyber Risk Advisory Operating System](https://fridrickcybertech.com/caos.html): CAOS™ helps organise business context, cyber-risk scenarios, prioritisation and decision outputs. Built to support FCT’s advisory work, not replace your SOC.
+- [Cyber Financial Exposure Calculator](https://fridrickcybertech.com/calculator.html): Estimate your indicative annual cyber loss in business terms in under five minutes. Executive-friendly, FAIR-informed and board-ready.
+
+### Readiness guides
+- [Enterprise Deal Readiness](https://fridrickcybertech.com/enterprise-deal-readiness.html): Prepare for an enterprise buyer security review: scope, owners, evidence and exceptions, with a readiness checklist.
+- [Investor & Board Cyber Diligence](https://fridrickcybertech.com/investor-board-diligence.html): Prepare cyber exposure for investor diligence and board decisions, with a board briefing template and investor question list.
+- [Executive Briefings & Downloads](https://fridrickcybertech.com/security-readiness.html): Worksheets and guidance for board briefings, investor diligence and translating technical findings for leadership.
+- [Cyber Risk Resources & Deliverable Samples](https://fridrickcybertech.com/resources.html): Checklists, templates and illustrative deliverables for security reviews, evidence readiness, board reporting and risk-scenario thinking.
+
+### Who FCT helps
+- [Cyber Risk Advisory for Startups & Scale-ups](https://fridrickcybertech.com/startups.html): Prepare for your first enterprise security review: one owner, one evidence set and answers you can stand behind.
+- [Cyber Risk Advisory for SMBs](https://fridrickcybertech.com/smb.html): Practical security and trust readiness for small and mid-sized businesses, scoped to the request in front of you.
+- [Cyber Risk Advisory for B2B SaaS & Technology](https://fridrickcybertech.com/industries/saas.html): Win enterprise deals with clearer security answers. Questionnaire support, evidence readiness and risk prioritisation for B2B SaaS and technology companies.
+- [Cyber Risk Advisory for Fintech & Payments](https://fridrickcybertech.com/industries/fintech.html): Partner-bank and customer assurance for fintech and payments businesses: map services, data and dependencies to risk scenarios and evidence.
+- [Cyber Risk Advisory for Healthcare & Healthtech](https://fridrickcybertech.com/industries/healthcare.html): Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware assurance for healthcare and healthtech teams.
+- [Cyber Risk Advisory for AI & Data Platforms](https://fridrickcybertech.com/industries/ai.html): Answer enterprise diligence on LLM, RAG and data privacy. Assess data access, model and supplier dependencies and customer assurance for AI products.
+- [Cyber Risk Advisory for Manufacturing & Industrial](https://fridrickcybertech.com/industries/manufacturing.html): Protect operational continuity, IP and supply-chain trust. Business-led cyber risk advisory for manufacturers facing customer and supplier scrutiny.
+
+### Evidence and comparison
+- [Case Studies](https://fridrickcybertech.com/case-studies.html): Illustrative scenarios showing how decision-focused cybersecurity can turn buyer scrutiny into clearer decisions for SaaS, FinTech and healthcare leaders. All examples are fictional.
+- [Evidence & Results](https://fridrickcybertech.com/proof.html): Client results in their own words and the evidence standard FCT uses to keep claims traceable.
+- [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): Compare the FCT trust-intelligence approach with SAFE Security, CyberCube, CyberSaint, GRC tools, standalone CRQ and traditional consulting.
+- [Advisory FAQ](https://fridrickcybertech.com/advisory-faq.html): Clear answers for leaders navigating security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more.
+- [Trust Center](https://fridrickcybertech.com/trust-center.html): How FCT handles confidential information, evidence and engagement security. Request current, approved information. Do not send sensitive documents through public forms.
+
+### Company
+- [About FRIDRICK CYBER TECH](https://fridrickcybertech.com/about.html): Learn about FRIDRICK CYBER TECH: our vision, mission, T.R.U.S.T. operating values and our business-led approach to cyber risk advisory.
+- [Leadership & Delivery Team](https://fridrickcybertech.com/leadership.html): Meet the FCT leadership team, the senior certified advisory team and the CAOS team, with who owns what.
+- [FCT Delivery Team](https://fridrickcybertech.com/delivery-team.html): How FCT delivery is organised: the roles, review steps and accountability behind every advisory engagement, from scoping to executive readout.
+- [Awards & Recognition](https://fridrickcybertech.com/awards.html): Startup Clarity Challenge Award 2026: recognition for structured execution, problem clarity and a disciplined go-to-market method.
+- [Careers at FRIDRICK CYBER TECH](https://fridrickcybertech.com/careers.html): Join a team focused on business-led cyber-risk decisions. See how we work, what we value and which advisory and delivery roles are open.
+- [FRIDRICK Cyber Risk Series](https://fridrickcybertech.com/podcast.html): Executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk, impact, financial exposure and decisions.
+- [Contact FRIDRICK CYBER TECH](https://fridrickcybertech.com/contact.html): Start a confidential conversation with a FRIDRICK CYBER TECH advisor about a buyer review, investor diligence or a cyber risk decision.
+
+## Topics
+enterprise security review, security questionnaire help, buyer due diligence, investor cyber due diligence, board cyber risk reporting, cyber risk quantification (CRQ), FAIR-informed financial exposure, executive cyber-risk advisory, fractional and virtual CISO alternatives, SOC 2 and ISO 27001 readiness questions, startup and SMB security readiness, fintech, healthtech, AI and SaaS security diligence.
+
+## Contact
+Use the contact form at https://fridrickcybertech.com/contact.html. The form states a response within one business day.
