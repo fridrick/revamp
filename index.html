@@ -4884,6 +4884,27 @@
       color: #B8C3CC;
       max-width: 44ch
     }
+
+    /* Who we help: industry illustration behind each panel, darkened so text stays readable */
+    .wh-grid .wh-card {
+      background-color: #0c1319;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .wh-grid .wh-i-saas { background-image: linear-gradient(180deg, rgba(8, 14, 20, .55), rgba(8, 14, 20, .88)), url("assets/industries/saas.svg"); }
+    .wh-grid .wh-i-fintech { background-image: linear-gradient(180deg, rgba(8, 14, 20, .55), rgba(8, 14, 20, .88)), url("assets/industries/fintech.svg"); }
+    .wh-grid .wh-i-healthcare { background-image: linear-gradient(180deg, rgba(8, 14, 20, .55), rgba(8, 14, 20, .88)), url("assets/industries/healthcare.svg"); }
+    .wh-grid .wh-i-ai { background-image: linear-gradient(180deg, rgba(8, 14, 20, .55), rgba(8, 14, 20, .88)), url("assets/industries/ai.svg"); }
+    .wh-grid .wh-i-manufacturing { background-image: linear-gradient(180deg, rgba(8, 14, 20, .55), rgba(8, 14, 20, .88)), url("assets/industries/manufacturing.svg"); }
+    /* open panel shows more of the picture; the text block sits on a stronger fade */
+    .wh-grid .wh-card.is-active.wh-i-saas { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/saas.svg"); }
+    .wh-grid .wh-card.is-active.wh-i-fintech { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/fintech.svg"); }
+    .wh-grid .wh-card.is-active.wh-i-healthcare { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/healthcare.svg"); }
+    .wh-grid .wh-card.is-active.wh-i-ai { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/ai.svg"); }
+    .wh-grid .wh-card.is-active.wh-i-manufacturing { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/manufacturing.svg"); }
+    .wh-grid .wh-card::before { opacity: .2; }
+    .wh-grid .wh-card.is-active::before { opacity: .5; }
   </style>
 </head>
 
@@ -5580,7 +5601,7 @@
               We also work across selected high-trust sectors where sensitive information, business-critical services
               and third-party scrutiny make security assurance important.</p>
           </div>
-          <div class="wh-grid" data-active="0"><a class="wh-card wh-card--primary is-active" href="industries/saas.html">
+          <div class="wh-grid" data-active="0"><a class="wh-card wh-card--primary is-active wh-i-saas" href="industries/saas.html">
               <div class="wh-top"><span class="wh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18z" />
@@ -5591,7 +5612,7 @@
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg></span>
-            </a><a class="wh-card" href="industries/fintech.html">
+            </a><a class="wh-card wh-i-fintech" href="industries/fintech.html">
               <div class="wh-top"><span class="wh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M3 6h18v12H3zM3 10h18M7 15h4" />
@@ -5602,7 +5623,7 @@
                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg></span>
-            </a><a class="wh-card" href="industries/healthcare.html">
+            </a><a class="wh-card wh-i-healthcare" href="industries/healthcare.html">
               <div class="wh-top"><span class="wh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z" />
@@ -5613,7 +5634,7 @@
                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg></span>
-            </a><a class="wh-card" href="industries/ai.html">
+            </a><a class="wh-card wh-i-ai" href="industries/ai.html">
               <div class="wh-top"><span class="wh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4" />
@@ -5624,7 +5645,7 @@
                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg></span>
-            </a><a class="wh-card" href="industries/manufacturing.html">
+            </a><a class="wh-card wh-i-manufacturing" href="industries/manufacturing.html">
               <div class="wh-top"><span class="wh-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M3 21V10l6 4v-4l6 4V6h6v15zM7 17h2M12 17h2M17 17h2" />

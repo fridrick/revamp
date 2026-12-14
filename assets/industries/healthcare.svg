@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: heartbeat line, medical cross and protective shield">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08242a"/><stop offset="1" stop-color="#06141a"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#5eead4" stop-opacity=".28"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="600" fill="url(#bg)"/><rect width="900" height="600" fill="url(#gl)"/>
+<g fill="#5eead4" fill-opacity=".14"><circle cx="90" cy="90" r="4"/><circle cx="150" cy="90" r="4"/><circle cx="210" cy="90" r="4"/><circle cx="90" cy="150" r="4"/><circle cx="150" cy="150" r="4"/><circle cx="210" cy="150" r="4"/><circle cx="690" cy="460" r="4"/><circle cx="750" cy="460" r="4"/><circle cx="810" cy="460" r="4"/><circle cx="690" cy="520" r="4"/><circle cx="750" cy="520" r="4"/><circle cx="810" cy="520" r="4"/></g>
+<path d="M30 330h210l40-80 60 190 70-250 60 190 40-50h360" fill="none" stroke="#5eead4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 330h210l40-80 60 190 70-250 60 190 40-50h360" fill="none" stroke="#5eead4" stroke-opacity=".25" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(560 90)"><path d="M120 0l110 38v90c0 80-50 130-110 160C60 258 10 208 10 128V38z" fill="#0d3a40" fill-opacity=".85" stroke="#5eead4" stroke-width="3"/>
+<path d="M100 82h40v34h34v40h-34v34h-40v-34H66v-40h34z" fill="#5eead4" fill-opacity=".9"/></g>
+<g transform="translate(110 400)" fill="none" stroke="#7dd3c8" stroke-width="3"><rect x="0" y="0" width="150" height="110" rx="10" fill="#0b2e34" fill-opacity=".85"/><path d="M20 30h110M20 55h80M20 80h95" stroke-opacity=".7"/><circle cx="125" cy="85" r="0"/></g>
+</svg>

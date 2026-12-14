@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: neural network connected to a processor chip">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#070b1c"/></linearGradient>
+<radialGradient id="gl" cx=".62" cy=".5" r=".55"><stop offset="0" stop-color="#818cf8" stop-opacity=".35"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="600" fill="url(#bg)"/><rect width="900" height="600" fill="url(#gl)"/>
+<g stroke="#818cf8" stroke-opacity=".4" stroke-width="1.5" fill="none">
+<path d="M120 150L290 100M120 150L290 220M120 150L290 340M120 300L290 100M120 300L290 220M120 300L290 340M120 300L290 460M120 450L290 220M120 450L290 340M120 450L290 460"/>
+<path d="M290 100L450 190M290 100L450 310M290 220L450 190M290 220L450 310M290 340L450 190M290 340L450 310M290 340L450 430M290 460L450 310M290 460L450 430"/></g>
+<g fill="#a5b4fc"><circle cx="120" cy="150" r="9"/><circle cx="120" cy="300" r="9"/><circle cx="120" cy="450" r="9"/><circle cx="290" cy="100" r="9"/><circle cx="290" cy="220" r="9"/><circle cx="290" cy="340" r="9"/><circle cx="290" cy="460" r="9"/></g>
+<g fill="#00D929"><circle cx="450" cy="190" r="10"/><circle cx="450" cy="310" r="10"/><circle cx="450" cy="430" r="10"/></g>
+<g stroke="#00D929" stroke-opacity=".6" stroke-width="2" fill="none"><path d="M450 190H560M450 310H560M450 430H560"/></g>
+<g transform="translate(560 190)"><rect x="0" y="0" width="230" height="230" rx="16" fill="#101a3d" stroke="#a5b4fc" stroke-width="2.5"/>
+<rect x="60" y="60" width="110" height="110" rx="10" fill="#1a2760" stroke="#00D929" stroke-width="2"/>
+<path d="M85 100h60M85 115h60M85 130h40" stroke="#00D929" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#a5b4fc" stroke-width="4" stroke-linecap="round"><path d="M40 -20v20M80 -20v20M120 -20v20M160 -20v20M200 -20v20M40 230v20M80 230v20M120 230v20M160 230v20M200 230v20M-20 40h20M-20 80h20M-20 120h20M-20 160h20M-20 200h20M230 40h20M230 80h20M230 120h20M230 160h20M230 200h20"/></g></g>
+</svg>
