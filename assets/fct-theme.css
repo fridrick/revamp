@@ -14,8 +14,8 @@
       --fx-text-dark: #B8C3CC;
       --fx-mute: #B7C3CD;
       --fx-tint: #F3F7F5;
-      --fx-d: 'Manrope', 'Inter', system-ui, sans-serif;
-      --fx-b: 'Inter', system-ui, sans-serif;
+      --fx-d: 'Newsreader', 'Times New Roman', serif;
+      --fx-b: 'Noto Sans', system-ui, sans-serif;
     }
 
     .fx-wrap {

@@ -107,7 +107,7 @@ foreach ($rel in $data.pages.PSObject.Properties.Name) {
     isPartOf = [ordered]@{ '@id' = $site + '#website' }; about = [ordered]@{ '@type' = 'Thing'; name = $meta.topic }
     publisher = [ordered]@{ '@id' = $site + '#org' }; primaryImageOfPage = [ordered]@{ '@type' = 'ImageObject'; url = $image }
     breadcrumb = [ordered]@{ '@id' = $url + '#breadcrumbs' }
-    speakable = [ordered]@{ '@type' = 'SpeakableSpecification'; cssSelector = [object[]]@('h1', '.fct-aeo') }
+    speakable = [ordered]@{ '@type' = 'SpeakableSpecification'; cssSelector = [object[]]@('h1') }
   }
   if ($faq.Count -gt 0) { $page['mainEntity'] = [object[]]$faq.ToArray() }
   $graph = New-Object System.Collections.Generic.List[object]
@@ -163,9 +163,7 @@ foreach ($rel in $data.pages.PSObject.Properties.Name) {
   $dl = ($aeo | ForEach-Object { '<div><dt>' + (& $esc $_[0]) + '</dt><dd>' + (& $esc $_[1]) + '</dd></div>' }) -join "`n"
   $block = "<!-- fct-aeo -->`n<section class=`"fct-aeo`" id=`"quick-answers`" aria-labelledby=`"fct-aeo-h`">`n<div class=`"fx-wrap`">`n<h2 id=`"fct-aeo-h`">Quick answers</h2>`n<dl>`n$dl`n</dl>`n</div>`n</section>`n<!-- end-fct-aeo -->`n"
   $html = [regex]::Replace($html, '<!-- fct-aeo -->[\s\S]*?<!-- end-fct-aeo -->\s*', '')
-  $ix = $html.LastIndexOf('</main>')
-  if ($ix -lt 0) { Write-Warning "no </main> in $rel"; continue }
-  $html = $html.Insert($ix, $block)
+  # Quick answers block intentionally no longer inserted (removed from the site by request)
 
   [IO.File]::WriteAllText($file, $html, (New-Object System.Text.UTF8Encoding($bom)))
   $summary += [pscustomobject]@{ rel = $rel; title = $title; desc = $desc; topic = $meta.topic; kw = $kw.Count; faq = $faq.Count; priority = $meta.priority; url = $url }

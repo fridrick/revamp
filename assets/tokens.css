@@ -14,8 +14,8 @@
       --border-dark: var(--border);
       --surface: #121a24;
       --surface-hover: #16202c;
-      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-head: 'Manrope', 'Inter', system-ui, sans-serif;
+      --font-body: 'Noto Sans', system-ui, sans-serif;
+      --font-head: 'Newsreader', 'Times New Roman', serif;
       --max: 1240px;
       --radius-card: 16px;
       --radius-btn: 10px;
