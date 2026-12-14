@@ -153,3 +153,85 @@ html body .rz-white :is(h1,h2,h3,h4),
 html body .rz-tint :is(h1,h2,h3,h4){ color: inherit; }
 html body .rz-sig{ color:#475569; }
 html body .rz-quiz :is(h1,h2,h3,h4){ color:#101820; }
+
+/* ===== Section rail (right-edge "jump to section" menu): tidy list on every page ===== */
+html body #section-rail .rail-list{ width:min(264px,76vw); font-family:inherit; }
+html body #section-rail .rail-list button{
+  display:block;
+  overflow:visible; white-space:normal; font-weight:500; font-size:13px; line-height:1.35; font-family:inherit;
+  padding:9px 12px 9px 18px; text-align:left; border-radius:7px;
+}
+html body #section-rail .rail-list button:empty{ display:none; }
+html body #section-rail .rail-toggle:focus-visible,
+html body #section-rail .rail-list button:focus-visible{ outline:2px solid #00D929; outline-offset:2px; }
+@media (max-width:760px){ html body #section-rail{ right:2px; } }
+
+/* ===== Two different menus, clearly told apart =====
+   1) Floating knob (bottom-right)  = "Go to page": solid navy cards, green accents, readable on any background.
+   2) Right-edge rail               = "On this page": compact graphite list of the current page's sections. */
+html body .fd.is-open .fd-list li{
+  opacity:1; transform:translate(0,0) scale(1);          /* no fade-out down the stack, no tilt */
+}
+html body .fd-link{
+  background:#0E1822; border:1px solid #2A3B49; border-left:3px solid #2A3B49;
+  -webkit-backdrop-filter:none; backdrop-filter:none; color:#EAF0F4;
+  border-radius:12px; box-shadow:0 10px 26px -10px rgba(0,0,0,.55);
+}
+html body .fd-link svg{ color:#7FD99A; }
+html body .fd-link:hover,
+html body .fd-link:focus-visible{ background:#0B141C; border-color:#00D929; border-left-color:#00D929; color:#fff; }
+html body .fd-link[aria-current="page"]{ border-left-color:#00D929; background:#12242B; color:#fff; }
+html body .fd.is-open .fd-list::before{
+  content:"Go to page"; align-self:flex-end; margin:0 2px 4px 0; padding:5px 12px;
+  border-radius:999px; background:#00D929; color:#06210D; font-weight:700; font-size:11.5px; line-height:1; font-family:inherit;
+  letter-spacing:.02em; box-shadow:0 8px 20px -10px rgba(0,0,0,.6);
+}
+html body #section-rail .rail-list{
+  padding-top:34px; border-radius:8px; background:#1B232B; border:1px solid #4A5966;
+}
+html body #section-rail .rail-list::after{
+  content:"On this page"; position:absolute; top:10px; left:18px; right:12px;
+  font-weight:600; font-size:11.5px; line-height:1; font-family:inherit; letter-spacing:.02em; color:#9FB0BC;
+  pointer-events:none;
+}
+html body #section-rail .rail-list button:is(:hover,:focus-visible,[aria-current]){
+  display:block; overflow:visible; white-space:normal; height:auto;
+}
+
+/* ===== Menu round 2: smooth slide-in for "Go to page", and a very different look for "On this page" ===== */
+/* "Go to page" (floating knob): light pill cards that slide in one by one. No tilt, no fade-down. */
+html body .fd-list li{
+  opacity:0; transform:translateX(26px);
+  transition:opacity .28s ease, transform .38s cubic-bezier(.2,.8,.2,1);
+  transition-delay:0s;
+}
+html body .fd.is-open .fd-list li{
+  opacity:1; transform:none;
+  transition-delay:calc(var(--i,0) * 40ms);
+}
+html body .fd-link{
+  background:#FFFFFF; color:#0E1822; border:1px solid #BFD3C7; border-left:1px solid #BFD3C7;
+  border-radius:999px; padding:11px 20px 11px 14px; min-width:220px;
+  box-shadow:0 10px 24px -10px rgba(5,20,12,.55), 0 0 0 1px rgba(0,217,41,.10);
+}
+html body .fd-link svg{ color:#078A22; }
+html body .fd-link:hover,
+html body .fd-link:focus-visible{ background:#E9FBEF; border-color:#00B825; border-left-color:#00B825; color:#06210D; transform:translateX(-6px); }
+html body .fd-link[aria-current="page"]{ background:#00D929; border-color:#00D929; border-left-color:#00D929; color:#06210D; }
+html body .fd-link[aria-current="page"] svg{ color:#06210D; }
+html body .fd.is-open .fd-list::before{ background:#06210D; color:#00D929; box-shadow:0 0 0 1px #00D929; }
+
+/* "On this page" (right edge): dark, square-cornered index with dot markers, nothing like the pill menu */
+html body #section-rail .rail-list{ border-radius:3px; background:#10161C; border:1px solid #5B6B78; border-left:4px solid #00D929; }
+html body #section-rail .rail-list::after{ color:#00D929; font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:10.5px; }
+html body #section-rail .rail-list button{ border-radius:0; padding-left:30px; color:#C4CFD7; position:relative; }
+html body #section-rail .rail-list button::after{
+  content:""; position:absolute; left:11px; top:15px; width:7px; height:7px; border-radius:50%;
+  border:1.5px solid #6F808D; background:transparent;
+}
+html body #section-rail .rail-list button[aria-current]::after{ background:#00D929; border-color:#00D929; }
+html body #section-rail .rail-list button[aria-current]::before{ display:none; }
+html body #section-rail .rail-toggle{ border-radius:3px; border-color:#5B6B78; }
+/* Never show both menus at once: the section menu steps aside while the page menu is open */
+body:has(.fd.is-open) #section-rail{ opacity:0; visibility:hidden; pointer-events:none; transition:opacity .2s; }
+html body #section-rail .rail-list button:is(:hover,:focus-visible,[aria-current]){ padding-left:30px; color:#fff; }
