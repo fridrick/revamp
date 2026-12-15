@@ -17,7 +17,10 @@
   function meta(p,time){var m=el('p','ni-meta');var t=el('time',null,fmt(p.published,time));t.setAttribute('datetime',p.published);m.appendChild(t);m.appendChild(document.createTextNode(' · '+p.read+' min read'));return m;}
   function card(p,base,big){
     var a=el('a','ni-art'+(big?' ni-latest':''));a.href=base+p.slug+'.html';a.style.setProperty('--a',col(p));
-    var v=el('div','ni-vis');v.setAttribute('aria-hidden','true');v.appendChild(el('span',null,p.category));
+    var v=el("div","ni-vis"+(p.image?" has-img":""));
+    if(p.image){var im=el("img");im.src=/^https?:/.test(p.image)?p.image:(base==="en/"?"":"../")+p.image;im.alt=p.title;im.loading=big?"eager":"lazy";im.decoding="async";v.appendChild(im);}
+    else v.setAttribute("aria-hidden","true");
+    v.appendChild(el("span",null,p.category));
     var b=el('div','ni-body');
     if(big)b.appendChild(el('span','ni-badge','Latest article'));
     b.appendChild(meta(p,big));
@@ -55,8 +58,7 @@
     more.addEventListener('click',function(){shown+=step;render();});
     var feat=posts.filter(function(p){return p.rank>0;}).sort(function(a,b){return a.rank-b.rank;}).slice(0,5);
     if(feat.length){
-      var mo=new Date(D.featuredMonth+'-01T12:00:00+05:30').toLocaleDateString('en-IN',{month:'long',year:'numeric',timeZone:'Asia/Kolkata'});
-      document.getElementById('niTopMonth').textContent='Most read in '+mo;
+            document.getElementById('niTopMonth').textContent="Most read this month";
       feat.forEach(function(p){var li=el('li');var a=el('a',null,p.title);a.href=base+p.slug+'.html';li.appendChild(a);li.appendChild(el('small',null,p.category));top.appendChild(li);});
     } else topBox.hidden=true;
     render();
