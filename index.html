@@ -3886,6 +3886,224 @@
       color: var(--fx-green);
     }
 
+    .hz-tl {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .hz-tl li {
+      position: absolute;
+      z-index: 3;
+      width: 30%;
+      max-width: 190px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      font: 500 12.5px/1.35 var(--fx-b);
+      color: var(--fx-mute);
+    }
+
+    .hz-tl li::before {
+      content: "";
+      flex: none;
+      width: 14px;
+      height: 1px;
+      margin-top: .7em;
+      background: currentColor;
+      opacity: .6;
+    }
+
+    .hz-note {
+      position: absolute;
+      left: 50%;
+      top: 38.9%;
+      transform: translateX(-50%);
+      z-index: 3;
+      white-space: nowrap;
+      font: 400 12px/1.3 var(--fx-b);
+      color: #E4FFF3;
+      text-shadow: 0 1px 6px rgba(4, 24, 15, .85);
+    }
+
+    .hz-wl.b {
+      top: 41.6%;
+    }
+
+    .hz-fig {
+      aspect-ratio: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hz-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 600 / 640;
+    }
+
+    .hz-qs {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .hz-q {
+      position: absolute;
+      width: auto;
+      max-width: none;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 16px;
+      white-space: normal;
+      width: max-content;
+      max-width: 190px;
+      font: 600 16px/1.2 var(--fx-b);
+      background: rgba(12, 20, 26, .9);
+    }
+
+    .hz-q b {
+      font-size: 11px;
+    }
+
+    .hz-tl li {
+      font-size: 13.5px;
+      color: #C4CFD6;
+    }
+
+    .hz-note {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .02em;
+    }
+    .hz-l,
+    .hz-r {
+      transform: translateY(-50%);
+    }
+
+    .hz-l {
+      margin-right: 10px;
+      text-align: right;
+    }
+
+    .hz-r {
+      margin-left: 10px;
+    }
+
+    .hz-tl li.hz-l,
+    .hz-tl li.hz-r {
+      width: max-content;
+      max-width: 135px;
+    }
+
+    .hz-tl li::before {
+      display: none;
+    }
+
+    .hz-rings circle {
+      filter: drop-shadow(0 0 4px rgba(255, 255, 255, .5));
+    }
+
+    html body .hz-fig .hz-q {
+      border-radius: 999px !important;
+      padding: 5px 14px 5px 6px;
+      gap: 10px;
+      font: 600 11.5px/1.2 var(--fx-b);
+      background: linear-gradient(135deg, rgba(8, 20, 16, .94), rgba(12, 36, 26, .9));
+      border: 1px solid rgba(125, 255, 166, .38);
+      box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .85), 0 0 20px -6px rgba(0, 217, 41, .45);
+    }
+
+    .hz-q b {
+      display: grid;
+      place-items: center;
+      flex: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--fx-green);
+      color: #04230F;
+      font: 800 9px/1 var(--fx-b);
+      letter-spacing: 0;
+      box-shadow: 0 0 12px rgba(0, 217, 41, .6);
+    }
+
+    html body .hz-fig .hz-q:last-child {
+      border-color: var(--fx-green);
+      box-shadow: 0 14px 30px -12px rgba(0, 0, 0, .9), 0 0 28px -2px rgba(0, 217, 41, .65);
+    }
+
+    @keyframes hzChip {
+      from {
+        opacity: 0;
+        translate: 0 10px;
+      }
+
+      to {
+        opacity: 1;
+        translate: 0 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hz-q {
+        animation: hzChip .6s cubic-bezier(.2, .8, .2, 1) both;
+      }
+
+      .hz-q:nth-child(1) { animation-delay: .9s; }
+      .hz-q:nth-child(2) { animation-delay: 1.05s; }
+      .hz-q:nth-child(3) { animation-delay: 1.2s; }
+      .hz-q:nth-child(4) { animation-delay: 1.35s; }
+      .hz-q:nth-child(5) { animation-delay: 1.5s; }
+      .hz-q:nth-child(6) { animation-delay: 1.65s; }
+    }
+
+    @media (max-width: 960px) {
+      .hz-stage {
+        aspect-ratio: auto;
+      }
+
+      .hz-q {
+        transform: none !important;
+        white-space: normal;
+        right: auto !important;
+        margin: 0 !important;
+        text-align: left !important;
+      }
+
+      .hz-rings {
+        display: none;
+      }
+
+      .hz-qs {
+        pointer-events: auto;
+      }
+
+      .hz-tl {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        margin-top: 14px;
+      }
+
+      .hz-tl li {
+        position: static;
+        width: auto;
+        max-width: none;
+        left: auto !important;
+        top: auto !important;
+      }
+
+      .hz-note {
+        position: static;
+        transform: none;
+        white-space: normal;
+        margin-top: 12px;
+        text-align: left;
+      }
+    }
     @media (max-width: 960px) {
       .hz-grid {
         grid-template-columns: 1fr;
@@ -5106,8 +5324,9 @@
                 day</span></p>
           </div>
           <figure class="hz-fig" role="img"
-            aria-label="Iceberg: the visible tip is what buyers see. The larger mass below the waterline is what they ask about: customer data access, supplier disruption and service recovery.">
-            <span class="hz-wl a">Visible to buyers</span><span class="hz-wl b">Beneath the surface</span>
+            aria-label="Iceberg: the visible tip is the security gap. Below the waterline is the business risk it carries: a buyer walking away, a stalled sale, delayed funding or fines. FCT shows what each could cost and which to fix first.">
+            <div class="hz-stage">
+            <span class="hz-wl a">The security gap</span><span class="hz-wl b">The business risk</span>
             <svg class="hz-svg" viewBox="0 0 600 640" fill="none" aria-hidden="true" focusable="false">
               <defs>
                 <linearGradient id="hzWater" x1="0" y1="0" x2="0" y2="1">
@@ -5257,24 +5476,53 @@
                   d="M-100 242 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0 q25 -4 50 0 t50 0"
                   stroke="#00D929" stroke-opacity=".35" stroke-width="1" />
               </g>
-              <g class="hz-leads" stroke="#8FE3BC" stroke-opacity=".6" stroke-width="1">
-                <line x1="300" y1="105" x2="378" y2="66" />
-                <line x1="235" y1="345" x2="204" y2="322" />
-                <line x1="300" y1="470" x2="204" y2="458" />
-                <line x1="368" y1="388" x2="398" y2="398" />
+              <g class="hz-leads" stroke="#8FE3BC" stroke-opacity=".7" stroke-width="1">
+                <line x1="225" y1="175" x2="115" y2="135" />
+                <line x1="312" y1="125" x2="440" y2="80" />
+                <line x1="375" y1="175" x2="478" y2="190" />
+                <line x1="262" y1="342" x2="132" y2="305" />
+                <line x1="352" y1="322" x2="448" y2="360" />
+                <line x1="272" y1="388" x2="178" y2="415" />
+                <line x1="345" y1="410" x2="420" y2="450" />
+                <line x1="288" y1="478" x2="205" y2="515" />
+                <line x1="318" y1="505" x2="358" y2="555" />
+              </g>
+              <g class="hz-rings" fill="rgba(4,24,15,.35)" stroke="#F5F7F8" stroke-width="1.4">
+                <circle cx="225" cy="175" r="6" />
+                <circle cx="312" cy="125" r="6" />
+                <circle cx="375" cy="175" r="6" />
+                <circle cx="262" cy="342" r="6" />
+                <circle cx="352" cy="322" r="6" />
+                <circle cx="272" cy="388" r="6" />
+                <circle cx="345" cy="410" r="6" />
+                <circle cx="288" cy="478" r="6" />
+                <circle cx="318" cy="505" r="6" />
               </g>
               <g class="hz-dots">
-                <circle class="d" cx="300" cy="105" r="4.5" />
-                <circle class="d" cx="235" cy="345" r="4.5" />
-                <circle class="d" cx="300" cy="470" r="4.5" />
-                <circle class="d" cx="368" cy="388" r="4.5" />
+                <circle class="d" cx="115" cy="135" r="3.5" />
+                <circle class="d" cx="440" cy="80" r="3.5" />
+                <circle class="d" cx="478" cy="190" r="3.5" />
+                <circle class="d" cx="132" cy="305" r="3.5" />
+                <circle class="d" cx="448" cy="360" r="3.5" />
+                <circle class="d" cx="178" cy="415" r="3.5" />
+                <circle class="d" cx="420" cy="450" r="3.5" />
+                <circle class="d" cx="205" cy="515" r="3.5" />
+                <circle class="d" cx="358" cy="555" r="3.5" />
               </g>
             </svg>
+            <ul class="hz-tl">
+              <li class="hz-l" style="right:80.8%;top:21.1%">Technical vulnerabilities</li>
+              <li class="hz-r" style="left:73.3%;top:12.5%">Security questionnaire unanswered</li>
+              <li class="hz-r" style="left:79.7%;top:29.7%">Uncertainty about security</li>
+            </ul>
+            </div>
             <ol class="hz-qs">
-              <li class="hz-q" style="left:62%;top:5%"><b>01</b><span>What can buyers verify?</span></li>
-              <li class="hz-q" style="left:0;top:47%"><b>02</b><span>Who can access customer data?</span></li>
-              <li class="hz-q" style="left:0;top:68%"><b>03</b><span>Which suppliers could disrupt us?</span></li>
-              <li class="hz-q" style="left:66%;top:58%"><b>04</b><span>Can we restore critical services?</span></li>
+              <li class="hz-q hz-l" style="right:78%;top:47.7%"><b>01</b><span>Lost deals</span></li>
+              <li class="hz-q hz-r" style="left:74.7%;top:56.3%"><b>02</b><span>Stalled sales</span></li>
+              <li class="hz-q hz-l" style="right:70.3%;top:64.8%"><b>03</b><span>Slower funding</span></li>
+              <li class="hz-q hz-r" style="left:70%;top:70.3%"><b>04</b><span>Penalties</span></li>
+              <li class="hz-q hz-l" style="right:65.8%;top:80.5%"><b>05</b><span>Which to fix first</span></li>
+              <li class="hz-q hz-r" style="left:59.7%;top:86.7%"><b>06</b><span>Cyber risk could cost?</span></li>
             </ol>
           </figure>
         </div>
