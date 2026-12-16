@@ -66,3 +66,11 @@
 @media (max-width:680px){
   .pt-split,.pt-offer,.pt-steps,.pt-form{grid-template-columns:1fr}
 }
+
+/* Partner enquiry form: matches the booking card (assets/cta-card.css): white card, green button */
+html body .pt-form{border-radius:24px;border:1px solid #DCE5E1;box-shadow:0 40px 80px -48px rgba(16,24,32,.45),0 2px 6px rgba(16,24,32,.05)}
+html body .pt-form input[type=text],html body .pt-form input[type=email],html body .pt-form input[type=url],html body .pt-form select,html body .pt-form textarea{border:1px solid #C9D6D1;background:#F8FAF9;border-radius:12px;min-height:50px}
+html body .pt-form input:focus-visible,html body .pt-form select:focus-visible,html body .pt-form textarea:focus-visible{outline:none;background:#fff;border-color:#00B822;box-shadow:0 0 0 4px rgba(0,217,41,.2)}
+html body .pt-form .rz-btn{width:100%;min-height:58px;border:0;border-radius:12px;background:#00D929;color:#04230F;font:700 17px/1 var(--fx-b);box-shadow:0 16px 34px -16px rgba(0,217,41,.8)}
+html body .pt-form .rz-btn:hover{background:#00E62C;transform:translateY(-2px)}
+html body .pt-form .cons input{accent-color:#00A81F}

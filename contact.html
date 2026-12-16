@@ -3,11 +3,12 @@
 
 <head>
   <!-- fct-security -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' 'sha256-m68xbtlM7l7cOmvf35zmnLd3bA9ZnXKbWlTtAD83DrE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; media-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' 'sha256-PE36CXaMmiOWuHrRci1JK5RIAZd91B5/Kq0AarLvBLk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; media-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script defer src="assets/fct-security.js"></script>
   <script defer src="assets/fct-dial.js"></script>
   <!-- end-fct-security -->
+
 
 
 
@@ -7274,6 +7275,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/cta-card.css">
 </head>
 
 <body>
@@ -7580,52 +7582,20 @@
             </g>
             <rect x="14" y="410" width="592" height="14" rx="7" fill="#101820" />
           </svg></div>
-        <div>
-          <div class="rz-head" style="margin-bottom:24px">
-            <p class="rz-k">Send a message</p>
-            <h2 class="rz-h2" id="rz-f-h">Tell us what you are facing</h2>
-            <p class="rz-p">A few lines is enough. Please do not include passwords, credentials or personal data.</p>
-          </div>
-          <form class="ct-form" id="ctForm" novalidate>
-            <label>Name<input type="text" name="name" autocomplete="name" required></label>
-            <label>Work email<input type="email" name="email" autocomplete="email" required></label>
-            <label>Company<input type="text" name="company" autocomplete="organization" required></label>
-            <label>Your role<select name="role">
-                <option>CEO / Founder</option>
-                <option>CFO / Finance</option>
-                <option>CTO / CIO</option>
-                <option>CISO / Security</option>
-                <option>Board / Investor</option>
-                <option>Operations / Legal</option>
-                <option>Other</option>
-              </select></label>
-            <label>What is this about?<select name="topic">
-                <option value="Buyer or enterprise security review">Buyer or enterprise security review</option>
-                <option value="Investor or board diligence">Investor or board diligence</option>
-                <option value="Cyber risk quantification">Cyber risk quantification</option>
-                <option value="Decision Defense Program">Decision Defense Program</option>
-                <option value="CAOS platform">CAOS platform</option>
-                <option value="Something else">Something else</option>
-              </select></label>
-            <label>When does it matter?<select name="when">
-                <option value="urgent">Within 2 weeks</option>
-                <option value="month">Within a month</option>
-                <option value="quarter">This quarter</option>
-                <option value="exploring">Just exploring</option>
-              </select></label>
-            <label class="full">What is the situation?<textarea name="message" required></textarea></label>
-            <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1"
-                  autocomplete="off"></label></div>
-            <label class="cons full"><input type="checkbox" name="consent" required><span>I agree that FCT may contact
-                me about this enquiry. I can unsubscribe at any time.</span></label>
-            <div class="full"><button class="rz-btn rz-btn--g" type="submit">Send message <svg class="rz-ar"
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg></button>
-              <p class="ct-st" id="ctSt" role="status" style="margin-top:12px"></p>
-            </div>
+        <div class="ctc ctc--fill">
+          <h2 id="rz-f-h">Talk to an Advisor</h2>
+          <p class="ctc-sub">Tell us what you are facing. A few lines is enough. Please do not include passwords, credentials or personal data.</p>
+          <form class="ctc-form" id="ctForm" novalidate>
+            <label>Full name<input type="text" name="name" autocomplete="name" placeholder="Full name" required></label>
+            <label>Work email<input type="email" name="email" autocomplete="email" placeholder="name@company.com" required></label>
+            <label>Message<textarea name="message" placeholder="What is the situation? A sentence or two is enough." required></textarea></label>
+            <div class="ctc-hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="ctc-consent"><input type="checkbox" name="consent" required><span>I agree that FCT may contact me about this enquiry. I can unsubscribe at any time.</span></label>
+            <button class="ctc-btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Send message</button>
+            <p class="ct-st" id="ctSt" role="status"></p>
+            <p class="ctc-sla">No obligation &middot; Response within 1 business day</p>
           </form>
+          <p class="ctc-mail">Prefer to email us directly? <a href="mailto:contact@fridrickcybertech.com">contact@fridrickcybertech.com</a></p>
         </div>
       </div>
     </section>
@@ -7883,12 +7853,12 @@
         e.preventDefault(); say('');
         if (f.website.value) return;
         var bad = [];
-        [['name', function (v) { return v.trim().length > 1; }], ['email', function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim()); }], ['company', function (v) { return v.trim().length > 1; }], ['message', function (v) { return v.trim().length > 9; }]].forEach(function (c) { var el = f[c[0]], ok = c[1](el.value); el.setAttribute('aria-invalid', ok ? 'false' : 'true'); if (!ok) bad.push(el); });
+        [['name', function (v) { return v.trim().length > 1; }], ['email', function (v) { return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.trim()); }], ['message', function (v) { return v.trim().length > 9; }]].forEach(function (c) { var el = f[c[0]], ok = c[1](el.value); el.setAttribute('aria-invalid', ok ? 'false' : 'true'); if (!ok) bad.push(el); });
         if (bad.length) { say('Please complete the highlighted fields. Describe the situation in a sentence or two.', 'e'); bad[0].focus(); return; }
         if (!f.consent.checked) { say('Please tick the consent box to send your message.', 'e'); return; }
         var EP = (document.querySelector('meta[name="fct-lead-endpoint"]') || {}).content || '';
         if (!EP) { say('This form is not connected yet, so your message was not sent. Please try again later.', 'e'); return; }
-        var d = { name: f.name.value.trim(), email: f.email.value.trim(), company: f.company.value.trim(), role: f.role.value, topic: f.topic.value, when: f.when.value, message: f.message.value.trim(), source: 'contact', stage: 'bofu' };
+        var d = { name: f.name.value.trim(), email: f.email.value.trim(), message: f.message.value.trim(), source: 'contact', stage: 'bofu' };
         var b = f.querySelector('button[type=submit]'); b.disabled = true; say('Sending...');
         fetch(EP, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) }).then(function (r) { if (!r.ok) throw 0; f.reset(); say('Thank you. We have your message and will reply to your work email.', 'o'); }).catch(function () { say('We could not send that. Please try again in a moment.', 'e'); }).then(function () { b.disabled = false; });
       });

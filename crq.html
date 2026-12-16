@@ -20,6 +20,7 @@
 
 
 
+
   <meta name="fct-lead-endpoint" content="">
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -6785,6 +6786,7 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="assets/cta-card.css">
 </head>
 
 <body>
@@ -7258,8 +7260,8 @@
 
     <section class="fx-sec fx-sec--dark" id="next-step" aria-labelledby="ct-h">
       <div class="fx-wrap">
-        <div class="ct">
-          <div class="ct-l">
+        <div class="ct ct--dual">
+            <div class="ct-l">
             <div>
               <a class="brand ct-logo" href="index.html" aria-label="FRIDRICK CYBER TECH home"><img class="brand-shield"
                   src="assets/image-2.png" width="104" height="128" alt=""><span class="brand-lockup"><strong>FRIDRICK
@@ -7304,66 +7306,24 @@
                 </svg><span>A recommended next step and owner</span></li>
             </ul>
           </div>
-          <div class="ct-r">
-            <h3>Book a 30-minute review call</h3>
-            <p class="ct-rsub">Share the basics. We reply within one business day with times.</p>
-            <form method="post" aria-label="Book a 30-minute review call" class="ct-form" id="homeBookingForm"
-              novalidate>
-              <div class="ct-row">
-                <div class="ct-f"><label for="hb-name">Your name</label><input id="hb-name" aria-label="Your name"
-                    autocomplete="name" data-required name="name" placeholder="Full name" type="text"></div>
-                <div class="ct-f"><label for="hb-company">Company</label><input id="hb-company" aria-label="Company"
-                    autocomplete="organization" data-required name="company" placeholder="Company name" type="text">
-                </div>
-              </div>
-              <div class="ct-row">
-                <div class="ct-f"><label for="hb-email">Work email</label><input id="hb-email" aria-label="Work email"
-                    autocomplete="email" data-required name="email" placeholder="name@company.com" type="email"></div>
-                <div class="ct-f"><label for="hb-role">Your role <em>(optional)</em></label><select id="hb-role"
-                    aria-label="Your role" name="role">
-                    <option value="">Select</option>
-                    <option>Founder / CEO</option>
-                    <option>CTO / Engineering lead</option>
-                    <option>Head of Security / CISO</option>
-                    <option>Finance or risk lead</option>
-                    <option>Other</option>
-                  </select></div>
-              </div>
-              <div class="ct-row">
-                <div class="ct-f"><label for="hb-topic">What is this about?</label><select id="hb-topic"
-                    aria-label="What is this about" name="topic">
-                    <option value="">Select</option>
-                    <option>Buyer security questionnaire</option>
-                    <option>Investor or board diligence</option>
-                    <option>Cyber-risk exposure for leadership</option>
-                    <option>Ongoing security leadership</option>
-                    <option>Something else</option>
-                  </select></div>
-                <div class="ct-f"><label for="hb-timeline">Timeline</label><select id="hb-timeline"
-                    aria-label="Timeline" data-required name="timeline">
-                    <option value="">Select</option>
-                    <option>Response due within 2 weeks</option>
-                    <option>Within 1 month</option>
-                    <option>This quarter</option>
-                    <option>Exploratory, no fixed deadline</option>
-                  </select></div>
-              </div>
-              <div class="ct-f"><label for="hb-msg">What is the buyer asking for? <em>(optional)</em></label><textarea
-                  id="hb-msg" name="message" placeholder="A sentence or two is enough"></textarea></div>
-              <p class="ct-warn">Please do not include passwords, customer data or confidential security documents in
-                this form.</p>
-              <div class="ct-consent"><input data-required id="home-consent" name="consent" type="checkbox"><label
-                  for="home-consent">I agree to be contacted about my enquiry and accept the privacy terms.</label>
-              </div>
-              <button class="fx-btn fx-btn--p ct-submit" type="submit">Book my review call <svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
-                  aria-hidden="true">
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg></button>
-              <p class="ct-foot">No obligation &#183; Response within 1 business day</p>
+            <div class="ct-r">
+              <div class="ctc ctc--in">
+            <h2 id="ctc-h">Book Your Executive Trust Assessment</h2>
+            <p class="ctc-sub">30 minutes. No sales pressure. No generic security checklist. Just practical guidance focused on trust, risk, and business outcomes.</p>
+            <form method="post" aria-label="Book a 30-minute review call" class="ctc-form" id="homeBookingForm" novalidate>
+              <label for="hb-name">Full name<input id="hb-name" autocomplete="name" data-required name="name" placeholder="Full name" type="text"></label>
+              <label for="hb-email">Work email<input id="hb-email" autocomplete="email" data-required name="email" placeholder="name@company.com" type="email"></label>
+              <label for="hb-msg"><span>Message <em>(optional)</em></span><textarea id="hb-msg" name="message" placeholder="What is the buyer asking for? A sentence or two is enough. Please do not include passwords or confidential data."></textarea></label>
+              <div class="ctc-hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+              <label class="ctc-consent" for="home-consent"><input data-required id="home-consent" name="consent" type="checkbox"><span>I agree to be contacted about my enquiry and accept the privacy terms.</span></label>
+              <button class="ctc-btn" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg> Book Your Assessment</button>
+              <p class="form-status" role="status"></p>
+              <p class="ctc-sla">No obligation &middot; Response within 1 business day</p>
             </form>
+            <p class="ctc-mail">Prefer to email us directly? <a href="mailto:contact@fridrickcybertech.com">contact@fridrickcybertech.com</a></p>
+              </div>
+            </div>
           </div>
-        </div>
       </div>
     </section>
     <dialog class="rz-dlg" id="dlg-tofu" aria-labelledby="t-tofu" data-lm="crq-executive-primer" data-stage="tofu"
