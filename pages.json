@@ -3,13 +3,13 @@
     "pages":  {
                   "index.html":  {
                                      "title":  "Enterprise Security Review \u0026 Cyber Risk Advisory | FCT",
-                                     "description":  "Prepare for enterprise security reviews, buyer due diligence and board scrutiny. FCT turns cyber risk into financial exposure and clear leadership decisions.",
+                                     "description":  "FRIDRICK CYBER TECH (Fredrick Cyber Tech): clear enterprise security reviews, answer buyer questionnaires and turn cyber risk into board-ready decisions.",
                                      "topic":  "enterprise security review readiness",
                                      "lastModified":  "2026-12-07"
                                  },
                   "about.html":  {
                                      "title":  "About FRIDRICK CYBER TECH | T.R.U.S.T. Values",
-                                     "description":  "Learn about FRIDRICK CYBER TECH: our vision, mission, T.R.U.S.T. operating values and our business-led approach to cyber risk advisory.",
+                                     "description":  "Meet FRIDRICK CYBER TECH: our vision, mission and T.R.U.S.T. values, and how our business-led cyber risk advisory helps leaders decide with confidence.",
                                      "topic":  "about FRIDRICK CYBER TECH",
                                      "keywords":  [
                                                       "about FRIDRICK CYBER TECH",
@@ -90,7 +90,7 @@
                                  },
                   "advisory-faq.html":  {
                                             "title":  "Advisory FAQ | Fridrick Cyber Tech",
-                                            "description":  "Clear answers for leaders navigating security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more.",
+                                            "description":  "Straight answers on security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more. Find yours fast.",
                                             "topic":  "cyber risk advisory FAQ",
                                             "keywords":  [
                                                              "cyber risk advisory FAQ",
@@ -175,7 +175,7 @@
                                         },
                   "awards.html":  {
                                       "title":  "Awards \u0026 Recognition | Fridrick Cyber Tech",
-                                      "description":  "Startup Clarity Challenge Award 2026: recognition for structured execution, problem clarity and a disciplined go-to-market method.",
+                                      "description":  "Startup Clarity Challenge Award 2026: recognition for FRIDRICK CYBER TECH's structured execution, problem clarity and a disciplined go-to-market method.",
                                       "topic":  "Startup Clarity Challenge Award 2026",
                                       "keywords":  [
                                                        "Startup Clarity Challenge Award 2026",
@@ -225,7 +225,7 @@
                                   },
                   "calculator.html":  {
                                           "title":  "Cyber Financial Exposure Calculator | FCT",
-                                          "description":  "Estimate your indicative annual cyber loss in business terms in under five minutes. Executive-friendly, FAIR-informed and board-ready.",
+                                          "description":  "Estimate your indicative annual cyber loss in business terms in under five minutes. A free, FAIR-informed exposure range you can take to leadership.",
                                           "topic":  "cyber exposure calculator",
                                           "keywords":  [
                                                            "cyber financial exposure calculator",
@@ -326,7 +326,7 @@
                                       },
                   "caos.html":  {
                                     "title":  "CAOS™ Cyber Risk Advisory Operating System | FCT",
-                                    "description":  "CAOS™ helps organise business context, cyber-risk scenarios, prioritisation and decision outputs. Built to support FCT’s advisory work, not replace your SOC.",
+                                    "description":  "CAOS, FCT's Cyber Risk Advisory Operating System, organises business context, risk scenarios and decisions. It supports advisory, and does not replace your SOC.",
                                     "topic":  "cyber risk advisory operating system",
                                     "keywords":  [
                                                      "CAOS",
@@ -413,13 +413,13 @@
                                 },
                   "partners.html":  {
                                      "title":  "Partner with FCT | Channel, MSSP/MSP and IT Service Partners",
-                                     "description":  "Join the FRIDRICK CYBER TECH partner programme. We are looking for channel partners, MSSPs and MSPs, IT service providers, cyber insurance brokers and VC/PE platform teams who help clients answer buyer, investor and board security questions.",
+                                     "description":  "Partner with FRIDRICK CYBER TECH: a programme for channel partners, MSSPs/MSPs, IT service providers, cyber insurance brokers and VC/PE platform teams.",
                                      "topic":  "cybersecurity partner programme",
                                      "lastModified":  "2026-12-16"
                   },
                   "careers.html":  {
                                        "title":  "Careers at FRIDRICK CYBER TECH | Cyber Risk Advisory",
-                                       "description":  "Join a team focused on business-led cyber-risk decisions. See how we work, what we value and which advisory and delivery roles are open.",
+                                       "description":  "Join FRIDRICK CYBER TECH and work on business-led cyber-risk decisions. See how we work, what we value and which advisory and delivery roles are open.",
                                        "topic":  "cyber risk advisory careers",
                                        "keywords":  [
                                                         "careers at FRIDRICK CYBER TECH",
@@ -495,7 +495,7 @@
                                    },
                   "case-studies.html":  {
                                             "title":  "Case Studies | Illustrative Cybersecurity Scenarios | FCT",
-                                            "description":  "Illustrative scenarios showing how decision-focused cybersecurity can turn buyer scrutiny into clearer decisions for SaaS, FinTech and healthcare leaders. All examples are fictional.",
+                                            "description":  "See how decision-focused cybersecurity turns buyer scrutiny into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.",
                                             "topic":  "cyber risk advisory case studies",
                                             "keywords":  [
                                                              "cyber risk advisory case studies",
@@ -565,7 +565,7 @@
                                         },
                   "comparison.html":  {
                                           "title":  "FCT vs GRC, CRQ \u0026 Traditional Advisory | Compare",
-                                          "description":  "Compare the FCT trust-intelligence approach with SAFE Security, CyberCube, CyberSaint, GRC tools, standalone CRQ and traditional consulting.",
+                                          "description":  "FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint, and find what fits.",
                                           "topic":  "GRC vs CRQ vs advisory comparison",
                                           "keywords":  [
                                                            "FCT vs GRC",
@@ -638,7 +638,7 @@
                                       },
                   "contact.html":  {
                                        "title":  "Contact FRIDRICK CYBER TECH | Talk to an Advisor",
-                                       "description":  "Start a confidential conversation with a FRIDRICK CYBER TECH advisor about a buyer review, investor diligence or a cyber risk decision.",
+                                       "description":  "Talk to a FRIDRICK CYBER TECH advisor in confidence about a buyer security review, investor diligence or a cyber risk decision. Share the context and we reply.",
                                        "topic":  "contact a cyber risk advisor",
                                        "keywords":  [
                                                         "contact FRIDRICK CYBER TECH",
@@ -715,7 +715,7 @@
                                    },
                   "crq.html":  {
                                    "title":  "CRQ \u0026 Trust Intelligence™ | Cyber Risk Quantification | FCT",
-                                   "description":  "Quantify cyber exposure as a financial range with stated assumptions, so leaders, investors, boards and insurers can see what it means. FAIR-based, delivered in 2–4 weeks.",
+                                   "description":  "Cyber risk quantification that turns exposure into a financial range with stated assumptions. FAIR-based, delivered in 2–4 weeks for boards and insurers.",
                                    "topic":  "cyber risk quantification",
                                    "keywords":  [
                                                     "cyber risk quantification",
@@ -835,7 +835,7 @@
                                },
                   "decision-defense.html":  {
                                                 "title":  "Decision Defense Program | Executive Cyber-Risk Advisory | FCT",
-                                                "description":  "Ongoing executive advisory that connects security, business risk and financial exposure so leadership can make and defend cyber-risk decisions. Not a traditional vCISO service.",
+                                                "description":  "Ongoing executive cyber-risk advisory linking security, business risk and financial exposure, so leaders can make and defend decisions. Not a traditional vCISO.",
                                                 "topic":  "executive cyber risk advisory",
                                                 "keywords":  [
                                                                  "Decision Defense Program",
@@ -934,7 +934,7 @@
                                             },
                   "delivery-team.html":  {
                                              "title":  "FCT Delivery Team | Roles \u0026 Accountability",
-                                             "description":  "How FCT delivery is organised: the roles, review steps and accountability behind every advisory engagement, from scoping to executive readout.",
+                                             "description":  "See how FCT delivers: the roles, review steps and accountability behind every advisory engagement, from scoping to the executive readout.",
                                              "topic":  "cyber advisory delivery team",
                                              "keywords":  [
                                                               "FCT delivery team",
@@ -985,7 +985,7 @@
                                          },
                   "enterprise-deal-readiness.html":  {
                                                          "title":  "Enterprise Deal Readiness | Fridrick Cyber Tech",
-                                                         "description":  "Prepare for an enterprise buyer security review: scope, owners, evidence and exceptions, with a readiness checklist.",
+                                                         "description":  "Get ready for an enterprise buyer's security review: clear scope, owners, evidence and exceptions, plus a readiness checklist to keep your deal moving.",
                                                          "topic":  "enterprise deal security readiness",
                                                          "keywords":  [
                                                                           "enterprise deal readiness",
@@ -1100,7 +1100,7 @@
                                                      },
                   "investor-board-diligence.html":  {
                                                         "title":  "Investor \u0026 Board Cyber Diligence | Fridrick Cyber Tech",
-                                                        "description":  "Prepare cyber exposure for investor diligence and board decisions, with a board briefing template and investor question list.",
+                                                        "description":  "Prepare your cyber exposure for investor diligence and board decisions, with a board briefing template and a list of the questions investors ask.",
                                                         "topic":  "investor cyber due diligence",
                                                         "keywords":  [
                                                                          "investor cyber due diligence",
@@ -1189,7 +1189,7 @@
                                                     },
                   "leadership.html":  {
                                           "title":  "Leadership \u0026 Delivery Team | Fridrick Cyber Tech",
-                                          "description":  "Meet the FCT leadership team, the senior certified advisory team and the CAOS team, with who owns what.",
+                                          "description":  "Meet the FCT leadership team, the senior certified advisory team and the CAOS team, and see who owns what across every engagement.",
                                           "topic":  "cyber risk advisory leadership",
                                           "keywords":  [
                                                            "FCT leadership",
@@ -1237,7 +1237,7 @@
                                       },
                   "podcast.html":  {
                                        "title":  "FRIDRICK Cyber Risk Series | Executive Podcast | FCT",
-                                       "description":  "Executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk, impact, financial exposure and decisions.",
+                                       "description":  "FRIDRICK Cyber Risk Series: executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk and exposure.",
                                        "topic":  "cyber risk podcast",
                                        "keywords":  [
                                                         "cyber risk podcast",
@@ -1308,7 +1308,7 @@
                                    },
                   "proof.html":  {
                                      "title":  "Evidence \u0026 Results | Fridrick Cyber Tech",
-                                     "description":  "Client results in their own words and the evidence standard FCT uses to keep claims traceable.",
+                                     "description":  "See client results in their own words, and the evidence standard FRIDRICK CYBER TECH uses to keep every claim traceable.",
                                      "topic":  "cyber risk evidence standard",
                                      "keywords":  [
                                                       "cyber risk advisory evidence",
@@ -1362,7 +1362,7 @@
                                  },
                   "resources.html":  {
                                          "title":  "Cyber Risk Resources \u0026 Deliverable Samples | FCT",
-                                         "description":  "Checklists, templates and illustrative deliverables for security reviews, evidence readiness, board reporting and risk-scenario thinking.",
+                                         "description":  "Checklists, templates and illustrative deliverables for security reviews, evidence readiness and board reporting. Practical tools from FCT.",
                                          "topic":  "security review resources and templates",
                                          "keywords":  [
                                                           "cyber risk resources",
@@ -1453,7 +1453,7 @@
                                      },
                   "revenue-trust-sprint.html":  {
                                                     "title":  "Revenue Trust Sprint™ | Unblock Enterprise Security Reviews | FCT",
-                                                    "description":  "A 1–2 week advisory sprint that helps B2B technology companies clear enterprise security reviews, answer buyer questionnaires and keep deals moving.",
+                                                    "description":  "Stuck in an enterprise security review? A 1–2 week advisory sprint to clear buyer questionnaires and keep your B2B deal moving. Revenue Trust Sprint by FCT.",
                                                     "topic":  "enterprise security questionnaire help",
                                                     "keywords":  [
                                                                      "Revenue Trust Sprint",
@@ -1569,7 +1569,7 @@
                                                 },
                   "security-readiness.html":  {
                                                   "title":  "Executive Briefings \u0026 Downloads | Fridrick Cyber Tech",
-                                                  "description":  "Worksheets and guidance for board briefings, investor diligence and translating technical findings for leadership.",
+                                                  "description":  "Worksheets and guidance for board briefings, investor diligence and translating technical findings into decisions leadership can act on.",
                                                   "topic":  "executive briefing worksheets",
                                                   "keywords":  [
                                                                    "executive briefing downloads",
@@ -1657,7 +1657,7 @@
                                               },
                   "smb.html":  {
                                    "title":  "Cyber Risk Advisory for SMBs | Fridrick Cyber Tech",
-                                   "description":  "Practical security and trust readiness for small and mid-sized businesses, scoped to the request in front of you.",
+                                   "description":  "Cyber risk advisory for small and mid-sized businesses: practical security and trust readiness, scoped to the request in front of you.",
                                    "topic":  "cyber risk advisory for small and mid-sized businesses",
                                    "keywords":  [
                                                     "cyber risk advisory for SMBs",
@@ -1763,7 +1763,7 @@
                                },
                   "startups.html":  {
                                         "title":  "Cyber Risk Advisory for Startups \u0026 Scale-ups | Fridrick Cyber Tech",
-                                        "description":  "Prepare for your first enterprise security review: one owner, one evidence set and answers you can stand behind.",
+                                        "description":  "Facing your first enterprise security review? Get one owner, one evidence set and answers you can stand behind. Cyber risk advisory for startups and scale-ups.",
                                         "topic":  "cyber risk advisory for startups and scale-ups",
                                         "keywords":  [
                                                          "cyber risk advisory for startups",
@@ -1872,7 +1872,7 @@
                                     },
                   "trust-center.html":  {
                                             "title":  "Trust Center | Confidentiality \u0026 Evidence Handling | FCT",
-                                            "description":  "How FCT handles confidential information, evidence and engagement security. Request current, approved information. Do not send sensitive documents through public forms.",
+                                            "description":  "How FCT handles confidential information, evidence and engagement security. Request current, approved details, and keep sensitive files out of public forms.",
                                             "topic":  "advisory trust center",
                                             "keywords":  [
                                                              "FCT trust center",
@@ -1930,7 +1930,7 @@
                                         },
                   "industries/ai.html":  {
                                              "title":  "Cyber Risk Advisory for AI \u0026 Data Platforms | FCT",
-                                             "description":  "Answer enterprise diligence on LLM, RAG and data privacy. Assess data access, model and supplier dependencies and customer assurance for AI products.",
+                                             "description":  "Answer enterprise diligence on LLMs, RAG and data privacy. Cyber risk advisory on data access, model and supplier dependencies and assurance for AI products.",
                                              "topic":  "AI security risk assessment",
                                              "keywords":  [
                                                               "AI security risk assessment",
@@ -2040,7 +2040,7 @@
                                          },
                   "industries/fintech.html":  {
                                                   "title":  "Cyber Risk Advisory for Fintech \u0026 Payments | FCT",
-                                                  "description":  "Partner-bank and customer assurance for fintech and payments businesses: map services, data and dependencies to risk scenarios and evidence.",
+                                                  "description":  "Cyber risk advisory for fintech and payments: assurance for partner banks and customers, mapping services, data and dependencies to risk scenarios and evidence.",
                                                   "topic":  "fintech cyber risk advisory",
                                                   "keywords":  [
                                                                    "fintech cyber risk advisory",
@@ -2152,7 +2152,7 @@
                                               },
                   "industries/healthcare.html":  {
                                                      "title":  "Cyber Risk Advisory for Healthcare \u0026 Healthtech | FCT",
-                                                     "description":  "Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware assurance for healthcare and healthtech teams.",
+                                                     "description":  "Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware cyber risk advisory for healthcare and healthtech teams.",
                                                      "topic":  "healthtech cyber risk advisory",
                                                      "keywords":  [
                                                                       "healthtech cyber risk advisory",
