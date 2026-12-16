@@ -68,6 +68,7 @@ Website: https://fridrickcybertech.com/
 - [FCT Delivery Team](https://fridrickcybertech.com/delivery-team.html): How FCT delivery is organised: the roles, review steps and accountability behind every advisory engagement, from scoping to executive readout.
 - [Awards & Recognition](https://fridrickcybertech.com/awards.html): Startup Clarity Challenge Award 2026: recognition for structured execution, problem clarity and a disciplined go-to-market method.
 - [Careers at FRIDRICK CYBER TECH](https://fridrickcybertech.com/careers.html): Join a team focused on business-led cyber-risk decisions. See how we work, what we value and which advisory and delivery roles are open.
+- [Partner with FCT](https://fridrickcybertech.com/partners.html): Join the FRIDRICK CYBER TECH partner programme. We are looking for channel partners, MSSPs and MSPs, IT service providers, cyber insurance brokers and VC/PE platform teams who help clients answer buyer, investor and board security questions.
 - [FRIDRICK Cyber Risk Series](https://fridrickcybertech.com/podcast.html): Executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk, impact, financial exposure and decisions.
 - [Contact FRIDRICK CYBER TECH](https://fridrickcybertech.com/contact.html): Start a confidential conversation with a FRIDRICK CYBER TECH advisor about a buyer review, investor diligence or a cyber risk decision.
 
