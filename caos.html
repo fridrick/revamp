@@ -4304,6 +4304,282 @@
       color: #B8C3CC;
     }
 
+    /* CAOS hero visual: fragmented information -> connected decisions */
+    .rz-hero .rz-title { max-width: 16ch; }
+    @media (min-width: 1001px) { .rz-hero .rz-grid { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); } }
+    .hv { max-width: 580px; }
+    .hv-heads { display: grid; grid-template-columns: 34% 32% 34%; margin: 18px 0 10px; font: 500 11px/1.2 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; color: #9FB0BC; }
+    .hv-heads span:first-child { grid-column: 1; }
+    .hv-heads span:last-child { grid-column: 3; }
+    .hv-stage { position: relative; display: grid; grid-template-columns: 34% 32% 34%; height: clamp(300px, 42vh, 380px); }
+    .hv-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+    .hv-lines path { stroke: rgba(0, 217, 41, .5); stroke-dasharray: 4 5; }
+    .hv-flow { animation: hvflow 1.6s linear infinite; }
+    @keyframes hvflow { to { stroke-dashoffset: -18; } }
+    .hv-col { list-style: none; margin: 0; padding: 0; display: grid; position: relative; z-index: 1; }
+    .hv-src { grid-column: 1; grid-template-rows: repeat(6, 1fr); }
+    .hv-out-col { grid-column: 3; grid-template-rows: repeat(4, 1fr); }
+    .hv-col li { display: flex; align-items: center; margin: 4px 0; padding: 0 12px; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .04); border-radius: 2px; color: #DCE3E8; font: 400 13px/1.2 var(--fx-b); min-width: 0; }
+    .hv-out-col li { flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; border-color: rgba(0, 217, 41, .38); background: rgba(0, 217, 41, .08); }
+    .hv-out-col b { font: 500 13.5px/1.2 var(--fx-b); color: #fff; }
+    .hv-out-col span { font: 300 11.5px/1.2 var(--fx-b); color: #B8C3CC; }
+    .hv-hub { grid-column: 2; align-self: center; justify-self: center; position: relative; z-index: 1; width: min(100%, 118px); aspect-ratio: 1; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #0A1014; border: 1px solid rgba(0, 217, 41, .6); box-shadow: 0 0 36px rgba(0, 217, 41, .28); }
+    .hv-hub strong { font: 500 17px/1 var(--fx-b); letter-spacing: .08em; color: #fff; }
+    .hv-hub sup { font-size: 8px; vertical-align: super; }
+    .hv-hub small { margin-top: 5px; font: 400 9.5px/1.2 var(--fx-b); color: var(--fx-green); max-width: 9ch; }
+    .hv-ring { position: absolute; inset: -9px; border-radius: 50%; border: 1px solid rgba(0, 217, 41, .35); animation: hvpulse 2.8s ease-out infinite; }
+    @keyframes hvpulse { 0% { transform: scale(.92); opacity: .9; } 100% { transform: scale(1.18); opacity: 0; } }
+    .hv-foot { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .12); font: 300 14px/1.5 var(--fx-b); color: #C9D0D6; }
+    @media (max-width: 520px) {
+      .hv-col li { padding: 0 8px; font-size: 12px; }
+      .hv-out-col span { display: none; }
+      .hv-hub small { display: none; }
+      .hv-hub { width: min(100%, 84px); }
+      .hv-heads { font-size: 9.5px; letter-spacing: .06em; }
+    }
+    @media (max-width: 1000px) { .rz-hero .rz-title { max-width: none; } .hv { max-width: none; } }
+    @media (prefers-reduced-motion: reduce) { .hv-flow, .hv-ring { animation: none; } }
+    /* --- premium motion pass --- */
+    .hv { overflow: hidden; background: linear-gradient(160deg, rgba(22, 32, 42, .94), rgba(10, 16, 22, .96)); border-color: rgba(255, 255, 255, .14); box-shadow: 0 50px 100px -50px rgba(0, 0, 0, .95), 0 0 0 1px rgba(0, 217, 41, .06), inset 0 1px 0 rgba(255, 255, 255, .08); animation: hvcard .8s cubic-bezier(.2, .7, .2, 1) both; }
+    @keyframes hvcard { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    .hv::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, .07) 1px, transparent 1px); background-size: 18px 18px; -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 55%, #000, transparent 75%); mask-image: radial-gradient(ellipse 70% 60% at 50% 55%, #000, transparent 75%); pointer-events: none; }
+    .hv > * { position: relative; }
+    .hv .hv-sheen { position: absolute; top: 0; bottom: 0; left: -40%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .07), transparent); transform: skewX(-18deg); animation: hvsheen 7s ease-in-out 1.2s infinite; pointer-events: none; z-index: 2; }
+    @keyframes hvsheen { 0%, 55% { left: -45%; } 85%, 100% { left: 125%; } }
+
+    .hv .hv-lines path.hv-base { stroke: rgba(0, 217, 41, .22); stroke-width: 1.2; stroke-dasharray: none; animation: none; }
+    .hv .hv-lines path.hv-base-out { stroke: rgba(0, 217, 41, .3); }
+    .hv .hv-lines path.hv-comet { stroke: #6BFF92; stroke-width: 2.2; stroke-dasharray: 9 120; stroke-dashoffset: 9; opacity: 0; filter: drop-shadow(0 0 4px rgba(0, 217, 41, .95)); animation: hvcomet 6s cubic-bezier(.45, 0, .35, 1) infinite; }
+    .hv .hv-lines path.hv-out { stroke: #B6FFC8; }
+    @keyframes hvcomet { 0% { stroke-dashoffset: 9; opacity: 0; } 3% { opacity: 1; } 26% { stroke-dashoffset: -100; opacity: 1; } 30%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .hv .hv-i0 { animation-delay: .0s; } .hv .hv-i1 { animation-delay: .35s; } .hv .hv-i2 { animation-delay: .7s; } .hv .hv-i3 { animation-delay: 1.05s; } .hv .hv-i4 { animation-delay: 1.4s; } .hv .hv-i5 { animation-delay: 1.75s; }
+    .hv .hv-o0 { animation-delay: 3.0s; } .hv .hv-o1 { animation-delay: 3.25s; } .hv .hv-o2 { animation-delay: 3.5s; } .hv .hv-o3 { animation-delay: 3.75s; }
+
+    .hv .hv-src li { animation: hvin .6s cubic-bezier(.2, .7, .2, 1) both, hvsrc 6s ease-in-out infinite; }
+    @keyframes hvin { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+    @keyframes hvsrc { 0%, 14%, 100% { border-color: rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .04); color: #DCE3E8; } 4%, 8% { border-color: rgba(0, 217, 41, .65); background: rgba(0, 217, 41, .1); color: #fff; } }
+    .hv .hv-src li:nth-child(1) { animation-delay: .15s, 0s; } .hv .hv-src li:nth-child(2) { animation-delay: .22s, .35s; } .hv .hv-src li:nth-child(3) { animation-delay: .29s, .7s; }
+    .hv .hv-src li:nth-child(4) { animation-delay: .36s, 1.05s; } .hv .hv-src li:nth-child(5) { animation-delay: .43s, 1.4s; } .hv .hv-src li:nth-child(6) { animation-delay: .5s, 1.75s; }
+
+    .hv .hv-out-col li { animation: hvinr .6s cubic-bezier(.2, .7, .2, 1) both, hvoutc 6s ease-in-out infinite; }
+    @keyframes hvinr { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+    @keyframes hvoutc { 0%, 36%, 100% { border-color: rgba(0, 217, 41, .3); background: rgba(0, 217, 41, .06); box-shadow: none; } 48%, 64% { border-color: rgba(0, 255, 70, .9); background: rgba(0, 217, 41, .2); box-shadow: 0 0 24px rgba(0, 217, 41, .35); } }
+    .hv .hv-out-col li:nth-child(1) { animation-delay: .6s, .0s; } .hv .hv-out-col li:nth-child(2) { animation-delay: .7s, .25s; }
+    .hv .hv-out-col li:nth-child(3) { animation-delay: .8s, .5s; } .hv .hv-out-col li:nth-child(4) { animation-delay: .9s, .75s; }
+
+    .hv .hv-hub { animation: hvhub 6s ease-in-out infinite; }
+    @keyframes hvhub { 0%, 100% { box-shadow: 0 0 30px rgba(0, 217, 41, .22); } 40%, 52% { box-shadow: 0 0 60px rgba(0, 255, 70, .6), inset 0 0 22px rgba(0, 217, 41, .35); } }
+    .hv .hv-orbit { position: absolute; inset: -16px; border-radius: 50%; border: 1px dashed rgba(0, 217, 41, .45); animation: hvspin 18s linear infinite; }
+    .hv .hv-orbit::after { content: ""; position: absolute; top: -4px; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: #6BFF92; box-shadow: 0 0 10px #00D929; }
+    @keyframes hvspin { to { transform: rotate(360deg); } }
+    .hv .hv-core { position: absolute; inset: 6px; border-radius: 50%; background: radial-gradient(circle at 50% 35%, rgba(0, 217, 41, .22), transparent 70%); pointer-events: none; }
+    .hv .hv-hub strong, .hv .hv-hub small { position: relative; z-index: 1; }
+
+    @media (max-width: 520px) { .hv .hv-orbit { inset: -10px; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hv, .hv .hv-sheen, .hv .hv-src li, .hv .hv-out-col li, .hv .hv-hub, .hv .hv-orbit, .hv .hv-lines path.hv-comet { animation: none !important; }
+      .hv .hv-lines path.hv-comet { opacity: 0; }
+    }
+    /* "What CAOS is": same buyer review, across industries */
+    .rz-isnot { align-items: center; }
+    .rz-isnot > div:first-child { background: rgba(255, 255, 255, .85); }
+    .rz-isnot > .is-vis { margin: 0; padding: clamp(8px, 2vw, 20px) 0; border: 0; background: none; position: relative; display: flex; flex-direction: column; align-items: center; }
+    .is-vis::before { content: ""; position: absolute; inset: -10% -6%; z-index: 0; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='112' height='200' viewBox='0 0 56 100'><g fill='none' stroke='rgba(16,24,32,0.07)' stroke-width='.6'><path d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100'/><path d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34'/></g></svg>"); background-size: 112px 200px; -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000, transparent 78%); mask-image: radial-gradient(ellipse 75% 70% at 50% 50%, #000, transparent 78%); }
+    .is-vis > * { position: relative; z-index: 1; }
+    .is-tag { align-self: flex-end; margin-bottom: 8px; font: 500 11px/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; color: var(--fx-green-ink); border: 1px solid rgba(0, 120, 40, .35); padding: 5px 8px; }
+    .bv { width: 100%; max-width: 470px; background: rgba(255, 255, 255, .92); border: 1px solid #C9D5DB; border-radius: 2px; box-shadow: 0 30px 60px -40px rgba(16, 24, 32, .35); padding: clamp(14px, 1.8vw, 22px); }
+    .bv-tabs { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 14px; border-bottom: 1px solid #E3EAE7; }
+    .bv-tabs span { padding: 7px 11px; border: 1px solid #C9D5DB; border-radius: 2px; font: 500 12px/1 var(--fx-b); letter-spacing: .03em; color: #5B6B78; background-color: transparent; }
+    .bv-stack { display: grid; }
+    .bv .bv-p { grid-area: 1 / 1; opacity: 0; }
+    .bv .bv-p.p0 { opacity: 1; }
+    .bv-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0 8px; }
+    .bv-top span { font: 500 11.5px/1.2 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; color: #5B6B78; }
+    .bv-top b { font: 400 19px/1.2 var(--fx-d); color: #101820; text-align: right; }
+    .rz-isnot .bv-q { display: block; margin: 0; padding: 0; list-style: none; }
+    .rz-isnot .bv-q li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border: 0; border-bottom: 1px solid #E3EAE7; background: none; font: 400 14.5px/1.3 var(--fx-b); color: #101820; }
+    .bv-t { min-width: 0; }
+    .bv-s { position: relative; flex: none; width: 92px; height: 24px; }
+    .bv-s em { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 500 11.5px/1 var(--fx-b); font-style: normal; letter-spacing: .04em; border-radius: 12px; }
+    .bv-s .o { color: #8A5A00; background: #FFF1D6; border: 1px solid #F0C877; }
+    .bv-s .d { color: #07651F; background: #DDF6E4; border: 1px solid #7FD99A; opacity: 0; }
+    .bv-bar { height: 4px; margin: 16px 0 12px; background: #E3EAE7; border-radius: 2px; overflow: hidden; }
+    .bv-bar i { display: block; height: 100%; width: 4%; background: linear-gradient(90deg, #00A81F, #00D929); }
+    .bv-foot { display: flex; justify-content: space-between; align-items: center; font: 500 11.5px/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; color: #5B6B78; }
+    .bv-st { position: relative; width: 170px; height: 28px; letter-spacing: .02em; text-transform: none; }
+    .bv-st em { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 600 12.5px/1 var(--fx-b); font-style: normal; border-radius: 2px; }
+    .bv-st .s { color: #8A5A00; background: #FFF1D6; border: 1px solid #F0C877; }
+    .bv-st .r { color: #fff; background: #0A7A2B; opacity: 0; box-shadow: 0 0 24px rgba(0, 217, 41, .35); }
+    .bv-cap { margin: 14px 0 0; font: 300 14px/1.4 var(--fx-b); color: #3A4856; text-align: center; }
+    @keyframes bpp0 { 0%, 24% { opacity: 1; } 25%, 99% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes bpt0 { 0%, 24.5% { background-color: #0A1014; color: #fff; } 25%, 99% { background-color: transparent; color: #5B6B78; } 100% { background-color: #0A1014; color: #fff; } }
+    @keyframes bpo0_0 { 0%, 5.5% { opacity: 1; } 6%, 24.7% { opacity: 0; } 25%, 100% { opacity: 1; } }
+    @keyframes bpd0_0 { 0%, 5.5% { opacity: 0; transform: translateY(4px); } 7%, 24.7% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; } }
+    @keyframes bpo0_1 { 0%, 11.25% { opacity: 1; } 11.75%, 24.7% { opacity: 0; } 25%, 100% { opacity: 1; } }
+    @keyframes bpd0_1 { 0%, 11.25% { opacity: 0; transform: translateY(4px); } 12.75%, 24.7% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; } }
+    @keyframes bpo0_2 { 0%, 17% { opacity: 1; } 17.5%, 24.7% { opacity: 0; } 25%, 100% { opacity: 1; } }
+    @keyframes bpd0_2 { 0%, 17% { opacity: 0; transform: translateY(4px); } 18.5%, 24.7% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; } }
+    @keyframes bpb0 { 0%, 0% { width: 4%; } 6.5%, 11.25% { width: 34%; } 12.25%, 17% { width: 67%; } 18%, 24.7% { width: 100%; } 25%, 100% { width: 4%; } }
+    @keyframes bps0 { 0%, 18% { opacity: 1; } 18.6%, 24.7% { opacity: 0; } 25%, 100% { opacity: 1; } }
+    @keyframes bpr0 { 0%, 18% { opacity: 0; } 18.6%, 24.7% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes bpp1 { 0%, 24.99% { opacity: 0; } 26%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes bpt1 { 0%, 24.99% { background-color: transparent; color: #5B6B78; } 25.5%, 49.5% { background-color: #0A1014; color: #fff; } 50%, 100% { background-color: transparent; color: #5B6B78; } }
+    @keyframes bpo1_0 { 0%, 30.5% { opacity: 1; } 31%, 49.7% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes bpd1_0 { 0%, 30.5% { opacity: 0; transform: translateY(4px); } 32%, 49.7% { opacity: 1; transform: none; } 50%, 100% { opacity: 0; } }
+    @keyframes bpo1_1 { 0%, 36.25% { opacity: 1; } 36.75%, 49.7% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes bpd1_1 { 0%, 36.25% { opacity: 0; transform: translateY(4px); } 37.75%, 49.7% { opacity: 1; transform: none; } 50%, 100% { opacity: 0; } }
+    @keyframes bpo1_2 { 0%, 42% { opacity: 1; } 42.5%, 49.7% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes bpd1_2 { 0%, 42% { opacity: 0; transform: translateY(4px); } 43.5%, 49.7% { opacity: 1; transform: none; } 50%, 100% { opacity: 0; } }
+    @keyframes bpb1 { 0%, 25% { width: 4%; } 31.5%, 36.25% { width: 34%; } 37.25%, 42% { width: 67%; } 43%, 49.7% { width: 100%; } 50%, 100% { width: 4%; } }
+    @keyframes bps1 { 0%, 43% { opacity: 1; } 43.6%, 49.7% { opacity: 0; } 50%, 100% { opacity: 1; } }
+    @keyframes bpr1 { 0%, 43% { opacity: 0; } 43.6%, 49.7% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes bpp2 { 0%, 49.99% { opacity: 0; } 51%, 74% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes bpt2 { 0%, 49.99% { background-color: transparent; color: #5B6B78; } 50.5%, 74.5% { background-color: #0A1014; color: #fff; } 75%, 100% { background-color: transparent; color: #5B6B78; } }
+    @keyframes bpo2_0 { 0%, 55.5% { opacity: 1; } 56%, 74.7% { opacity: 0; } 75%, 100% { opacity: 1; } }
+    @keyframes bpd2_0 { 0%, 55.5% { opacity: 0; transform: translateY(4px); } 57%, 74.7% { opacity: 1; transform: none; } 75%, 100% { opacity: 0; } }
+    @keyframes bpo2_1 { 0%, 61.25% { opacity: 1; } 61.75%, 74.7% { opacity: 0; } 75%, 100% { opacity: 1; } }
+    @keyframes bpd2_1 { 0%, 61.25% { opacity: 0; transform: translateY(4px); } 62.75%, 74.7% { opacity: 1; transform: none; } 75%, 100% { opacity: 0; } }
+    @keyframes bpo2_2 { 0%, 67% { opacity: 1; } 67.5%, 74.7% { opacity: 0; } 75%, 100% { opacity: 1; } }
+    @keyframes bpd2_2 { 0%, 67% { opacity: 0; transform: translateY(4px); } 68.5%, 74.7% { opacity: 1; transform: none; } 75%, 100% { opacity: 0; } }
+    @keyframes bpb2 { 0%, 50% { width: 4%; } 56.5%, 61.25% { width: 34%; } 62.25%, 67% { width: 67%; } 68%, 74.7% { width: 100%; } 75%, 100% { width: 4%; } }
+    @keyframes bps2 { 0%, 68% { opacity: 1; } 68.6%, 74.7% { opacity: 0; } 75%, 100% { opacity: 1; } }
+    @keyframes bpr2 { 0%, 68% { opacity: 0; } 68.6%, 74.7% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes bpp3 { 0%, 74.99% { opacity: 0; } 76%, 99% { opacity: 1; } 100%, 100% { opacity: 0; } }
+    @keyframes bpt3 { 0%, 74.99% { background-color: transparent; color: #5B6B78; } 75.5%, 99.5% { background-color: #0A1014; color: #fff; } 100%, 100% { background-color: transparent; color: #5B6B78; } }
+    @keyframes bpo3_0 { 0%, 80.5% { opacity: 1; } 81%, 99.7% { opacity: 0; } 100%, 100% { opacity: 1; } }
+    @keyframes bpd3_0 { 0%, 80.5% { opacity: 0; transform: translateY(4px); } 82%, 99.7% { opacity: 1; transform: none; } 100%, 100% { opacity: 0; } }
+    @keyframes bpo3_1 { 0%, 86.25% { opacity: 1; } 86.75%, 99.7% { opacity: 0; } 100%, 100% { opacity: 1; } }
+    @keyframes bpd3_1 { 0%, 86.25% { opacity: 0; transform: translateY(4px); } 87.75%, 99.7% { opacity: 1; transform: none; } 100%, 100% { opacity: 0; } }
+    @keyframes bpo3_2 { 0%, 92% { opacity: 1; } 92.5%, 99.7% { opacity: 0; } 100%, 100% { opacity: 1; } }
+    @keyframes bpd3_2 { 0%, 92% { opacity: 0; transform: translateY(4px); } 93.5%, 99.7% { opacity: 1; transform: none; } 100%, 100% { opacity: 0; } }
+    @keyframes bpb3 { 0%, 75% { width: 4%; } 81.5%, 86.25% { width: 34%; } 87.25%, 92% { width: 67%; } 93%, 99.7% { width: 100%; } 100%, 100% { width: 4%; } }
+    @keyframes bps3 { 0%, 93% { opacity: 1; } 93.6%, 99.7% { opacity: 0; } 100%, 100% { opacity: 1; } }
+    @keyframes bpr3 { 0%, 93% { opacity: 0; } 93.6%, 99.7% { opacity: 1; } 100%, 100% { opacity: 0; } }
+    .bv .bv-p.p0 { animation: bpp0 28s linear infinite; } .bv-tabs .t0 { animation: bpt0 28s linear infinite; }
+    .bv-p.p0 .bv-bar i { animation: bpb0 28s linear infinite; } .bv-p.p0 .bv-st .s { animation: bps0 28s linear infinite; } .bv-p.p0 .bv-st .r { animation: bpr0 28s linear infinite; }
+    .bv-p.p0 .o.p0r0 { animation: bpo0_0 28s linear infinite; } .bv-p.p0 .d.p0d0 { animation: bpd0_0 28s linear infinite; }
+    .bv-p.p0 .o.p0r1 { animation: bpo0_1 28s linear infinite; } .bv-p.p0 .d.p0d1 { animation: bpd0_1 28s linear infinite; }
+    .bv-p.p0 .o.p0r2 { animation: bpo0_2 28s linear infinite; } .bv-p.p0 .d.p0d2 { animation: bpd0_2 28s linear infinite; }
+    .bv .bv-p.p1 { animation: bpp1 28s linear infinite; } .bv-tabs .t1 { animation: bpt1 28s linear infinite; }
+    .bv-p.p1 .bv-bar i { animation: bpb1 28s linear infinite; } .bv-p.p1 .bv-st .s { animation: bps1 28s linear infinite; } .bv-p.p1 .bv-st .r { animation: bpr1 28s linear infinite; }
+    .bv-p.p1 .o.p1r0 { animation: bpo1_0 28s linear infinite; } .bv-p.p1 .d.p1d0 { animation: bpd1_0 28s linear infinite; }
+    .bv-p.p1 .o.p1r1 { animation: bpo1_1 28s linear infinite; } .bv-p.p1 .d.p1d1 { animation: bpd1_1 28s linear infinite; }
+    .bv-p.p1 .o.p1r2 { animation: bpo1_2 28s linear infinite; } .bv-p.p1 .d.p1d2 { animation: bpd1_2 28s linear infinite; }
+    .bv .bv-p.p2 { animation: bpp2 28s linear infinite; } .bv-tabs .t2 { animation: bpt2 28s linear infinite; }
+    .bv-p.p2 .bv-bar i { animation: bpb2 28s linear infinite; } .bv-p.p2 .bv-st .s { animation: bps2 28s linear infinite; } .bv-p.p2 .bv-st .r { animation: bpr2 28s linear infinite; }
+    .bv-p.p2 .o.p2r0 { animation: bpo2_0 28s linear infinite; } .bv-p.p2 .d.p2d0 { animation: bpd2_0 28s linear infinite; }
+    .bv-p.p2 .o.p2r1 { animation: bpo2_1 28s linear infinite; } .bv-p.p2 .d.p2d1 { animation: bpd2_1 28s linear infinite; }
+    .bv-p.p2 .o.p2r2 { animation: bpo2_2 28s linear infinite; } .bv-p.p2 .d.p2d2 { animation: bpd2_2 28s linear infinite; }
+    .bv .bv-p.p3 { animation: bpp3 28s linear infinite; } .bv-tabs .t3 { animation: bpt3 28s linear infinite; }
+    .bv-p.p3 .bv-bar i { animation: bpb3 28s linear infinite; } .bv-p.p3 .bv-st .s { animation: bps3 28s linear infinite; } .bv-p.p3 .bv-st .r { animation: bpr3 28s linear infinite; }
+    .bv-p.p3 .o.p3r0 { animation: bpo3_0 28s linear infinite; } .bv-p.p3 .d.p3d0 { animation: bpd3_0 28s linear infinite; }
+    .bv-p.p3 .o.p3r1 { animation: bpo3_1 28s linear infinite; } .bv-p.p3 .d.p3d1 { animation: bpd3_1 28s linear infinite; }
+    .bv-p.p3 .o.p3r2 { animation: bpo3_2 28s linear infinite; } .bv-p.p3 .d.p3d2 { animation: bpd3_2 28s linear infinite; }
+    .bv-tabs .t0 { background-color: #0A1014; color: #fff; }
+    @media (prefers-reduced-motion: reduce) {
+      .bv .bv-p, .bv-tabs span, .bv-p .o, .bv-p .d, .bv-bar i, .bv-st em { animation: none !important; }
+      .bv .bv-p.p1, .bv .bv-p.p2, .bv .bv-p.p3 { opacity: 0; }
+      .bv-p.p0 .o { opacity: 0; } .bv-p.p0 .d { opacity: 1; transform: none; } .bv-p.p0 .bv-bar i { width: 100%; } .bv-p.p0 .bv-st .s { opacity: 0; } .bv-p.p0 .bv-st .r { opacity: 1; }
+    }
+    @media (max-width: 520px) { .bv-s { width: 78px; } .bv-top b { font-size: 16px; } .rz-isnot .bv-q li { font-size: 13.5px; } .bv-top { flex-direction: column; gap: 4px; align-items: flex-start; } .bv-top b { text-align: left; } }
+    /* CAOS: "Do you understand your cyber risk?" framing section */
+    .cq-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .cq-copy p:not(.rz-k) {
+      margin: 18px 0 0;
+      font: 300 17px/1.7 var(--fx-b);
+      color: #3A4856;
+      max-width: 54ch;
+    }
+
+    .cq-copy p:not(.rz-k) strong {
+      font-weight: 500;
+      color: #101820;
+    }
+
+    .cq-can h3 {
+      margin: 0 0 18px;
+      font: 500 13px/1.25 var(--fx-b);
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--fx-green-ink);
+    }
+
+    .cq-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      counter-reset: cq;
+    }
+
+    .cq-list li {
+      counter-increment: cq;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 18px 18px 18px 16px;
+      background: #F3F7F5;
+      border: 1px solid #DCE5E1;
+      border-radius: 2px;
+      font: 400 15.5px/1.5 var(--fx-b);
+      color: #101820;
+    }
+
+    .cq-list li::before {
+      content: counter(cq, decimal-leading-zero);
+      flex: none;
+      font: 500 13px/1.6 var(--fx-b);
+      letter-spacing: .06em;
+      color: var(--fx-green-ink);
+    }
+
+    .cq-close {
+      margin-top: clamp(32px, 4vw, 52px);
+      padding: clamp(22px, 3vw, 34px) clamp(22px, 3vw, 40px);
+      background: #0A1014;
+      color: #F5F7F8;
+      border-radius: 2px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 32px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .cq-close p {
+      margin: 0;
+      font: 400 clamp(20px, 2.2vw, 28px)/1.3 var(--fx-d);
+    }
+
+    .cq-close small {
+      font: 500 12.5px/1.3 var(--fx-b);
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--fx-green);
+    }
+
+    .cq-close .cq-link { font: 500 12.5px/1.3 var(--fx-b); letter-spacing: .14em; text-transform: uppercase; color: var(--fx-green); text-decoration: none; border-bottom: 1px solid rgba(0, 217, 41, .5); padding-bottom: 3px; }
+    .cq-close .cq-link:hover { color: #fff; border-color: #fff; }
+    @media (max-width: 860px) {
+      .cq-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .cq-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
     .rz-ar {
       width: 16px;
       height: 16px;
@@ -6883,13 +7159,12 @@
         <div>
           <nav class="rz-crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span
               aria-hidden="true">/</span><span>CAOS&trade; Platform</span></nav>
-          <h1 class="rz-title" id="rz-h">See the risk. <em>Know what it means.</em></h1>
-          <p class="rz-lead">The Cyber Risk Advisory Operating System. Risk, business impact, evidence and action in one
-            view for the people making the decisions.</p>
+          <h1 class="rz-title" id="rz-h">Cyber risk, <em>connected to business decisions.</em></h1>
+          <p class="rz-lead">CAOS&trade; is the Cyber Risk Advisory Operating System: where security information becomes a decision leadership can defend.</p>
           <ul class="rz-badges">
-            <li>Context</li>
-            <li>Evidence</li>
-            <li>Action</li>
+            <li>Exposure</li>
+            <li>Business impact</li>
+            <li>Decision</li>
           </ul>
           <div class="rz-cta"><a class="fx-btn fx-btn--p" href="contact.html">Request a walkthrough <svg class="rz-ar"
                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -6898,31 +7173,78 @@
               </svg></a><a class="rz-link" href="#cie">Explore the platform</a><button type="button"
               class="rz-link rz-lnk-btn" data-open="tofu">Free: evaluation checklist</button></div>
         </div>
-        <div class="rz-card" id="rzCard">
-          <div class="rz-card-top"><span>Cyber intelligence view</span><b>Interactive</b></div>
-          <div class="rz-score">
-            <div>
-              <h2>Risk clarity</h2><small id="rzHint">Illustrative. Select a risk to see it move from a generic label to
-                a decision-ready view.</small>
-            </div>
-            <div class="rz-gauge" role="img" aria-label="Share of risks that are decision-ready"><svg
-                viewBox="0 0 64 64">
-                <circle class="bg" cx="32" cy="32" r="27" />
-                <circle class="fg" id="rzFg" cx="32" cy="32" r="27" />
-              </svg><strong id="rzScore" aria-live="polite">40%</strong></div>
+        <div class="rz-card hv" id="rzCard" role="group" aria-label="Illustration: scattered security information connected by CAOS into business-level views">
+          <div class="rz-card-top"><span>Cyber risk intelligence</span><b>Illustrative</b></div>
+          <span class="hv-sheen" aria-hidden="true"></span>
+          <div class="hv-heads" aria-hidden="true"><span>What you already have</span><span>What leaders need to see</span></div>
+          <div class="hv-stage">
+            <svg class="hv-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <g fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke">
+                <path class="hv-base" d="M34 8.33 C42 8.33 42 50 50 50" />
+                <path class="hv-base" d="M34 25 C42 25 42 50 50 50" />
+                <path class="hv-base" d="M34 41.67 C42 41.67 42 50 50 50" />
+                <path class="hv-base" d="M34 58.33 C42 58.33 42 50 50 50" />
+                <path class="hv-base" d="M34 75 C42 75 42 50 50 50" />
+                <path class="hv-base" d="M34 91.67 C42 91.67 42 50 50 50" />
+                <path class="hv-base hv-base-out" d="M50 50 C58 50 58 12.5 66 12.5" />
+                <path class="hv-base hv-base-out" d="M50 50 C58 50 58 37.5 66 37.5" />
+                <path class="hv-base hv-base-out" d="M50 50 C58 50 58 62.5 66 62.5" />
+                <path class="hv-base hv-base-out" d="M50 50 C58 50 58 87.5 66 87.5" />
+                <path class="hv-comet hv-in hv-i0" pathLength="100" d="M34 8.33 C42 8.33 42 50 50 50" />
+                <path class="hv-comet hv-in hv-i1" pathLength="100" d="M34 25 C42 25 42 50 50 50" />
+                <path class="hv-comet hv-in hv-i2" pathLength="100" d="M34 41.67 C42 41.67 42 50 50 50" />
+                <path class="hv-comet hv-in hv-i3" pathLength="100" d="M34 58.33 C42 58.33 42 50 50 50" />
+                <path class="hv-comet hv-in hv-i4" pathLength="100" d="M34 75 C42 75 42 50 50 50" />
+                <path class="hv-comet hv-in hv-i5" pathLength="100" d="M34 91.67 C42 91.67 42 50 50 50" />
+                <path class="hv-comet hv-out hv-o0" pathLength="100" d="M50 50 C58 50 58 12.5 66 12.5" />
+                <path class="hv-comet hv-out hv-o1" pathLength="100" d="M50 50 C58 50 58 37.5 66 37.5" />
+                <path class="hv-comet hv-out hv-o2" pathLength="100" d="M50 50 C58 50 58 62.5 66 62.5" />
+                <path class="hv-comet hv-out hv-o3" pathLength="100" d="M50 50 C58 50 58 87.5 66 87.5" />
+              </g>
+            </svg>
+            <ul class="hv-col hv-src">
+              <li>Assets</li>
+              <li>Applications</li>
+              <li>Cloud</li>
+              <li>Vendors</li>
+              <li>Assessments</li>
+              <li>Compliance</li>
+            </ul>
+            <div class="hv-hub"><span class="hv-ring" aria-hidden="true"></span><span class="hv-orbit" aria-hidden="true"></span><span class="hv-core" aria-hidden="true"></span><strong>CAOS<sup>&trade;</sup></strong><small>One connected view</small></div>
+            <ul class="hv-col hv-out-col">
+              <li><b>Operations</b><span>What could be disrupted</span></li>
+              <li><b>Customer trust</b><span>What buyers will ask</span></li>
+              <li><b>Revenue</b><span>What deals depend on</span></li>
+              <li><b>Financial exposure</b><span>What to fund first</span></li>
+            </ul>
           </div>
-          <ul class="rz-list" id="rzList">
-            <li><button type="button" data-w="20" aria-pressed="true"><span class="l"><span class="d"></span>Identity
-                  and privileged access</span><span class="s">Decision-ready</span></button></li>
-            <li><button type="button" data-w="20" aria-pressed="true"><span class="l"><span class="d"></span>Critical
-                  supplier dependency</span><span class="s">Decision-ready</span></button></li>
-            <li><button type="button" data-w="20" aria-pressed="false"><span class="l"><span class="d"></span>Recovery
-                  readiness</span><span class="s">Labelled High</span></button></li>
-            <li><button type="button" data-w="20" aria-pressed="false"><span class="l"><span class="d"></span>Customer
-                  data governance</span><span class="s">Labelled High</span></button></li>
-            <li><button type="button" data-w="20" aria-pressed="false"><span class="l"><span class="d"></span>Evidence
-                  and control records</span><span class="s">Labelled High</span></button></li>
-          </ul>
+          <p class="hv-foot">Scattered inputs in. Business-level views out.</p>
+        </div>      </div>
+    </section>
+
+    <section class="rz-sec rz-white" id="cyber-risk-question" aria-labelledby="cq-h">
+      <div class="fx-wrap">
+        <div class="cq-grid">
+          <div class="cq-copy">
+            <p class="rz-k">The question behind the controls</p>
+            <h2 class="rz-h2" id="cq-h">Your organisation has cybersecurity controls. But do you understand your cyber risk?</h2>
+            <p>Buyers and boards don&rsquo;t ask what controls you have. They ask what a gap means for <strong>revenue, customer trust and the next deal.</strong> CAOS connects the answer.</p>
+          </div>
+          <div class="cq-can">
+            <h3>With CAOS, you can</h3>
+            <ul class="cq-list">
+              <li>Know what you own and depend on.</li>
+              <li>See where your exposure sits.</li>
+              <li>Tie technical risk to deals and revenue.</li>
+              <li>Size the financial exposure.</li>
+              <li>Fund what matters first.</li>
+              <li>Show buyers your posture is improving.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cq-close">
+          <p>Move from fragmented security information to informed cyber risk decisions.</p>
+          <a class="cq-link" href="contact.html">Request a walkthrough &rarr;</a>
         </div>
       </div>
     </section>
@@ -7112,30 +7434,6 @@
 
 
 
-    <section class="rz-sec rz-dark" id="decision-briefs" aria-labelledby="rz-per-h">
-      <div class="fx-wrap">
-        <div class="rz-head">
-          <p class="rz-k">One platform, many decisions</p>
-          <h2 class="rz-h2" id="rz-per-h" style="color:#fff">Every role sees what matters to them</h2>
-        </div>
-        <div class="rz-per">
-          <div class="rz-pl" id="rzPl"><button type="button" aria-pressed="true" data-role="ceo">CEO /
-              Founder</button><button type="button" aria-pressed="false" data-role="cfo">CFO / Finance</button><button
-              type="button" aria-pressed="false" data-role="ciso">CISO / Security</button><button type="button"
-              aria-pressed="false" data-role="cto">CTO / Engineering</button><button type="button" aria-pressed="false"
-              data-role="risk">Risk / Compliance</button><button type="button" aria-pressed="false"
-              data-role="sales">Sales / Trust</button><button type="button" aria-pressed="false" data-role="board">Board
-              / Investor</button></div>
-          <div class="rz-pv" id="rzPv" aria-live="polite"><small>Leadership view</small>
-            <h3 id="pT"></h3>
-            <div class="q" id="pQ"></div>
-            <p id="pD"></p>
-            <ul id="pP"></ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="rz-sec rz-white" aria-labelledby="rz-ls-h">
       <div class="fx-wrap">
         <div class="rz-head rz-head--c">
@@ -7197,7 +7495,7 @@
       <div class="fx-wrap">
         <div class="rz-head rz-head--c">
           <p class="rz-k">Where does CAOS fit?</p>
-          <h2 class="rz-h2" id="rz-faq-h">What CAOS is, and is not</h2>
+          <h2 class="rz-h2" id="rz-faq-h">What CAOS is</h2>
         </div>
         <div class="rz-isnot">
           <div>
@@ -7209,16 +7507,60 @@
               <li>A readiness layer for buyer, board, investor and audit scrutiny</li>
             </ul>
           </div>
-          <div class="no">
-            <h3>CAOS is not</h3>
-            <ul>
-              <li>A SIEM</li>
-              <li>An EDR</li>
-              <li>A vulnerability scanner</li>
-              <li>Only a GRC platform</li>
-              <li>Only compliance automation</li>
-            </ul>
-          </div>
+          <figure class="is-vis" role="img" aria-label="Illustration: the same security review across SaaS, fintech, healthcare and manufacturing buyers, where open questions are answered until the deal is cleared for sign-off">
+            <span class="is-tag">Illustrative</span>
+            <div class="bv">
+              <div class="bv-tabs" aria-hidden="true">
+                <span class="t0">SaaS</span>
+                <span class="t1">Fintech</span>
+                <span class="t2">Healthcare</span>
+                <span class="t3">Manufacturing</span>
+              </div>
+              <div class="bv-stack">
+              <div class="bv-p p0">
+                <div class="bv-top"><span>Enterprise buyer</span><b>Security review</b></div>
+                <ul class="bv-q">
+                  <li><span class="bv-t">How do you protect customer data?</span><span class="bv-s"><em class="o p0r0">Open</em><em class="d p0d0">Answered</em></span></li>
+                  <li><span class="bv-t">Can you evidence it today?</span><span class="bv-s"><em class="o p0r1">Open</em><em class="d p0d1">Answered</em></span></li>
+                  <li><span class="bv-t">Who owns the risk?</span><span class="bv-s"><em class="o p0r2">Open</em><em class="d p0d2">Answered</em></span></li>
+                </ul>
+                <div class="bv-bar" aria-hidden="true"><i></i></div>
+                <div class="bv-foot"><span>Deal status</span><b class="bv-st"><em class="s">Stalled in review</em><em class="r">Cleared for sign-off</em></b></div>
+              </div>
+              <div class="bv-p p1">
+                <div class="bv-top"><span>Bank partner &amp; regulator</span><b>Due diligence</b></div>
+                <ul class="bv-q">
+                  <li><span class="bv-t">Is payment data protected end to end?</span><span class="bv-s"><em class="o p1r0">Open</em><em class="d p1d0">Answered</em></span></li>
+                  <li><span class="bv-t">Can you evidence controls today?</span><span class="bv-s"><em class="o p1r1">Open</em><em class="d p1d1">Answered</em></span></li>
+                  <li><span class="bv-t">What if a processor fails?</span><span class="bv-s"><em class="o p1r2">Open</em><em class="d p1d2">Answered</em></span></li>
+                </ul>
+                <div class="bv-bar" aria-hidden="true"><i></i></div>
+                <div class="bv-foot"><span>Deal status</span><b class="bv-st"><em class="s">Stalled in review</em><em class="r">Cleared for sign-off</em></b></div>
+              </div>
+              <div class="bv-p p2">
+                <div class="bv-top"><span>Health system buyer</span><b>Patient-data review</b></div>
+                <ul class="bv-q">
+                  <li><span class="bv-t">Where does patient data live?</span><span class="bv-s"><em class="o p2r0">Open</em><em class="d p2d0">Answered</em></span></li>
+                  <li><span class="bv-t">Who can access it?</span><span class="bv-s"><em class="o p2r1">Open</em><em class="d p2d1">Answered</em></span></li>
+                  <li><span class="bv-t">How fast could you recover?</span><span class="bv-s"><em class="o p2r2">Open</em><em class="d p2d2">Answered</em></span></li>
+                </ul>
+                <div class="bv-bar" aria-hidden="true"><i></i></div>
+                <div class="bv-foot"><span>Deal status</span><b class="bv-st"><em class="s">Stalled in review</em><em class="r">Cleared for sign-off</em></b></div>
+              </div>
+              <div class="bv-p p3">
+                <div class="bv-top"><span>OEM customer</span><b>Supply-chain audit</b></div>
+                <ul class="bv-q">
+                  <li><span class="bv-t">Could an incident stop a production line?</span><span class="bv-s"><em class="o p3r0">Open</em><em class="d p3d0">Answered</em></span></li>
+                  <li><span class="bv-t">Which suppliers are the weak link?</span><span class="bv-s"><em class="o p3r1">Open</em><em class="d p3d1">Answered</em></span></li>
+                  <li><span class="bv-t">Can you evidence recovery?</span><span class="bv-s"><em class="o p3r2">Open</em><em class="d p3d2">Answered</em></span></li>
+                </ul>
+                <div class="bv-bar" aria-hidden="true"><i></i></div>
+                <div class="bv-foot"><span>Deal status</span><b class="bv-st"><em class="s">Stalled in review</em><em class="r">Cleared for sign-off</em></b></div>
+              </div>
+              </div>
+            </div>
+            <p class="bv-cap">Different buyers. Different regulators. One connected answer.</p>
+          </figure>
         </div>
         <div class="rz-faq">
           <details>
