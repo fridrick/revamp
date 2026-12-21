@@ -6,6 +6,37 @@ window.FCT_CONFIG = window.FCT_CONFIG || {};
 window.FCT_CONFIG.formEndpoint = 'https://api.web3forms.com/submit';
 window.FCT_CONFIG.web3formsKey = '4239f39f-9e4a-46df-8d1b-de661ee4ba1a';
 
+/* Email block list (checked in the browser before any form is sent). Blocks public and disposable email domains.
+   domains:   blocks the domain and all its subdomains, e.g. "example.com" also blocks a@mail.example.com
+   addresses: blocks one exact address.  Add entries in lower case. */
+window.FCT_CONFIG.emailBlocklist = {
+  domains: [
+    /* public / personal email providers (work email required) */
+    "gmail.com", "googlemail.com", "yahoo.com", "yahoo.co.in", "yahoo.co.uk", "yahoo.in", "yahoo.fr", "yahoo.de", "yahoo.es", "yahoo.it", "yahoo.com.au", "yahoo.com.br", "ymail.com", "rocketmail.com",
+    "hotmail.com", "hotmail.co.uk", "hotmail.fr", "hotmail.de", "hotmail.es", "hotmail.it", "outlook.com", "outlook.in", "live.com", "live.co.uk", "live.in", "msn.com", "windowslive.com",
+    "aol.com", "aim.com", "icloud.com", "me.com", "mac.com", "protonmail.com", "proton.me", "pm.me", "tutanota.com", "tuta.io", "tutamail.com", "zoho.com", "zohomail.com", "zohomail.in",
+    "gmx.com", "gmx.net", "gmx.de", "gmx.co.uk", "mail.com", "email.com", "usa.com", "inbox.com", "fastmail.com", "fastmail.fm", "hushmail.com", "rediffmail.com", "rediff.com",
+    "yandex.com", "yandex.ru", "mail.ru", "bk.ru", "list.ru", "inbox.ru", "qq.com", "163.com", "126.com", "sina.com", "naver.com", "daum.net", "hanmail.net",
+    "web.de", "t-online.de", "freenet.de", "orange.fr", "wanadoo.fr", "free.fr", "laposte.net", "libero.it", "virgilio.it", "btinternet.com", "sky.com", "talktalk.net", "comcast.net",
+    "verizon.net", "att.net", "sbcglobal.net", "bellsouth.net", "cox.net", "charter.net", "earthlink.net", "juno.com", "optonline.net", "mail.in", "indiatimes.com", "sify.com", "in.com",
+    /* disposable / temporary mail services */
+    "mailinator.com", "mailinator.net", "guerrillamail.com", "guerrillamail.net", "guerrillamail.org", "guerrillamail.biz", "guerrillamail.de", "guerrillamailblock.com", "grr.la", "sharklasers.com", "spam4.me",
+    "10minutemail.com", "10minutemail.net", "10minutemail.co.uk", "20minutemail.com", "30minutemail.com", "tempmail.com", "temp-mail.org", "temp-mail.io", "tempmail.net", "tempmail.dev", "tempmailo.com", "tempr.email", "temp-mails.com",
+    "yopmail.com", "yopmail.net", "yopmail.fr", "cool.fr.nf", "jetable.org", "trashmail.com", "trashmail.net", "trashmail.de", "trashmail.io", "trash-mail.com", "throwawaymail.com", "throwam.com",
+    "getnada.com", "nada.email", "maildrop.cc", "mailnesia.com", "mailcatch.com", "mailsac.com", "mailnull.com", "mintemail.com", "spamgourmet.com", "spamgourmet.net", "tempinbox.com", "dispostable.com", "fakeinbox.com",
+    "fakemail.net", "fakemailgenerator.com", "emailondeck.com", "email-fake.com", "emailfake.com", "dropmail.me", "discard.email", "discardmail.com", "discardmail.de", "mohmal.com", "burnermail.io", "anonaddy.com", "anonaddy.me",
+    "33mail.com", "moakt.com", "moakt.cc", "tmpmail.org", "tmpmail.net", "tmail.ws", "tempail.com", "tempm.com", "tempmailaddress.com", "temporarymail.com", "mytemp.email", "mailtemp.net", "mail-temp.com",
+    "instaddr.win", "inboxkitten.com", "harakirimail.com", "mailforspam.com", "spambox.us", "spamex.com", "spamfree24.org", "spamhole.com", "spaml.com", "incognitomail.org", "mailexpire.com", "mailmoat.com",
+    "mt2015.com", "mvrht.net", "getairmail.com", "airmail.cc", "owlymail.com", "rmqkr.net", "wegwerfmail.de", "wegwerfmail.net", "wegwerfmail.org", "einrot.com", "armyspy.com", "cuvox.de", "dayrep.com", "fleckens.hu",
+    "gustr.com", "jourrapide.com", "rhyta.com", "superrito.com", "teleworm.us", "bugmenot.com", "deadaddress.com", "dodgit.com", "dontreg.com", "e4ward.com", "gishpuppy.com", "haltospam.com", "kasmail.com", "mailzilla.com",
+    "mailtothis.com", "meltmail.com", "nospam.ze.tc", "noclickemail.com", "objectmail.com", "pookmail.com", "quickinbox.com", "safetymail.info", "sogetthis.com", "stuffmail.de", "trbvm.com", "vomoto.com", "zoemail.net"
+    /* add your own domains here, e.g. "spamdomain.com" */
+  ],
+  addresses: [
+    /* add exact addresses here, e.g. "someone@example.com" */
+  ]
+};
+
 /* 1. Adds the access key, a readable subject, the captcha token and flattened fields
       to any request sent to Web3Forms, whether the page posts FormData or JSON. */
 (function () {
@@ -73,16 +104,46 @@ window.FCT_CONFIG.web3formsKey = '4239f39f-9e4a-46df-8d1b-de661ee4ba1a';
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 
-  /* Block a submit until the captcha is solved. Runs before the page's own handlers. */
+  var BLOCKMSG = 'Please use your work email address. Personal, public and temporary email addresses are not accepted.';
+  function say(f, text) {
+    var st = f.querySelector('[role=status],.form-status,[data-status],.ct-st,#formMessage');
+    if (st) { st.textContent = text; st.classList.add('is-visible', 'is-error', 'e'); st.style.display = 'block'; }
+  }
+  /* Returns the first email input whose address or domain is on the block list. */
+  function blockedEmail(f) {
+    var bl = window.FCT_CONFIG.emailBlocklist || {};
+    var doms = (bl.domains || []).map(function (d) { return String(d).trim().toLowerCase().replace(/^@/, ''); });
+    var addrs = (bl.addresses || []).map(function (a) { return String(a).trim().toLowerCase(); });
+    var inputs = f.querySelectorAll('input[type=email]');
+    for (var i = 0; i < inputs.length; i++) {
+      var v = (inputs[i].value || '').trim().toLowerCase();
+      if (!v) continue;
+      var host = v.slice(v.lastIndexOf('@') + 1);
+      if (addrs.indexOf(v) > -1) return inputs[i];
+      for (var j = 0; j < doms.length; j++) {
+        if (doms[j] && (host === doms[j] || host.slice(-(doms[j].length + 1)) === '.' + doms[j])) return inputs[i];
+      }
+    }
+    return null;
+  }
+
+  /* Block a submit until the email is allowed and the captcha is solved. Runs before the page's own handlers. */
   document.addEventListener('submit', function (e) {
     var f = e.target;
-    if (!f || !f.querySelector || !f.querySelector('.fct-captcha')) return;
+    if (!f || !f.querySelector) return;
+    var bad = blockedEmail(f);
+    if (bad) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      bad.setAttribute('aria-invalid', 'true');
+      say(f, BLOCKMSG); try { bad.focus(); } catch (x) {}
+      return;
+    }
+    if (!f.querySelector('.fct-captcha')) return;
     var t = f.querySelector('textarea[name="h-captcha-response"]');
     var v = t && t.value;
     if (!v) {
       e.preventDefault(); e.stopImmediatePropagation();
-      var st = f.querySelector('[role=status],.form-status,[data-status],.ct-st,#formMessage');
-      if (st) { st.textContent = MSG; st.classList.add('is-visible', 'is-error', 'e'); st.style.display = 'block'; }
+      say(f, MSG);
       var w = f.querySelector('.fct-captcha'); if (w) w.scrollIntoView({ block: 'nearest' });
       return;
     }
