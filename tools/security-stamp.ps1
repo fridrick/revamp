@@ -46,17 +46,19 @@ foreach ($f in $pages) {
     if (-not $hashes.Contains($tok)) { $hashes.Add($tok) }
   }
 
+  $hc = ($html -match "<form\b")
+  $hcH = if ($hc) { " https://hcaptcha.com https://*.hcaptcha.com" } else { "" }
   $csp = @(
     "default-src 'self'",
-    ("script-src 'self' " + ($hashes -join ' ')).Trim(),
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+    ("script-src 'self' " + ($hashes -join ' ') + $(if ($hc) { " https://web3forms.com" } else { "" }) + $hcH).Trim(),
+    ("style-src 'self' 'unsafe-inline' https://fonts.googleapis.com" + $hcH),
     "font-src 'self' https://fonts.gstatic.com data:",
     "img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com",
     "connect-src 'self' https:",
     "form-action 'self' https:",
     "base-uri 'self'",
     "object-src 'none'",
-    "frame-src 'none'",
+    $(if ($hc) { "frame-src" + $hcH } else { "frame-src 'none'" }),
     "manifest-src 'self'",
     "media-src 'self'"
   ) -join '; '
