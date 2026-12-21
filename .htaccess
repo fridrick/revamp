@@ -47,9 +47,12 @@ RewriteCond %{HTTP_USER_AGENT} (sqlmap|nikto|nmap|masscan|acunetix|nessus|openva
 RewriteCond %{HTTP_USER_AGENT} ^$
 RewriteRule ^ - [F,L]
 
-# ---- Hot-link protection for PDFs and downloads ---------------------------------------------
+# ---- Gated downloads (lead magnets) ----------------------------------------------------------
+# A file in /assets/downloads/ is served only when the request comes from a page on this site
+# (the link that appears after the form is accepted). Typing or sharing the file URL directly,
+# with no referrer or a foreign one, is refused with 403. The Referer header can be forged, so
+# treat this as a gate against casual access, not as strong access control.
 RewriteCond %{REQUEST_URI} ^/assets/downloads/ [NC]
-RewriteCond %{HTTP_REFERER} !^$
 RewriteCond %{HTTP_REFERER} !^https://(www\.)?fridrickcybertech\.com/ [NC]
 RewriteRule ^ - [F,L]
 </IfModule>
@@ -76,6 +79,7 @@ LimitRequestBody 1048576
   # Downloads: never let the browser sniff or render them in-site context
   <FilesMatch "\.(pdf|csv)$">
     Header always set Content-Disposition "attachment"
+    Header always set X-Robots-Tag "noindex, noarchive, nofollow"
     Header always set Content-Security-Policy "default-src 'none'; sandbox"
   </FilesMatch>
   # security.txt must be readable cross-origin by scanners

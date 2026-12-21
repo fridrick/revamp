@@ -189,8 +189,8 @@ foreach ($s in $summary) { [void]$sm.AppendLine('  <url><loc>' + $s.url + '</loc
 $bots = 'Googlebot', 'Bingbot', 'DuckDuckBot', 'Applebot', 'YandexBot', 'Baiduspider', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'GoogleOther', 'Applebot-Extended', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai', 'xAI-Bot', 'GrokBot', 'DeepSeekBot', 'Meta-ExternalAgent', 'Amazonbot', 'cohere-ai', 'MistralAI-User', 'YouBot', 'CCBot', 'Bytespider'
 $rb = New-Object System.Text.StringBuilder
 [void]$rb.AppendLine('# FRIDRICK CYBER TECH - search engines and AI answer engines are welcome on all public pages.')
-[void]$rb.AppendLine('User-agent: *'); [void]$rb.AppendLine('Allow: /'); [void]$rb.AppendLine('')
-foreach ($b in $bots) { [void]$rb.AppendLine('User-agent: ' + $b); [void]$rb.AppendLine('Allow: /'); [void]$rb.AppendLine('') }
+[void]$rb.AppendLine('User-agent: *'); [void]$rb.AppendLine('Allow: /'); [void]$rb.AppendLine('Disallow: /assets/downloads/'); [void]$rb.AppendLine('')
+foreach ($b in $bots) { [void]$rb.AppendLine('User-agent: ' + $b); [void]$rb.AppendLine('Allow: /'); [void]$rb.AppendLine('Disallow: /assets/downloads/'); [void]$rb.AppendLine('') }
 [void]$rb.AppendLine('# AI-readable summary: ' + $site + 'llms.txt')
 [void]$rb.AppendLine('Sitemap: ' + $site + 'sitemap.xml')
 [IO.File]::WriteAllText((Join-Path $root 'robots.txt'), $rb.ToString(), $utf8)

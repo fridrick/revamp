@@ -1,90 +1,119 @@
 # FRIDRICK CYBER TECH - search engines and AI answer engines are welcome on all public pages.
 User-agent: *
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Applebot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: YandexBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Baiduspider
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: GoogleOther
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: xAI-Bot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: GrokBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: DeepSeekBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: MistralAI-User
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: YouBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: CCBot
 Allow: /
+Disallow: /assets/downloads/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /assets/downloads/
 
 # AI-readable summary: https://fridrickcybertech.com/llms.txt
 Sitemap: https://fridrickcybertech.com/sitemap.xml
