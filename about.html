@@ -3,7 +3,7 @@
 
 <head>
   <!-- fct-security -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' 'sha256-q+6KfB7GBUzcaj8179ZSS/uuqS3UkRDdtO+5FlUuRAU=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src https://hcaptcha.com https://*.hcaptcha.com; manifest-src 'self'; media-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' 'sha256-q+6KfB7GBUzcaj8179ZSS/uuqS3UkRDdtO+5FlUuRAU=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com https://assets.zyrosite.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src https://hcaptcha.com https://*.hcaptcha.com; manifest-src 'self'; media-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script defer src="assets/fct-security.js"></script>
   <script defer src="assets/fct-dial.js"></script>
@@ -7249,6 +7249,11 @@
       position: relative;
       padding: 10px
     }
+    /* About hero: give the photo more of the row */
+    @media (min-width: 1001px) {
+      .rz-hero .rz-grid:has(.ab-fr) { grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); }
+    }
+    .ab-fr .scan { display: none }
 
     .ab-fr::before,
     .ab-fr::after {
@@ -7932,7 +7937,7 @@
               <section class="mm-col"><span class="mm-heading">The firm</span><a class="mm-item" href="about.html"><span
                     class="mm-text-wrap"><span class="mm-title">About the firm</span><span class="mm-desc">Vision,
                       mission, journey and T.R.U.S.T. values.</span></span></a><a class="mm-item"
-                  href="leadership.html"><span class="mm-text-wrap"><span class="mm-title">Delivery team</span><span
+                  href="leadership.html"><span class="mm-text-wrap"><span class="mm-title">Leadership &amp; Team</span><span
                       class="mm-desc">The people and roles accountable for delivery.</span></span></a></section>
               <section class="mm-col"><span class="mm-heading">Recognition and careers</span><a class="mm-item"
                   href="awards.html"><span class="mm-text-wrap"><span class="mm-title">Awards and
@@ -7978,9 +7983,9 @@
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg></a><a class="rz-link" href="#why-different">See how we work</a></div>
         </div>
-        <div class="ab-fr"><span class="scan" aria-hidden="true"></span><img class="ab-ph"
-            src="assets/placeholders/ph-scene.svg" width="640" height="520"
-            alt="Placeholder: FCT team or office photo" loading="eager"></div>
+        <div class="ab-fr"><img class="ab-ph"
+            src="https://assets.zyrosite.com/AQExD7RaWxtQkOPG/chatgpt-image-may-1-2026-11_30_55-am-OXowcxuOIYHPrj8Q.png" width="640" height="427"
+            alt="Boardroom with the FRIDRICK CYBER TECH logo on the wall" loading="eager"></div>
       </div>
     </section>
 
@@ -8583,8 +8588,8 @@
 
     <section class="rz-sec rz-dark" aria-labelledby="rz-f-h">
       <div class="fx-wrap ab-fd">
-        <div><img class="ab-ph" src="assets/placeholders/ph-portrait.svg" width="520"
-            height="640" alt="Placeholder: portrait of Fridrick Charles" loading="lazy">
+        <div><img class="ab-ph" src="https://assets.zyrosite.com/AQExD7RaWxtQkOPG/chatgpt-image-jan-9-2026-12_59_50-pm-FlWaCJGGjqaqHgpF.png" width="520"
+            height="715" alt="Portrait of Fridrick Charles, Founder" loading="lazy">
           <p class="nm">Fridrick Charles</p>
           <p class="rl">Founder &amp; Trust Intelligence Advisor</p><a class="rz-link"
             href="https://www.linkedin.com/in/fridrickcharles/" target="_blank" rel="noopener noreferrer">Connect on
@@ -8807,7 +8812,7 @@
             href="webinars.html">Webinars</a><a href="advisory-faq.html">Advisory FAQs</a><a href="news-insights.html">News &amp; Insights</a>
         </div>
         <div class="footer-col">
-          <h2>Company</h2><a href="about.html">About FCT</a><a href="pricing.html">Pricing</a><a href="trust-center.html">Trust Center</a><a href="leadership.html">Delivery team</a><a
+          <h2>Company</h2><a href="about.html">About FCT</a><a href="pricing.html">Pricing</a><a href="trust-center.html">Trust Center</a><a href="leadership.html">Leadership &amp; Team</a><a
             href="awards.html">Awards</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a>
         </div>
       </div>

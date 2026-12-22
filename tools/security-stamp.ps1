@@ -53,7 +53,7 @@ foreach ($f in $pages) {
     ("script-src 'self' " + ($hashes -join ' ') + $(if ($hc) { " https://web3forms.com" } else { "" }) + $hcH).Trim(),
     ("style-src 'self' 'unsafe-inline' https://fonts.googleapis.com" + $hcH),
     "font-src 'self' https://fonts.gstatic.com data:",
-    "img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com",
+    ("img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com" + $(if ($html -match "assets\.zyrosite\.com") { " https://assets.zyrosite.com" } else { "" })),
     "connect-src 'self' https:",
     "form-action 'self' https:",
     "base-uri 'self'",
