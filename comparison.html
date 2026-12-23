@@ -7212,6 +7212,28 @@
       html body .cp-pan { grid-template-columns: 1fr; }
       html body .cp-tabs { border-radius: 26px; }
     }
+    /* hero positioning map: quadrant style */
+    html body .cp-map { background: none; border: 0; padding: 0; }
+    html body .cp-map .cp-card { background: linear-gradient(165deg, #FFFFFF, #EEF3F1); border-radius: 28px; padding: 18px 18px 10px; box-shadow: 0 40px 70px -36px rgba(0, 0, 0, .7), inset 0 0 0 1px rgba(255, 255, 255, .6); }
+    html body .cp-map figcaption { margin-top: 12px; font-size: 12px; line-height: 1.4; color: #8EA0AD; text-align: center; }
+    .cp-map .cp-gr { fill: none; stroke: #DDE5E1; stroke-width: 1; }
+    .cp-map .cp-frame { fill: none; stroke: #101820; stroke-width: 1.6; }
+    .cp-map .cp-ax { stroke: #101820; stroke-width: 1.4; }
+    .cp-map .cp-q rect { fill: #fff; stroke: #E1EAE6; }
+    .cp-map .cp-q text { fill: #101820; font: 600 13px var(--fx-b); }
+    .cp-map .cp-axl text { fill: #3A4856; font: 500 12px var(--fx-b); }
+    .cp-map .cp-axl .cp-axb { fill: #101820; font: 700 13px var(--fx-b); }
+    .cp-map .cp-arr { fill: none; stroke: #101820; stroke-width: 1.3; stroke-linecap: round; }
+    .cp-map .cp-lg { fill: #101820; font: 500 13px var(--fx-b); }
+    .cp-map .cp-dot { fill: #3A4856; }
+    .cp-map .cp-lb { fill: #101820; font: 500 13px var(--fx-b); }
+    .cp-map .cp-fct { fill: #07C93A; }
+    .cp-map .cp-fl { fill: #07651F; font: 700 14px var(--fx-b); }
+    .cp-map .cp-ring { stroke: #07C93A; }
+    /* disclaimers: small, muted text */
+    html body .cp-src, html body .cp-note, html body .cp-map figcaption { margin-top: 18px; font-size: 12px; line-height: 1.5; font-weight: 400; color: #5C6B77; max-width: 760px; }
+    html body .cp-src a { font-size: inherit; font-weight: 500; color: #3A4856; text-decoration: underline; text-underline-offset: 2px; }
+    html body .cp-map figcaption { margin-top: 12px; color: #8EA0AD; max-width: none; }
   </style>
 </head>
 
@@ -7387,41 +7409,34 @@
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg></a><a class="rz-link" href="#fit">Find what fits you</a></div>
         </div>
-        <figure class="cp-map"><svg viewBox="0 0 560 400" role="img"
-            aria-label="Illustrative positioning map: software-led to advisor-led, and technical outputs to business decisions"
+        <figure class="cp-map"><div class="cp-card"><svg viewBox="0 0 600 540" role="img"
+            aria-label="Illustrative positioning map: software-led to advisor-led, and controls and models to business decisions. Fridrick Cyber Tech sits in the advisor-led, business-decisions quadrant."
             xmlns="http://www.w3.org/2000/svg">
-            <path class="cp-ax" d="M60 20V350H550" />
-            <path class="cp-ax" d="M305.0 20V350M60 185.0H550" stroke-dasharray="4 6" opacity=".5" />
-            <text class="cp-axt" x="60" y="376">Software-led</text><text class="cp-axt" x="550" y="376"
-              text-anchor="end">Advisor-led</text><text class="cp-axt" x="305.0" y="394" text-anchor="middle">How the
-              work is delivered</text>
-            <text class="cp-axt" x="68" y="34">Business decisions</text><text class="cp-axt" x="68" y="342">Controls and
-              models</text>
+            <circle cx="40" cy="26" r="7" class="cp-fct"/><text class="cp-lg" x="54" y="31">Fridrick Cyber Tech</text>
+            <circle cx="236" cy="26" r="7" class="cp-dot"/><text class="cp-lg" x="250" y="31">Other providers and approaches</text>
+            <path class="cp-gr" d="M70 70V470M172 70V470M274 70V470M376 70V470M478 70V470M580 70V470M70 70H580M70 150H580M70 230H580M70 310H580M70 390H580M70 470H580"/>
+            <rect class="cp-frame" x="70" y="70" width="510" height="400"/>
+            <path class="cp-ax" d="M325 70V470M70 270H580"/>
+            <g class="cp-q"><rect x="84" y="84" width="150" height="34"/><text x="159" y="106" text-anchor="middle">Decision platforms</text>
+              <rect x="426" y="84" width="140" height="34"/><text x="496" y="106" text-anchor="middle">Decision advisory</text>
+              <rect x="84" y="422" width="140" height="34"/><text x="154" y="444" text-anchor="middle">Control platforms</text>
+              <rect x="406" y="422" width="160" height="34"/><text x="486" y="444" text-anchor="middle">Assurance and audit</text></g>
+            <g class="cp-axl"><path class="cp-arr" d="M70 502H196M444 502H580M70 502l8-5M70 502l8 5M580 502l-8-5M580 502l-8 5"/>
+              <text x="70" y="524">Software-led</text><text x="325" y="507" text-anchor="middle" class="cp-axb">How the work is delivered</text><text x="580" y="524" text-anchor="end">Advisor-led</text>
+              <path class="cp-arr" d="M30 70V196M30 344V470M30 70l-5 8M30 70l5 8M30 470l-5-8M30 470l5-8"/>
+              <text transform="translate(21 270) rotate(-90)" text-anchor="middle" class="cp-axb">Business decisions</text>
+              <text transform="translate(12 470) rotate(-90)" text-anchor="start">Controls and models</text></g>
             <g class="cp-pt" style="--i:0">
-              <circle class="cp-ring" cx="452" cy="73" r="8" />
-              <circle class="cp-fct" cx="452" cy="73" r="9" /><text class="cp-fl" x="438" y="57"
-                text-anchor="end">Fridrick Cyber Tech</text>
+              <circle class="cp-ring" cx="478" cy="175" r="14" />
+              <circle class="cp-fct" cx="478" cy="175" r="15" /><text class="cp-fl" x="478" y="212" text-anchor="middle">Fridrick Cyber Tech</text>
             </g>
-            <g class="cp-pt" style="--i:1">
-              <circle class="cp-dot" cx="148" cy="159" r="6" /><text class="cp-lb" x="160" y="163">SAFE Security</text>
-            </g>
-            <g class="cp-pt" style="--i:2">
-              <circle class="cp-dot" cx="207" cy="99" r="6" /><text class="cp-lb" x="219" y="103">CyberCube</text>
-            </g>
-            <g class="cp-pt" style="--i:3">
-              <circle class="cp-dot" cx="178" cy="225" r="6" /><text class="cp-lb" x="190" y="229">CyberSaint</text>
-            </g>
-            <g class="cp-pt" style="--i:4">
-              <circle class="cp-dot" cx="119" cy="297" r="6" /><text class="cp-lb" x="131" y="301">Compliance
-                automation</text>
-            </g>
-            <g class="cp-pt" style="--i:5">
-              <circle class="cp-dot" cx="354" cy="271" r="6" /><text class="cp-lb" x="366" y="275">Audit &amp; large
-                consultancies</text>
-            </g>
-          </svg>
-          <figcaption>Illustrative positioning based on each provider&rsquo;s public description. Not a ranking.
-          </figcaption>
+            <g class="cp-pt" style="--i:1"><circle class="cp-dot" cx="162" cy="255" r="13" /><text class="cp-lb" x="182" y="260">SAFE Security</text></g>
+            <g class="cp-pt" style="--i:2"><circle class="cp-dot" cx="223" cy="199" r="13" /><text class="cp-lb" x="243" y="204">CyberCube</text></g>
+            <g class="cp-pt" style="--i:3"><circle class="cp-dot" cx="192" cy="317" r="13" /><text class="cp-lb" x="212" y="322">CyberSaint</text></g>
+            <g class="cp-pt" style="--i:4"><circle class="cp-dot" cx="131" cy="385" r="13" /><text class="cp-lb" x="151" y="383">Compliance</text><text class="cp-lb" x="151" y="400">automation</text></g>
+            <g class="cp-pt" style="--i:5"><circle class="cp-dot" cx="376" cy="350" r="13" /><text class="cp-lb" x="396" y="347">Big Four &amp; large</text><text class="cp-lb" x="396" y="364">consultancies</text></g>
+          </svg></div>
+          <figcaption>Illustrative positioning based on each provider&rsquo;s public description. Not a ranking.</figcaption>
         </figure>
       </div>
     </section>
