@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: readiness worksheet with a checklist and a shield">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1c2b"/><stop offset="1" stop-color="#06121a"/></linearGradient>
+<radialGradient id="gl" cx=".72" cy=".3" r=".6"><stop offset="0" stop-color="#00D929" stop-opacity=".3"/><stop offset="1" stop-color="#00D929" stop-opacity="0"/></radialGradient>
+<linearGradient id="doc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16324a"/><stop offset="1" stop-color="#0c1e2e"/></linearGradient>
+</defs>
+<rect width="900" height="600" fill="url(#bg)"/>
+<rect width="900" height="600" fill="url(#gl)"/>
+<g stroke="#1d3a52" stroke-width="1" opacity=".6"><path d="M0 100H900M0 200H900M0 300H900M0 400H900M0 500H900M150 0V600M300 0V600M450 0V600M600 0V600M750 0V600"/></g>
+<g transform="rotate(-5 400 310)">
+<rect x="210" y="70" width="400" height="470" rx="26" fill="url(#doc)" stroke="#2a5a7a" stroke-width="2"/>
+<rect x="244" y="106" width="150" height="16" rx="8" fill="#22d3ee" opacity=".85"/>
+<rect x="244" y="136" width="260" height="10" rx="5" fill="#2a4a62"/>
+<g font-family="sans-serif">
+<g transform="translate(244 188)"><rect width="34" height="34" rx="9" fill="#00D929"/><path d="m9 18 6 6 11-12" fill="none" stroke="#06210C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="52" y="6" width="220" height="10" rx="5" fill="#cfe0ea"/><rect x="52" y="22" width="150" height="8" rx="4" fill="#3b5a72"/></g>
+<g transform="translate(244 252)"><rect width="34" height="34" rx="9" fill="#00D929"/><path d="m9 18 6 6 11-12" fill="none" stroke="#06210C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="52" y="6" width="200" height="10" rx="5" fill="#cfe0ea"/><rect x="52" y="22" width="120" height="8" rx="4" fill="#3b5a72"/></g>
+<g transform="translate(244 316)"><rect width="34" height="34" rx="9" fill="#00D929"/><path d="m9 18 6 6 11-12" fill="none" stroke="#06210C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="52" y="6" width="236" height="10" rx="5" fill="#cfe0ea"/><rect x="52" y="22" width="170" height="8" rx="4" fill="#3b5a72"/></g>
+<g transform="translate(244 380)"><rect width="34" height="34" rx="9" fill="none" stroke="#3b7fa0" stroke-width="3"/><rect x="52" y="6" width="190" height="10" rx="5" fill="#8fb0c4"/><rect x="52" y="22" width="110" height="8" rx="4" fill="#3b5a72"/></g>
+<g transform="translate(244 444)"><rect width="34" height="34" rx="9" fill="none" stroke="#3b7fa0" stroke-width="3"/><rect x="52" y="6" width="210" height="10" rx="5" fill="#8fb0c4"/><rect x="52" y="22" width="140" height="8" rx="4" fill="#3b5a72"/></g>
+</g>
+</g>
+<g transform="translate(610 90)"><path d="M70 0 140 26v74c0 52-30 88-70 106C30 188 0 152 0 100V26z" fill="#0f2a3d" stroke="#00D929" stroke-width="4"/><path d="m36 100 24 24 46-52" fill="none" stroke="#00D929" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(650 360)"><rect x="0" y="70" width="34" height="60" rx="6" fill="#22d3ee" opacity=".8"/><rect x="50" y="40" width="34" height="90" rx="6" fill="#22d3ee" opacity=".9"/><rect x="100" y="0" width="34" height="130" rx="6" fill="#00D929"/></g>
+</svg>
