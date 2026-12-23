@@ -7216,7 +7216,19 @@
         transition: none
       }
     }
-  </style>
+    /* our approach: process cards */
+    html body .cs2-pr { display: grid; border: 0; background: none; box-shadow: none; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 1120px; margin: 0 auto; }
+    html body .cs2-pr article { position: relative; display: flex; flex-direction: column; min-height: 400px; padding: 30px 26px 24px; border: 0; border-radius: 22px; background: #E3E8EA; color: #101820; box-shadow: none; transition: transform .3s, box-shadow .3s; }
+    html body .cs2-pr article::after { display: none; }
+    html body .cs2-pr article.p1 { background: #00D929; color: #06210C; }
+    html body .cs2-pr article.p3 { background: #101820; color: #fff; }
+    html body .cs2-pr article:hover { transform: translateY(-6px); box-shadow: 0 28px 40px -26px rgba(16, 24, 32, .5); }
+    html body .cs2-pr h3 { margin: 0 0 14px; font: 600 clamp(22px, 2.3vw, 30px)/1.1 var(--fx-b); letter-spacing: -.02em; color: inherit; }
+    html body .cs2-pr p { margin: 0; font-size: 15.5px; line-height: 1.45; font-weight: 400; color: inherit; opacity: .9; }
+    html body .cs2-pr .pn { margin-top: auto; font: 500 clamp(64px, 7.4vw, 104px)/.9 var(--fx-b); letter-spacing: -.05em; color: inherit; }
+    @media (max-width: 960px) { html body .cs2-pr { grid-template-columns: 1fr 1fr; } html body .cs2-pr article { min-height: 300px; } }
+    @media (max-width: 560px) { html body .cs2-pr { grid-template-columns: 1fr; } html body .cs2-pr article { min-height: 230px; } }
+    @media (prefers-reduced-motion: reduce) { html body .cs2-pr article:hover { transform: none; } }  </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
 
@@ -7419,43 +7431,11 @@
           <p class="rz-k">Our approach</p>
           <h2 class="rz-h2" id="rz-w-h">From business pressure to decision confidence</h2>
         </div>
-        <div class="cs2-steps">
-          <article><span class="cs2-n">1</span>
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 17 9 11l4 4 8-8" />
-                <path d="M15 7h6v6" />
-              </svg></div>
-            <h3>Business pressure</h3>
-            <p>A deal, review or board question forces a decision.</p>
-          </article>
-          <article><span class="cs2-n">2</span>
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
-                <circle cx="12" cy="12" r="3" />
-              </svg></div>
-            <h3>Security reality</h3>
-            <p>What controls and evidence actually exist.</p>
-          </article>
-          <article><span class="cs2-n">3</span>
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" />
-                <circle cx="12" cy="12" r="4.5" />
-                <circle cx="12" cy="12" r="1" fill="currentColor" />
-              </svg></div>
-            <h3>Clear priorities</h3>
-            <p>The few gaps that matter most, in order.</p>
-          </article>
-          <article><span class="cs2-n">4</span>
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m5 12.5 4.2 4.2L19 7" />
-              </svg></div>
-            <h3>Decision confidence</h3>
-            <p>Leaders can explain the position and the plan.</p>
-          </article>
+        <div class="cs2-steps cs2-pr">
+          <article class="p1"><h3>Business pressure</h3><p>A deal, review or board question forces a decision.</p><span class="pn" aria-hidden="true">01</span></article>
+          <article class="p2"><h3>Security reality</h3><p>What controls and evidence actually exist.</p><span class="pn" aria-hidden="true">02</span></article>
+          <article class="p3"><h3>Clear priorities</h3><p>The few gaps that matter most, in order.</p><span class="pn" aria-hidden="true">03</span></article>
+          <article class="p4"><h3>Decision confidence</h3><p>Leaders can explain the position and the plan.</p><span class="pn" aria-hidden="true">04</span></article>
         </div>
       </div>
     </section>
