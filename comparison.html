@@ -7177,7 +7177,42 @@
       .gb-c { display: block; text-align: left; border-left: 0; border-top: 1px solid rgba(16, 24, 32, .12); padding: 12px 0 0; margin-top: 12px; }
       .gb-r.k3 .gb-c { border-top-color: rgba(255, 255, 255, .18); }
       .gb-c::before { content: attr(data-l); display: block; margin-bottom: 4px; font: 600 11px/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
-    }  </style>
+    }
+    /* provider by provider: premium treatment */
+    html body .cp-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 6px; margin: 0 0 26px; background: #fff; border: 1px solid #DCE5E1; border-radius: 999px; box-shadow: 0 18px 36px -26px rgba(16, 24, 32, .45), inset 0 1px 0 #fff; }
+    html body .cp-tabs button { border: 0; background: transparent; color: #3A4856; padding: 12px 20px; font-weight: 600; box-shadow: none; }
+    html body .cp-tabs button::before { background: #B7C3CD; width: 8px; height: 8px; }
+    html body .cp-tabs button:hover { background: #EEF4F1; transform: none; }
+    html body .cp-tabs button[aria-selected=true] { background: linear-gradient(160deg, #101820, #0A3D22); color: #fff; box-shadow: 0 12px 22px -12px rgba(10, 61, 34, .8); }
+    html body .cp-tabs button[aria-selected=true]::before { background: #7DF29A; box-shadow: 0 0 0 4px rgba(125, 242, 154, .22); transform: none; }
+
+    html body .cp-pan { counter-reset: pc; grid-template-columns: 1.1fr 1fr 1fr; grid-auto-rows: auto; gap: 18px; overflow: visible; border-radius: 0; }
+    html body .cp-pan > div { position: relative; padding: 30px 30px 32px; border-radius: 26px; border: 1px solid #E1EAE6; background: #fff; box-shadow: 0 24px 40px -30px rgba(16, 24, 32, .4); }
+    html body .cp-pan > div:nth-child(2), html body .cp-pan > div:nth-child(3) { background: #fff; box-shadow: 0 24px 40px -30px rgba(16, 24, 32, .4); }
+    html body .cp-pan .hd { grid-column: 1; grid-row: 1 / 3; display: flex; flex-direction: column; justify-content: flex-end; min-height: 420px; padding: 38px 34px; border: 1px solid rgba(255, 255, 255, .08); color: #fff; background: radial-gradient(circle at 88% 6%, rgba(0, 217, 41, .3), transparent 52%), radial-gradient(circle at 0 100%, rgba(125, 242, 154, .12), transparent 55%), linear-gradient(160deg, #101820, #0A2A1A); box-shadow: 0 36px 60px -34px rgba(10, 42, 26, .8); }
+    html body .cp-pan .hd::before { content: "Provider"; position: absolute; left: 34px; top: 34px; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(125, 242, 154, .45); color: #7DF29A; font: 600 11px/1 var(--fx-b); letter-spacing: .16em; text-transform: uppercase; }
+    html body .cp-pan .hd::after { right: -70px; top: auto; bottom: -90px; width: 280px; height: 280px; background: none; border: 1px solid rgba(125, 242, 154, .18); box-shadow: 0 0 0 36px rgba(125, 242, 154, .05); }
+    html body .cp-pan .hd h3 { font: 400 clamp(28px, 3vw, 40px)/1.1 var(--fx-d); color: #fff; margin: 0 0 16px; }
+    html body .cp-pan .hd h3::before { display: none; }
+    html body .cp-pan .hd p { color: rgba(255, 255, 255, .82); font-size: 15.5px; line-height: 1.6; }
+    html body .cp-pan > div:not(.hd) h3 { display: block; font: 600 12px/1 var(--fx-b); letter-spacing: .14em; text-transform: uppercase; color: #5C6B77; margin: 0 0 14px; }
+    html body .cp-pan > div:not(.hd):not(.us) h3::before { counter-increment: pc; content: "0" counter(pc); display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: 12px; border-radius: 50% !important; background: #EEF3F1 !important; color: #0A3D22; font: 600 12px/1 var(--fx-b); letter-spacing: 0; vertical-align: middle; box-shadow: inset 0 0 0 1px #DCE5E1; }
+    html body .cp-pan > div:nth-child(3) { box-shadow: 0 24px 40px -30px rgba(16, 24, 32, .4), inset 0 3px 0 #E0A23A; }
+    html body .cp-pan > div:not(.hd) p { font-size: 15.5px; line-height: 1.6; color: #2C3A42; }
+    html body .cp-pan .us { background: linear-gradient(165deg, #EAF9EE, #fff 70%); border-color: #BFE8CB; box-shadow: 0 24px 40px -30px rgba(7, 101, 31, .45), inset 0 3px 0 #00D929; }
+    html body .cp-pan .us h3 { color: #07651F; }
+    html body .cp-pan .us h3::before { counter-increment: pc; content: "0" counter(pc); display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: 12px; border-radius: 50%; background: #07651F !important; color: #fff; font: 600 12px/1 var(--fx-b); letter-spacing: 0; box-shadow: none; }
+    html body .cp-pan .us::after { content: "FCT"; position: absolute; right: 24px; top: 26px; padding: 5px 11px; border-radius: 999px; background: #0A3D22; color: #7DF29A; font: 700 10px/1 var(--fx-b); letter-spacing: .16em; }
+    html body .cp-pan .us p { color: #101820; }
+    @media (max-width: 1000px) {
+      html body .cp-pan { grid-template-columns: 1fr 1fr; }
+      html body .cp-pan .hd { grid-column: 1 / -1; grid-row: auto; min-height: 0; padding-top: 80px; }
+    }
+    @media (max-width: 700px) {
+      html body .cp-pan { grid-template-columns: 1fr; }
+      html body .cp-tabs { border-radius: 26px; }
+    }
+  </style>
 </head>
 
 <body>
@@ -7403,9 +7438,9 @@
             role="tab" id="cpt-cube" aria-controls="cpp-cube" aria-selected="false"
             data-k="cube">CyberCube</button><button type="button" role="tab" id="cpt-saint" aria-controls="cpp-saint"
             aria-selected="false" data-k="saint">CyberSaint</button><button type="button" role="tab" id="cpt-big"
-            aria-controls="cpp-big" aria-selected="false" data-k="big">Audit and large consultancies</button><button
+            aria-controls="cpp-big" aria-selected="false" data-k="big">Big Four and large consultancies</button><button
             type="button" role="tab" id="cpt-auto" aria-controls="cpp-auto" aria-selected="false"
-            data-k="auto">Compliance automation</button></div>
+            data-k="auto">Vanta, Drata and Sprinto</button></div>
         <div class="cp-pan" role="tabpanel" id="cpp-safe" aria-labelledby="cpt-safe">
           <div class="hd">
             <h3>SAFE Security</h3>
@@ -7488,9 +7523,8 @@
         </div>
         <div class="cp-pan" role="tabpanel" id="cpp-big" aria-labelledby="cpt-big" hidden>
           <div class="hd">
-            <h3>Audit and large consultancies</h3>
-            <p>Large audit and consulting firms typically focus on compliance, assurance and certification, led by
-              frameworks and controls.</p>
+            <h3>Big Four and large consultancies</h3>
+            <p>The Big Four audit and advisory firms (Deloitte, PwC, EY and KPMG) and other large consultancies typically focus on compliance, assurance and certification, led by frameworks and controls.</p>
           </div>
           <div>
             <h3>Built for</h3>
@@ -7513,9 +7547,8 @@
         </div>
         <div class="cp-pan" role="tabpanel" id="cpp-auto" aria-labelledby="cpt-auto" hidden>
           <div class="hd">
-            <h3>Compliance automation</h3>
-            <p>Compliance automation platforms typically track controls, collect evidence and show readiness against a
-              framework.</p>
+            <h3>Vanta, Drata and Sprinto</h3>
+            <p>Compliance automation platforms such as Vanta, Drata and Sprinto typically connect to a company&rsquo;s systems, track controls, collect evidence and show readiness against frameworks such as SOC 2 and ISO 27001.</p>
           </div>
           <div>
             <h3>Built for</h3>
@@ -7575,9 +7608,6 @@
 <div class="gb-r k2" role="row"><div class="gb-n" role="rowheader"><h3>Typical CRQ</h3><span class="gb-chip">Quantification method</span></div><div class="gb-d"><div class="gb-c" role="cell" data-l="Focus"><p>Financial risk modelling</p></div><div class="gb-c" role="cell" data-l="Core question"><p>What is our financial exposure?</p></div><div class="gb-c" role="cell" data-l="Primary outcome"><p>Board-level exposure estimates</p></div><div class="gb-c" role="cell" data-l="Best fit"><p>Risk quantification and capital allocation</p></div></div></div>
 <div class="gb-r k3" role="row"><div class="gb-n" role="rowheader"><h3>Fridrick Trust Intelligence&trade;</h3><span class="gb-chip">Decision layer that can use GRC evidence and CRQ insights</span></div><div class="gb-d"><div class="gb-c" role="cell" data-l="Focus"><p>Trust, revenue and cyber decision intelligence</p></div><div class="gb-c" role="cell" data-l="Core question"><p>How does cyber risk affect our ability to win, grow and lead?</p></div><div class="gb-c" role="cell" data-l="Primary outcome"><p>Buyer confidence, investor readiness, executive decision support</p></div><div class="gb-c" role="cell" data-l="Best fit"><p>Growth-stage teams facing enterprise, investor and customer due diligence</p></div></div></div>
 </div>
-
-<div class="cp-note"><strong>Important:</strong> Trust Intelligence&trade; does not replace GRC, CRQ, security
-          testing or assurance. It connects relevant inputs to business context, priorities and decisions.</div>
       </div>
     </section>
     <section class="rz-sec rz-white" id="fit" aria-labelledby="rz-s-h">
