@@ -7132,6 +7132,22 @@
       }
     }
 
+    /* Evidence exchange: soft, tall step cards with a coloured number tab and an icon (design reference) */
+    .tc-flow { border: 0; gap: 22px }
+    .tc-flow li { --tc: #0F5C74; display: flex; flex-direction: column; padding: 0 0 24px; border: 0; border-radius: 22px; background: linear-gradient(180deg, #F8FAFB 0%, #E5E9EC 100%); box-shadow: 0 18px 32px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .95); transition: transform .25s ease, box-shadow .25s ease }
+    .tc-flow li:nth-child(2) { --tc: #0B6B52 }
+    .tc-flow li:nth-child(3) { --tc: #07651F }
+    .tc-flow li:nth-child(4) { --tc: #3F7A12 }
+    .tc-flow li:nth-child(5) { --tc: #5B6F0B }
+    .tc-flow li:hover { transform: translateY(-5px); box-shadow: 0 24px 38px rgba(0, 0, 0, .46), inset 0 1px 0 rgba(255, 255, 255, .95) }
+    .tc-flow .n { width: calc(100% - 14px); height: 58px; margin: 30px 0 22px auto; padding-right: 22px; place-items: center end; border-radius: 18px 0 0 18px; background: var(--tc); color: #fff; font: 300 30px/1 var(--fx-b); letter-spacing: .06em; box-shadow: inset 0 -5px 9px rgba(0, 0, 0, .2), 0 5px 12px rgba(0, 0, 0, .2) }
+    .tc-flow h3 { margin: 0 20px 10px; font: 700 13px/1.35 var(--fx-b); letter-spacing: .1em; text-transform: uppercase; color: var(--tc) }
+    .tc-flow p { margin: 0 20px; font-size: 14.5px; line-height: 1.55 }
+    .tc-flow .tcx-ic { margin-top: auto; padding-top: 22px; display: grid; place-items: center; color: var(--tc) }
+    .tc-flow .tcx-ic svg { width: 44px; height: 44px }
+    .tc-flow li::after, .tc-flow.in li::after { display: none }
+    @media (prefers-reduced-motion: reduce) { .tc-flow li { transition: none } .tc-flow li:hover { transform: none } }
+
     .tc-two {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -7754,31 +7770,31 @@
             the answer easier to defend.</p>
         </div>
         <ol class="tc-flow" id="tcFlow">
-          <li style="--i:0"><span class="n">1</span>
+          <li style="--i:0"><span class="n">01</span>
             <h3>Describe the question</h3>
             <p>Name the service being evaluated, the question the reviewer must answer and the period in scope.
               Passwords, access exports and detailed architecture files can wait.</p>
-          </li>
-          <li style="--i:1"><span class="n">2</span>
+          <span class="tcx-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.4M12 16.5v.01"/></svg></span></li>
+          <li style="--i:1"><span class="n">02</span>
             <h3>Agree permitted use</h3>
             <p>Before a document moves, establish whether the recipient may retain a copy, share it internally or
               describe its conclusion to another party.</p>
-          </li>
-          <li style="--i:2"><span class="n">3</span>
+          <span class="tcx-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span></li>
+          <li style="--i:2"><span class="n">03</span>
             <h3>Prepare a proportionate sample</h3>
             <p>Select an example that shows the relevant control and remove unnecessary identifiers. If redaction hides
               the meaning, agree a supervised inspection or an approved written response.</p>
-          </li>
-          <li style="--i:3"><span class="n">4</span>
+          <span class="tcx-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span></li>
+          <li style="--i:3"><span class="n">04</span>
             <h3>Record the limits</h3>
             <p>Say which period, environment and activity the response describes. Note anything that could not be
               verified and who follows up.</p>
-          </li>
-          <li style="--i:4"><span class="n">5</span>
+          <span class="tcx-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h4"/></svg></span></li>
+          <li style="--i:4"><span class="n">05</span>
             <h3>Close the exchange</h3>
             <p>Confirm what the evidence answered, what is outstanding and what happens to shared material after review.
             </p>
-          </li>
+          <span class="tcx-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span></li>
         </ol>
       </div>
     </section>
