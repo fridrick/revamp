@@ -160,9 +160,30 @@ d2.ps1
 # Uncomment these if the repository is (or will become) public, so internal notes, QA reports
 # and handover files are not published.
 #qa/
-#CHANGES_NEEDING_APPROVAL.md
-#PLACEHOLDERS.md
-#LAUNCH_CHECKLIST.md
-#README_FORMS.md
-#HOSTINGER_UPLOAD_INSTRUCTIONS.md
-#CLAUDE.md
+CHANGES_NEEDING_APPROVAL.md
+PLACEHOLDERS.md
+LAUNCH_CHECKLIST.md
+README_FORMS.md
+HOSTINGER_UPLOAD_INSTRUCTIONS.md
+CLAUDE.md
+*.md
+
+# ================================================================ UPLOAD WHITELIST
+# Only the files that belong on the Hostinger site (public_html) go to GitHub. Everything else in the
+# project root is ignored by the first line, then the site files are let back in. Rules above (secrets,
+# backups, build output, ...) still apply inside the folders that are let back in.
+# Ignored on purpose: tools/, posts/, qa/, pages.json, *.md, backup.zip, feedback.md, assets/site.css
+# (the unminified source of site.min.css) and any other file that is not listed below.
+/*
+!/.gitignore
+!/.htaccess
+!/.well-known/
+!/*.html
+!/sitemap.xml
+!/robots.txt
+!/llms.txt
+!/site.webmanifest
+!/en/
+!/industries/
+!/assets/
+/assets/site.css
