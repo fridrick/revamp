@@ -4796,6 +4796,154 @@
       max-width: 60ch;
     }
 
+    /* onion diagram: how trust becomes revenue */
+    .rz-onion {
+      display: grid;
+      grid-template-columns: minmax(280px, 400px) 1fr;
+      gap: clamp(28px, 4vw, 64px);
+      align-items: center;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .rz-read[hidden] { display: none; }
+
+    .rz-oc {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1/1;
+    }
+
+    .rz-oc .l {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      aspect-ratio: 1/1;
+      border-radius: 50%;
+      box-shadow: 0 -2px 10px rgba(6, 40, 38, .18);
+      transition: filter .3s, box-shadow .3s;
+    }
+
+    .rz-oc .l5 { width: 100%; background: #11504D; }
+    .rz-oc .l4 { width: 84%; background: #17625A; }
+    .rz-oc .l3 { width: 68%; background: #1F7566; }
+    .rz-oc .l2 { width: 52%; background: #2F8A73; }
+    .rz-oc .l1 { width: 38%; background: #5CAE78; }
+    .rz-oc .l0 { width: 26%; background: #8BDD7E; }
+
+    .rz-oc b {
+      position: absolute;
+      left: 0;
+      right: 0;
+      transform: translateY(-50%);
+      text-align: center;
+      font: 500 15px/1 var(--fx-b);
+      color: rgba(255, 255, 255, .78);
+      pointer-events: none;
+    }
+
+    .rz-oc b:last-child { color: #0B3A2A; }
+
+    .rz-onion .rz-pipe {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .rz-onion .rz-pipe::before { display: none; }
+
+    .rz-onion .rz-node {
+      display: grid;
+      grid-template-columns: minmax(150px, 210px) 1fr;
+      align-items: center;
+      gap: 22px;
+      padding: 10px 28px 10px 10px;
+      text-align: left;
+      background: #fff;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      box-shadow: 0 8px 22px -16px rgba(16, 24, 32, .45);
+      transition: transform .25s, box-shadow .25s, border-color .25s;
+    }
+
+    .rz-onion .rz-node:hover { transform: translateX(4px); }
+
+    .rz-onion .rz-node[aria-selected="true"] {
+      border-color: var(--nc);
+      box-shadow: 0 14px 30px -16px rgba(16, 24, 32, .55);
+      transform: translateX(8px);
+    }
+
+    .rz-onion .rz-node .o {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      border: 0;
+      padding: 0;
+    }
+
+    .rz-onion .rz-node .t {
+      display: block;
+      padding: 14px 18px;
+      border-radius: 999px;
+      background: var(--nc);
+      color: #fff;
+      font: 600 14px/1.25 var(--fx-b);
+      text-align: center;
+    }
+
+    .rz-onion .rz-node[aria-selected="true"] .t { color: #fff; }
+
+    .rz-onion .rz-node .d {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #3A4856;
+    }
+
+    #rzn0 { --nc: #4FAE5A; }
+    #rzn1 { --nc: #3F9A68; }
+    #rzn2 { --nc: #2F8A73; }
+    #rzn3 { --nc: #1F7566; }
+    #rzn4 { --nc: #17625A; }
+    #rzn5 { --nc: #11504D; }
+    #rzn0 .t { background: #8BDD7E; color: #0B3A2A; }
+    #rzn1 .t { background: #5CAE78; }
+    #rzn0[aria-selected="true"] .t { color: #0B3A2A; }
+
+    .rz-onion:has(#rzn0[aria-selected="true"]) .l0,
+    .rz-onion:has(#rzn1[aria-selected="true"]) .l1,
+    .rz-onion:has(#rzn2[aria-selected="true"]) .l2,
+    .rz-onion:has(#rzn3[aria-selected="true"]) .l3,
+    .rz-onion:has(#rzn4[aria-selected="true"]) .l4,
+    .rz-onion:has(#rzn5[aria-selected="true"]) .l5 {
+      filter: brightness(1.18) saturate(1.1);
+      box-shadow: 0 0 0 3px rgba(139, 221, 126, .7), 0 -2px 10px rgba(6, 40, 38, .18);
+    }
+
+    @media (max-width: 860px) {
+      .rz-onion { grid-template-columns: 1fr; }
+      .rz-oc { max-width: 340px; margin: 0 auto; }
+    }
+
+    @media (max-width: 560px) {
+      .rz-onion .rz-node {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        border-radius: 26px;
+        padding: 10px 10px 16px;
+      }
+      .rz-onion .rz-node .d { padding: 0 8px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rz-onion .rz-node, .rz-oc .l { transition: none; }
+      .rz-onion .rz-node:hover, .rz-onion .rz-node[aria-selected="true"] { transform: none; }
+    }
+
     /* blocker compare */
     .rz-cmp {
       display: grid;
@@ -5969,22 +6117,21 @@
           <h2 class="rz-h2" id="rz-pipe-h">Security should accelerate revenue</h2>
           <p class="rz-p">Select a stage to see what the sprint does there.</p>
         </div>
-        <div class="rz-pipe" role="tablist" aria-label="Sprint stages"><button type="button" role="tab" class="rz-node"
-            id="rzn0" aria-selected="true" aria-controls="rzRead" data-i="0"><span class="o">01</span><span
-              class="t">Security readiness</span><span class="u">Controls mapped</span></button><button type="button"
-            role="tab" class="rz-node" id="rzn1" aria-selected="false" aria-controls="rzRead" data-i="1"><span
-              class="o">02</span><span class="t">Buyer confidence</span><span class="u">Clarity
-              established</span></button><button type="button" role="tab" class="rz-node" id="rzn2"
-            aria-selected="false" aria-controls="rzRead" data-i="2"><span class="o">03</span><span class="t">Security
-              approval</span><span class="u">InfoSec sign-off</span></button><button type="button" role="tab"
-            class="rz-node" id="rzn3" aria-selected="false" aria-controls="rzRead" data-i="3"><span
-              class="o">04</span><span class="t">Procurement</span><span class="u">Less friction</span></button><button
-            type="button" role="tab" class="rz-node" id="rzn4" aria-selected="false" aria-controls="rzRead"
-            data-i="4"><span class="o">05</span><span class="t">Contract signed</span><span class="u">Deal
-              moves</span></button><button type="button" role="tab" class="rz-node" id="rzn5" aria-selected="false"
-            aria-controls="rzRead" data-i="5"><span class="o">06</span><span class="t">Revenue growth</span><span
-              class="u">Upmarket scale</span></button></div>
-        <div class="rz-read" id="rzRead" role="tabpanel" aria-live="polite">
+        <div class="rz-onion">
+          <div class="rz-oc" aria-hidden="true">
+            <span class="l l5"></span><span class="l l4"></span><span class="l l3"></span><span class="l l2"></span><span class="l l1"></span><span class="l l0"></span>
+            <b style="top:8%">06</b><b style="top:24%">05</b><b style="top:40%">04</b><b style="top:55%">03</b><b style="top:68%">02</b><b style="top:87%">01</b>
+          </div>
+          <div class="rz-pipe" role="tablist" aria-label="Sprint stages">
+            <button type="button" role="tab" class="rz-node" id="rzn0" aria-selected="true" aria-controls="rzRead" data-i="0"><span class="o">01</span><span class="t">Security readiness</span><span class="d">Assess your security posture and the buyer&rsquo;s expectations in days 1&ndash;3.</span></button>
+            <button type="button" role="tab" class="rz-node" id="rzn1" aria-selected="false" aria-controls="rzRead" data-i="1"><span class="o">02</span><span class="t">Buyer confidence</span><span class="d">Deliver clear trust documentation that buyers can understand quickly.</span></button>
+            <button type="button" role="tab" class="rz-node" id="rzn2" aria-selected="false" aria-controls="rzRead" data-i="2"><span class="o">03</span><span class="t">Security approval</span><span class="d">Work through the buyer&rsquo;s questionnaire without endless back-and-forth.</span></button>
+            <button type="button" role="tab" class="rz-node" id="rzn3" aria-selected="false" aria-controls="rzRead" data-i="3"><span class="o">04</span><span class="t">Procurement</span><span class="d">Equip your internal champions to defend vendor approval.</span></button>
+            <button type="button" role="tab" class="rz-node" id="rzn4" aria-selected="false" aria-controls="rzRead" data-i="4"><span class="o">05</span><span class="t">Contract signed</span><span class="d">Remove last-mile security blockers before the quarter closes.</span></button>
+            <button type="button" role="tab" class="rz-node" id="rzn5" aria-selected="false" aria-controls="rzRead" data-i="5"><span class="o">06</span><span class="t">Revenue growth</span><span class="d">Turn trust maturity into repeatable upmarket sales.</span></button>
+          </div>
+        </div>
+        <div class="rz-read" id="rzRead" role="tabpanel" aria-live="polite" hidden>
           <div id="rzIc"></div>
           <div><small id="rzStage">Stage 1 of 6</small>
             <h3 id="rzT"></h3>
