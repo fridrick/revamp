@@ -3,7 +3,7 @@
 
 <head>
   <!-- fct-security -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src https://hcaptcha.com https://*.hcaptcha.com; manifest-src 'self'; media-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com https://hcaptcha.com https://*.hcaptcha.com; manifest-src 'self'; media-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script defer src="assets/fct-security.js"></script>
   <script defer src="assets/fct-dial.js"></script>
@@ -1619,7 +1619,7 @@
     /* ---------- CAOS ---------- */
     .cs {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.5fr);
       gap: clamp(32px, 5vw, 72px);
       align-items: center;
     }
@@ -5146,6 +5146,40 @@
     @media (min-width: 961px) {
       html body .hz-fig .hz-stage { transform: scale(1.2); transform-origin: 50% 52%; }
     }
+  
+    /* CAOS product preview video (click-to-play) */
+    html body .cs-shot.cs-vid { aspect-ratio: 16 / 9; background: #0D141A; border: 0; border-radius: 0; box-shadow: none; transform: none; }
+    .cs-play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #0D141A; cursor: pointer; display: block; }
+    .cs-play img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .5s ease, opacity .3s ease; opacity: .85; }
+    .cs-play::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,20,26,.05), rgba(13,20,26,.55)); }
+    .cs-play:hover img { transform: scale(1.03); opacity: 1; }
+    .cs-pl { position: absolute; left: 50%; top: 50%; z-index: 2; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; display: grid; place-items: center; background: #00D929; color: #0D141A; box-shadow: 0 0 0 10px rgba(0,217,41,.18), 0 16px 40px rgba(0,0,0,.45); transition: transform .25s ease; }
+    .cs-pl svg { width: 30px; height: 30px; margin-left: 3px; }
+    .cs-play:hover .cs-pl { transform: scale(1.08); }
+    .cs-play:focus-visible { outline: 3px solid #00D929; outline-offset: -3px; }
+    .cs-iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  
+    /* CAOS section: balanced, blended video */
+    html body .cs { gap: clamp(28px, 4vw, 56px); }
+    html body .cs .fx-h2 { font-size: clamp(30px, 3.1vw, 44px); line-height: 1.12; max-width: 14ch !important; }
+    html body .cs .cs-frame { border: 1px solid rgba(0, 217, 41, .28); border-radius: 22px; background: #0D141A; box-shadow: 0 0 0 1px rgba(255,255,255,.04) inset, 0 50px 110px -40px rgba(0,0,0,.85), 0 0 90px -20px rgba(0, 217, 41, .35); position: relative; }
+    html body .cs .cs-frame::before { content: ""; position: absolute; inset: -40px; z-index: -1; background: radial-gradient(60% 60% at 70% 50%, rgba(0,217,41,.16), transparent 70%); pointer-events: none; }
+    html body .cs .cs-iframe { pointer-events: none; }
+    html body .cs .cs-cap { margin-top: 12px; font: 500 12px/1 var(--fx-b); letter-spacing: .06em; color: var(--fx-mute); }
+  
+    html body .cs .cs-cap { margin: 0; padding: 11px 16px; background: #0D141A; }
+    @media (min-width: 1200px) { html body .cs .cs-frame { margin-right: clamp(-150px, -8vw, -60px) !important; } }
+  
+    /* Crop YouTube's overlay bars (title, copy link, More videos, logo) out of view; video stays fully visible */
+    html body .cs .cs-shot.cs-vid { overflow: hidden; }
+    html body .cs .cs-iframe { top: -24%; height: 148%; }
+    html body .cs .cs-snd { position: absolute; right: 14px; bottom: 14px; z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; background: rgba(13,20,26,.72); backdrop-filter: blur(8px); color: #fff; font: 600 12px/1 var(--fx-b); letter-spacing: .04em; cursor: pointer; transition: background .2s, border-color .2s; }
+    html body .cs .cs-snd svg { width: 16px; height: 16px; }
+    html body .cs .cs-snd .w { opacity: .35; }
+    html body .cs .cs-snd.is-on { background: #00D929; border-color: #00D929; color: #0D141A; }
+    html body .cs .cs-snd.is-on .w { opacity: 1; }
+    html body .cs .cs-snd:hover { border-color: #00D929; }
+    html body .cs .cs-snd:focus-visible { outline: 3px solid #00D929; outline-offset: 2px; }
   </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
@@ -5821,10 +5855,9 @@
           <div class="cs">
             <div>
               <p class="fx-kicker">Technology that supports the advisory</p>
-              <h2 class="fx-h2" id="caos-h" style="max-width:16ch">CAOS&#8482; connects cyber risk to the decisions
+              <h2 class="fx-h2" id="caos-h" style="max-width:18ch">CAOS&#8482; connects cyber risk to the decisions
                 leaders need to make.</h2>
-              <p class="fx-lead">CAOS is FCT's Cyber Risk Advisory Operating System. It supports a structured view of
-                business context, risk scenarios, prioritisation and decision outputs.</p>
+              <p class="fx-lead">CAOS is FCT's Cyber Risk Advisory Operating System.</p>
               <ul class="cs-list">
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
@@ -5852,13 +5885,12 @@
                 </svg></a>
             </div>
             <figure class="cs-frame" style="margin:0">
-              <div class="cs-bar"><i></i><i></i><i></i><span>CAOS &#183; product preview</span></div>
-              <div class="cs-shot">
-                <!-- Replace the placeholder below with a real screenshot of the current build:
-                     <img src="assets/caos-preview.webp" width="1600" height="1000" alt="CAOS showing business context, risk scenarios and decision outputs" loading="lazy"> -->
-                <img src="assets/placeholders/ph-caos.svg" width="1600" height="1000" alt="Illustrative mock-up of a CAOS-style dashboard: business context, loss exceedance curve and decision outputs. Replace with a screenshot of the current build." loading="lazy">
+              
+              <div class="cs-shot cs-vid">
+                <iframe class="cs-iframe" tabindex="-1" src="https://www.youtube-nocookie.com/embed/E_AJpp18zuw?start=3&amp;autoplay=1&amp;mute=1&amp;enablejsapi=1&amp;loop=1&amp;playlist=E_AJpp18zuw&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;iv_load_policy=3&amp;disablekb=1" title="CAOS product preview video" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                <button type="button" class="cs-snd" data-yt-sound aria-pressed="false" aria-label="Toggle video sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><span>Sound off</span></button>
               </div>
-            </figure>
+            <figcaption class="cs-cap">CAOS &#183; product preview</figcaption></figure>
           </div>
         </div>
       </section>
@@ -6515,6 +6547,7 @@
   <script defer src="assets/section-navigation.js"></script>
   <script defer src="assets/fct-forms.js"></script>
   <script defer src="assets/fct-motion.js"></script>
+  <script defer src="assets/video-sound.js"></script>
 
   <script>
     (function () {
