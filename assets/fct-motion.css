@@ -936,3 +936,60 @@ html body .rz-hero--img::after { background: linear-gradient(90deg, rgba(26, 26,
   html body .rz-hero--img .rz-hbg { width: 100%; opacity: .42; -webkit-mask-image: linear-gradient(180deg, #000 0, rgba(0, 0, 0, .55) 60%, transparent); mask-image: linear-gradient(180deg, #000 0, rgba(0, 0, 0, .55) 60%, transparent); }
   html body .rz-hero--img .rz-grid > div:first-child { max-width: none; }
 }
+
+/* ---- Hero visuals: glass panel with floating orbs (services, product, industry, situation, stage pages) ---- */
+html body .rz-hero .rz-card:not(.ct-card),
+html body .rz-hero .pg-vis,
+html body .rz-hero .tc-vis,
+html body .rz-hero .cr-vis {
+  position: relative;
+  overflow: visible;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  background: linear-gradient(160deg, rgba(255, 255, 255, .10), rgba(255, 255, 255, .03));
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: 0 46px 90px -34px rgba(0, 0, 0, .75), inset 0 1px 0 rgba(255, 255, 255, .2), inset 0 0 0 1px rgba(255, 255, 255, .03);
+}
+html body .rz-hero .rz-card.ct-card { border-radius: 26px; }
+/* floating orbs */
+html body .rz-hero .rz-card:not(.ct-card):not(.hv)::before,
+html body .rz-hero .pg-vis::before,
+html body .rz-hero .tc-vis::before,
+html body .rz-hero .cr-vis::before {
+  content: ""; position: absolute; right: -62px; bottom: -64px; width: 92px; height: 92px; border-radius: 50%; z-index: -1;
+  background: radial-gradient(circle at 32% 30%, #B8FFC9, #00D929 55%, #07651F 100%);
+  box-shadow: 0 24px 40px -14px rgba(0, 217, 41, .55);
+  animation: heroOrbA 7s ease-in-out infinite;
+}
+html body .rz-hero .rz-card:not(.ct-card)::after,
+html body .rz-hero .pg-vis::after,
+html body .rz-hero .tc-vis::after,
+html body .rz-hero .cr-vis::after {
+  content: "\25CF  Decision-ready"; position: absolute; left: 26px; bottom: -34px; padding: 9px 16px; border-radius: 999px;
+  background: rgba(255, 255, 255, .94); color: #0A3D22; font: 700 12px/1 var(--fx-b, system-ui, sans-serif); letter-spacing: .04em;
+  box-shadow: 0 18px 30px -14px rgba(0, 0, 0, .6); white-space: pre;
+  animation: heroOrbB 6s ease-in-out infinite;
+}
+html body .rz-hero .rz-card.ct-card::before { content: ""; position: absolute; right: -40px; bottom: -42px; width: 84px; height: 84px; border-radius: 50%; z-index: -1; background: radial-gradient(circle at 32% 30%, #B8FFC9, #00D929 60%, #07651F); animation: heroOrbA 7s ease-in-out infinite; }
+@keyframes heroOrbA { 50% { transform: translate(-8px, -10px); } }
+@keyframes heroOrbB { 50% { transform: translateY(-8px); } }
+/* inner rows become soft glass tiles */
+html body .rz-hero .pgv-r, html body .rz-hero .rz-ins, html body .rz-hero .rz-list li button { border-radius: 16px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .1); }
+@media (prefers-reduced-motion: reduce) {
+  html body .rz-hero .rz-card::before, html body .rz-hero .rz-card::after, html body .rz-hero .pg-vis::before, html body .rz-hero .pg-vis::after,
+  html body .rz-hero .tc-vis::before, html body .rz-hero .tc-vis::after, html body .rz-hero .cr-vis::before, html body .rz-hero .cr-vis::after { animation: none; }
+}
+@media (max-width: 1000px) {
+  html body .rz-hero .rz-card:not(.ct-card)::before, html body .rz-hero .pg-vis::before, html body .rz-hero .tc-vis::before, html body .rz-hero .cr-vis::before { right: -12px; bottom: -34px; width: 72px; height: 72px; }
+}
+/* CAOS hero card already uses ::before for its dot grid: orb goes on ::after instead */
+html body .rz-hero .rz-card.hv::after { content: ""; left: auto; right: -50px; top: auto; bottom: -54px; width: 100px; height: 100px; padding: 0; border-radius: 50%; z-index: -1; background: radial-gradient(circle at 32% 30%, #B8FFC9, #00D929 55%, #07651F 100%); box-shadow: 0 24px 40px -14px rgba(0, 217, 41, .55); animation: heroOrbA 7s ease-in-out infinite; }
+/* Hero glass visuals: keep orb and chip clear of card text */
+html body .rz-hero .tc-vis::after, html body .rz-hero .cr-vis::after { display: none; }
+html body .rz-hero .tc-vis::before, html body .rz-hero .cr-vis::before { right: -52px; bottom: -56px; width: 84px; height: 84px; }
+html body .rz-hero .pg-vis, html body .rz-hero .rz-card:not(.ct-card) { margin-bottom: 8px; }
+@media (max-width: 1000px) {
+  html body .rz-hero .rz-card:not(.ct-card)::before, html body .rz-hero .pg-vis::before, html body .rz-hero .tc-vis::before, html body .rz-hero .cr-vis::before { right: -8px; bottom: -40px; width: 64px; height: 64px; }
+  html body .rz-hero .rz-card:not(.ct-card)::after, html body .rz-hero .pg-vis::after { bottom: -30px; }
+}
