@@ -6786,7 +6786,32 @@
         stroke-dashoffset: 0;
       }
     }
-  </style>
+    /* engagement process: arc infographic */
+    .crq-arc { position: relative; max-width: 1040px; margin: 0 auto; aspect-ratio: 1000/640; }
+    .crq-arc .bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .crq-arc .top { position: absolute; left: 36%; top: 6%; width: 36%; }
+    .crq-arc .top b { display: block; font: 400 clamp(22px, 3.6vw, 40px)/1 var(--fx-d); color: #101820; }
+    .crq-arc .top span { display: block; margin-top: 8px; font-size: clamp(11px, 1.3vw, 15px); color: #3A4856; }
+    .crq-arc .rn { position: absolute; transform: translate(-50%, -50%); font: 500 clamp(9px, 1.2vw, 14px)/1 var(--fx-b); color: #0B3A2A; }
+    .crq-arc .rn.r1, .crq-arc .rn.r2 { color: #fff; }
+    .crq-arc .bl { position: absolute; transform: translateY(-50%); font: 600 clamp(8px, 1vw, 12px)/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; color: #fff; white-space: nowrap; }
+    .crq-arc .bl.r0 { color: #0B3A2A; }
+    .crq-arc .ph { position: absolute; top: 65%; width: 25%; text-align: right; }
+    .crq-arc .ph .ic svg { width: clamp(18px, 2.6vw, 30px); height: clamp(18px, 2.6vw, 30px); color: #07651F; margin-left: auto; display: block; }
+    .crq-arc .ph .crq-tag { display: inline-block; margin-top: 6px; background: none; border: 0; padding: 0; font-size: clamp(8px, .95vw, 11px); letter-spacing: .12em; text-transform: uppercase; color: #07651F; }
+    .crq-arc .ph h3 { margin: 4px 0 6px; font: 600 clamp(11px, 1.5vw, 17px)/1.2 var(--fx-b); color: #101820; }
+    .crq-arc .ph ul { list-style: none; margin: 0; padding: 0; }
+    .crq-arc .ph li { font-size: clamp(9px, 1.08vw, 13px); line-height: 1.45; color: #3A4856; }
+    @media (max-width: 900px) {
+      .crq-arc { aspect-ratio: auto; display: grid; gap: 14px; }
+      .crq-arc .bg, .crq-arc .rn, .crq-arc .bl, .crq-arc .top { display: none; }
+      .crq-arc .ph { position: static; width: auto; text-align: left; padding: 20px 22px; background: #fff; border-radius: 22px; border-left: 6px solid var(--pc); box-shadow: 0 14px 30px -22px rgba(16, 24, 32, .3); }
+      .crq-arc .ph .ic svg { margin-left: 0; width: 28px; height: 28px; }
+      .crq-arc .ph.p0 { --pc: #8BDD7E; } .crq-arc .ph.p1 { --pc: #2F8A73; } .crq-arc .ph.p2 { --pc: #07651F; }
+      .crq-arc .ph h3 { font-size: 18px; }
+      .crq-arc .ph li { font-size: 15px; }
+      .crq-arc .ph .crq-tag { font-size: 12px; }
+    }  </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
 
@@ -7147,29 +7172,12 @@
           <h2 class="crq-h2" id="rz-ph-h">How the engagement works</h2>
           <p>Three phases, from first conversation to a report your board can use.</p>
         </div>
-        <div class="crq-steps">
-          <article class="crq-step">
-            <div class="tx"><b class="no" aria-hidden="true">01</b><span class="crq-tag">Phase 1 &middot; Week 1</span>
-              <h3>Business risk discovery</h3>
-              <ul><li>Critical business operations</li><li>Revenue dependencies</li><li>Exposure scenarios</li><li>Operational vulnerabilities</li></ul></div>
-            <div class="vs" aria-hidden="true"><div class="crq-nodes"><span>Operations</span><i></i><span>Revenue</span><i></i><span class="g">Scenarios</span></div></div>
-          </article>
-          <article class="crq-step">
-            <div class="tx"><b class="no" aria-hidden="true">02</b><span class="crq-tag">Phase 2</span>
-              <h3>Financial exposure modelling</h3>
-              <ul><li>Potential loss exposure</li><li>Probable business impact</li><li>Operational disruption costs</li><li>Control effectiveness testing</li></ul></div>
-            <div class="vs" aria-hidden="true">
-              <svg viewBox="0 0 260 120" class="crq-cv"><defs><linearGradient id="crqg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00D929" stop-opacity=".35"/><stop offset="1" stop-color="#00D929" stop-opacity="0"/></linearGradient></defs>
-                <path d="M10 14C60 16 90 44 130 66S200 100 250 108V112H10Z" fill="url(#crqg)"/><path class="ln" d="M10 14C60 16 90 44 130 66S200 100 250 108" fill="none" stroke="#00D929" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="130" cy="66" r="6" fill="#fff" stroke="#00D929" stroke-width="3"/><circle cx="205" cy="96" r="6" fill="#fff" stroke="#00D929" stroke-width="3"/></svg>
-            </div>
-          </article>
-          <article class="crq-step">
-            <div class="tx"><b class="no" aria-hidden="true">03</b><span class="crq-tag">Phase 3 &middot; Week 4</span>
-              <h3>Executive intelligence reporting</h3>
-              <ul><li>Quantified exposure insights</li><li>Investment prioritisation guidance</li><li>Board-ready reporting</li><li>Strategic risk narratives</li></ul></div>
-            <div class="vs" aria-hidden="true"><div class="crq-rep sm"><b>Board-ready report</b><span class="ln"></span><span class="ln s"></span><span class="ln"></span><div class="tg"><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg> Delivered</em></div></div></div>
-          </article>
+        <div class="crq-arc">
+          <svg class="bg" viewBox="0 0 1000 640" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M300 20A180 180 0 0 0 300 380L420 380L420 334L300 334A134 134 0 0 1 300 66Z" fill="#8BDD7E"/><path d="M420 380V610" stroke="#8BDD7E" stroke-width="2" fill="none"/><circle cx="420" cy="616" r="7" fill="#8BDD7E"/><path d="M300 70A130 130 0 0 0 300 330L690 330L690 286L300 286A86 86 0 0 1 300 114Z" fill="#2F8A73"/><path d="M690 330V610" stroke="#2F8A73" stroke-width="2" fill="none"/><circle cx="690" cy="616" r="7" fill="#2F8A73"/><path d="M300 118A82 82 0 0 0 300 282L960 282L960 238L300 238A38 38 0 0 1 300 162Z" fill="#07651F"/><path d="M960 282V610" stroke="#07651F" stroke-width="2" fill="none"/><circle cx="960" cy="616" r="7" fill="#07651F"/></svg>
+          <div class="top"><b>2&ndash;4 weeks</b><span>From first conversation to a board-ready report</span></div>
+          <b class="rn r0" aria-hidden="true" style="left:14.3%;top:31.25%">01</b><b class="rn r1" aria-hidden="true" style="left:19.2%;top:31.25%">02</b><b class="rn r2" aria-hidden="true" style="left:24%;top:31.25%">03</b>
+          <span class="bl r0" aria-hidden="true" style="right:59.6%;top:55.78%">Phase 1 &middot; Week 1</span><span class="bl r1" aria-hidden="true" style="right:32.6%;top:48.12%">Phase 2</span><span class="bl r2" aria-hidden="true" style="right:5.6%;top:40.62%">Phase 3 &middot; Week 4</span>
+          <div class="ph p0" style="left:15.4%"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span><span class="crq-tag">Phase 1 &middot; Week 1</span><h3>Business risk discovery</h3><ul><li>Critical business operations</li><li>Revenue dependencies</li><li>Exposure scenarios</li><li>Operational vulnerabilities</li></ul></div><div class="ph p1" style="left:42.4%"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V5M16 20v-8M22 20H2"/></svg></span><span class="crq-tag">Phase 2</span><h3>Financial exposure modelling</h3><ul><li>Potential loss exposure</li><li>Probable business impact</li><li>Operational disruption costs</li><li>Control effectiveness testing</li></ul></div><div class="ph p2" style="left:69.4%"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span><span class="crq-tag">Phase 3 &middot; Week 4</span><h3>Executive intelligence reporting</h3><ul><li>Quantified exposure insights</li><li>Investment prioritisation guidance</li><li>Board-ready reporting</li><li>Strategic risk narratives</li></ul></div>
         </div>
       </div>
     </section>
