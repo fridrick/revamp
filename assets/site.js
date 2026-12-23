@@ -72,6 +72,12 @@
           closeMenus(item);
           item.classList.toggle('is-open', !wasOpen);
           btn.setAttribute('aria-expanded', String(!wasOpen));
+          if (!wasOpen && window.innerWidth <= 900) {
+            var sheet = item.closest(".nav-links");
+            requestAnimationFrame(function () {
+              if (sheet) sheet.scrollTo({ top: Math.max(0, item.offsetTop - 4), behavior: "smooth" });
+            });
+          }
         });
         btn.addEventListener('keydown', function (e) {
           if (e.key === 'Enter' || e.key === ' ') {
