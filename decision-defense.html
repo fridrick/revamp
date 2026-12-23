@@ -5870,7 +5870,19 @@
       .dd-vs .s b { font-size: 14px; margin: 0; }
       .dd-vs .s span { font-size: 14px; }
     }
-  </style>
+    /* monthly advisory: capsule cards */
+    html body .dd-rhy.dd-cap { gap: 22px; align-items: start; padding-bottom: 8px; }
+    html body .dd-cap article { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 30px 22px 70px; min-height: 370px; border-radius: 140px; background: linear-gradient(180deg, #fff, #EDF1F3); box-shadow: 0 26px 38px -24px rgba(16, 24, 32, .38), inset 0 2px 0 #fff; }
+    html body .dd-cap article:nth-child(even) { margin-top: 44px; }
+    html body .dd-cap .bd { display: grid; place-items: center; width: 92px; height: 92px; border-radius: 50%; background: #fff; color: #07651F; box-shadow: 0 14px 22px -10px rgba(16, 24, 32, .35), inset 0 -4px 8px rgba(16, 24, 32, .06); margin-bottom: 22px; }
+    html body .dd-cap .bd svg { width: 40px; height: 40px; }
+    html body .dd-cap .crq-tag { background: none; border: 0; padding: 0; font: 700 13px/1 var(--fx-b); letter-spacing: .14em; text-transform: uppercase; color: #07651F; }
+    html body .dd-cap p { margin: 14px 0 0; font-size: 14px; line-height: 1.55; color: #3A4856; }
+    html body .dd-rhy.dd-cap.in-view article { transition: transform .3s, box-shadow .3s; }
+    html body .dd-rhy.dd-cap.in-view article:hover { transform: translateY(-6px); }
+    @media (max-width: 1000px) { html body .dd-cap article:nth-child(even) { margin-top: 0; } html body .dd-cap article { border-radius: 90px; } }
+    @media (max-width: 560px) { html body .dd-cap article { border-radius: 60px; padding-bottom: 40px; } }
+    @media (prefers-reduced-motion: reduce) { html body .dd-rhy.dd-cap.in-view article:hover { transform: none; } }  </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
 
@@ -6202,11 +6214,11 @@
           <span class="crq-pill">A monthly advisory relationship</span>
           <h2 class="crq-h2" id="rz-rhy-h">A leadership rhythm that keeps risk decisions moving</h2>
         </div>
-        <div class="dd-rhy">
-          <article style="--i:0"><span class="crq-tag">Monthly</span><p>Executive risk review, priority decisions, action ownership and progress against the agreed roadmap.</p></article>
-          <article style="--i:1"><span class="crq-tag">Ongoing</span><p>Advisory access for material security decisions, architecture and supplier questions, risk escalations and buyer scrutiny.</p></article>
-          <article style="--i:2"><span class="crq-tag">Quarterly</span><p>Risk appetite and exposure review, investment priorities, scenario refresh and leadership reporting.</p></article>
-          <article style="--i:3"><span class="crq-tag">As required</span><p>Support for enterprise security reviews, investor diligence, compliance milestones and significant business changes.</p></article>
+        <div class="dd-rhy dd-cap">
+          <article style="--i:0"><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><span class="crq-tag">Monthly</span><p>Executive risk review, priority decisions, action ownership and progress against the agreed roadmap.</p></article>
+          <article style="--i:1"><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="crq-tag">Ongoing</span><p>Advisory access for material security decisions, architecture and supplier questions, risk escalations and buyer scrutiny.</p></article>
+          <article style="--i:2"><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V5M16 20v-8M22 20H2"/><path d="m4 7 6-4 6 5 5-3"/></svg></span><span class="crq-tag">Quarterly</span><p>Risk appetite and exposure review, investment priorities, scenario refresh and leadership reporting.</p></article>
+          <article style="--i:3"><span class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="crq-tag">As required</span><p>Support for enterprise security reviews, investor diligence, compliance milestones and significant business changes.</p></article>
         </div>
         <p class="dd-note">Cadence, response times, deliverables, exclusions and advisory hours are agreed in the statement of work. This is advisory, not a 24x7 SOC, an incident-response retainer or a guarantee that incidents will not occur.</p>
       </div>
