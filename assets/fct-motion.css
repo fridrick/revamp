@@ -1003,3 +1003,46 @@ html body .rz-hero .pgv-r { padding: 14px 16px; margin-top: 8px; }
 html body .rz-hero .pgv-r:first-of-type { margin-top: 0; }
 html body .rz-hero .rz-cta .rz-lnk-btn, html body .rz-hero .rz-cta a.rz-link { padding: 0 0 6px; border-bottom: 1px solid rgba(255, 255, 255, .4); font: 600 12.5px/1 var(--fx-b); letter-spacing: .1em; text-transform: uppercase; color: #fff; }
 html body .rz-hero .rz-cta .rz-lnk-btn:hover, html body .rz-hero .rz-cta a.rz-link:hover { color: var(--fx-green); border-color: var(--fx-green); }
+
+/* ---- Mobile: full-height menu sheet, consistent text alignment, centred CTAs ---- */
+@media (max-width: 900px) {
+  html body header#siteHeader .container.nav .nav-links { inset: calc(56px + env(safe-area-inset-top)) 0 0 0; max-height: none; height: auto; border: 0; border-top: 1px solid rgba(122,153,164,.22); border-radius: 0; padding: 6px 20px calc(28px + env(safe-area-inset-bottom)); background: #0D1318; box-shadow: none; }
+  html body header#siteHeader .container.nav .nav-trigger, html body header#siteHeader .container.nav .nav-links>.nav-item>.nav-direct { padding: 18px 2px; font-size: 17px; font-weight: 500; line-height: 1.25; text-align: left; }
+  html body header#siteHeader .container.nav .nav-links .mm-title { font-size: 15px; }
+  html body header#siteHeader .container.nav .nav-links .mm-desc { font-size: 13px; line-height: 1.45; }
+  html body header#siteHeader .container.nav .nav-links .btn, html body header#siteHeader .container.nav .nav-links .fx-btn { width: 100%; justify-content: center; text-align: center; margin-top: 18px; min-height: 52px; }
+  html body #section-rail { display: none; }
+  html body .fx-btn, html body .rz-btn, html body .btn { justify-content: center; text-align: center; gap: 10px; }
+  html body .rz-cta, html body .fx-cta, html body .hz-cta { align-items: stretch; }
+  html body .rz-cta .fx-btn, html body .rz-cta .rz-btn { width: 100%; }
+  html body .rz-cta .rz-link, html body .rz-cta .rz-lnk-btn { align-self: flex-start; }
+}
+
+/* Mobile menu: hard overrides so page-level desktop mega-menu rules cannot leak in */
+@media (max-width: 900px) {
+  html body header#siteHeader .container.nav .nav-links { position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important; bottom: auto !important; height: calc(100dvh - 78px) !important; overflow-y: auto; }
+  html body header#siteHeader .container.nav .nav-item > .nav-trigger { width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 18px 2px !important; font-size: 17px !important; font-weight: 500 !important; }
+  html body header#siteHeader .container.nav .nav-item > .nav-direct { padding: 18px 2px !important; }
+  html body header#siteHeader .container.nav .nav-item .mega-panel { position: static !important; width: 100% !important; max-width: none !important; max-height: none !important; margin: 0 0 12px !important; transform: none !important; display: none; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; left: auto !important; top: auto !important; }
+  html body header#siteHeader .container.nav .nav-item.is-open > .mega-panel { display: block; }
+}
+@media (max-width: 900px) {
+  html body header#siteHeader .container.nav .nav-item .mega-panel { height: auto !important; min-height: 0 !important; overflow: visible !important; clip: auto !important; clip-path: none !important; background: #121d25; border: 1px solid rgba(81,129,117,.22); border-radius: 12px; }
+}
+@media (max-width: 900px) {
+  html body header#siteHeader .container.nav .nav-links > .nav-item { display: block !important; height: auto !important; flex: none; }
+}
+
+/* Mobile: tidy CTA text and keep hero orbs inside the viewport */
+@media (max-width: 560px) {
+  html body .fx-btn, html body .rz-btn, html body .btn { line-height: 1.3; letter-spacing: .06em; padding-left: 16px; padding-right: 16px; text-align: center; }
+  html body .fx-btn svg, html body .rz-btn svg, html body .btn svg { flex: none; }
+  html body .rz-hero .rz-card:not(.ct-card)::before, html body .rz-hero .pg-vis::before, html body .rz-hero .tc-vis::before, html body .rz-hero .cr-vis::before, html body .rz-hero .rz-card.hv::after { right: 8px; }
+}
+@media (max-width: 900px) {
+  html body .rz-hero .rz-card:not(.ct-card):not(.hv)::before, html body .rz-hero .pg-vis::before, html body .rz-hero .tc-vis::before, html body .rz-hero .cr-vis::before, html body .rz-hero .rz-card.hv::after { right: 10px; bottom: -38px; width: 64px; height: 64px; }
+  html body main .fx-btn, html body main .rz-btn { line-height: 1.35; padding-top: 14px; padding-bottom: 14px; }
+}
+@media (max-width: 900px) {
+  html body main .hz-cta .fx-btn { line-height: 1.35; padding-top: 14px; padding-bottom: 14px; text-align: center; }
+}
