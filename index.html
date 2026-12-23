@@ -5141,6 +5141,11 @@
     .wh-grid .wh-card.is-active.wh-i-manufacturing { background-image: linear-gradient(180deg, rgba(8, 14, 20, .15) 0%, rgba(8, 14, 20, .35) 45%, rgba(8, 14, 20, .9) 100%), url("assets/industries/manufacturing.svg"); }
     .wh-grid .wh-card::before { opacity: .2; }
     .wh-grid .wh-card.is-active::before { opacity: .5; }
+  
+    /* Hero iceberg: scale artwork to fill its frame on desktop */
+    @media (min-width: 961px) {
+      html body .hz-fig .hz-stage { transform: scale(1.2); transform-origin: 50% 52%; }
+    }
   </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
