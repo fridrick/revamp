@@ -7138,7 +7138,46 @@
         transition: none
       }
     }
-  </style>
+    /* layered comparison bands */
+    .gb { --rd: 34px; max-width: 1140px; margin: 0 auto; filter: drop-shadow(0 22px 28px rgba(16, 24, 32, .12)); }
+    .gb-h { display: grid; grid-template-columns: 24% 1fr; }
+    .gb-hd { display: grid; grid-template-columns: repeat(4, 1fr); background: #E3E9ED; border-radius: var(--rd) var(--rd) 0 0; padding: 22px 0 calc(var(--rd) + 14px); }
+    .gb-hd span { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 12px; font: 600 13px/1.25 var(--fx-b); color: #0B3A2A; text-align: center; border-left: 1px solid rgba(16, 24, 32, .08); }
+    .gb-hd span:first-child { border-left: 0; }
+    .gb-hd svg { width: 24px; height: 24px; color: #07651F; }
+    .gb-r { --bg: #fff; position: relative; display: grid; grid-template-columns: 24% 1fr; margin-top: calc(var(--rd) * -1); padding-bottom: var(--rd); }
+    .gb-r:last-child { padding-bottom: 0; }
+    .gb-r.k1 { --bg: #fff; z-index: 1; color: #101820; }
+    .gb-r.k2 { --bg: #8BDD7E; z-index: 2; color: #0B2E1C; }
+    .gb-r.k3 { --bg: #0A3D22; z-index: 3; color: #fff; }
+    .gb-n { position: relative; margin-top: calc(var(--rd) * -1); padding: calc(var(--rd) + 24px) 22px 26px 28px; background: var(--bg); border-radius: var(--rd) var(--rd) 0 var(--rd); }
+    .gb-r:last-child .gb-n { border-radius: var(--rd); }
+    .gb-r:not(:last-child) .gb-n { border-radius: var(--rd) var(--rd) 0 0; padding-bottom: calc(26px + var(--rd)); }
+    .gb-n::after { content: ""; position: absolute; left: 100%; top: 0; width: var(--rd); height: var(--rd); background: radial-gradient(circle at 100% 0, transparent calc(var(--rd) - .5px), var(--bg) var(--rd)); }
+    .gb-n h3 { margin: 0 0 14px; font: 600 clamp(18px, 1.9vw, 24px)/1.15 var(--fx-b); }
+    .gb-chip { display: inline-block; padding: 7px 14px; border-radius: 999px; font: 500 12px/1.3 var(--fx-b); background: #0A3D22; color: #fff; }
+    .gb-r.k2 .gb-chip { background: #0B3A2A; }
+    .gb-r.k3 .gb-chip { background: #7DF29A; color: #0A3D22; }
+    .gb-d { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--bg); border-radius: 0 var(--rd) var(--rd) var(--rd); min-height: 150px; }
+    .gb-r:not(:last-child) .gb-d { border-radius: 0 var(--rd) 0 0; }
+    .gb-c { display: grid; place-items: center; padding: 24px 16px 22px; text-align: center; border-left: 1px solid rgba(16, 24, 32, .1); }
+    .gb-c:first-child { border-left: 0; }
+    .gb-r.k3 .gb-c { border-left-color: rgba(255, 255, 255, .14); }
+    html body .gb-c p { margin: 0; font-size: 15px; line-height: 1.5; color: inherit; }
+    .gb-r.k3 .gb-c p { font-weight: 500; }
+    .gb-r.k3 .gb-c:nth-child(2) p { font-family: var(--fx-d); font-weight: 400; font-size: 17px; color: #7DF29A; }
+    @media (max-width: 960px) {
+      .gb { filter: none; }
+      .gb-h { display: none; }
+      .gb-r { display: block; margin-top: 14px; padding: 24px 22px; border-radius: 28px; background: var(--bg); box-shadow: 0 14px 30px -22px rgba(16, 24, 32, .35); }
+      .gb-r.k1 { margin-top: 0; }
+      .gb-n, .gb-r:last-child .gb-n, .gb-r:not(:last-child) .gb-n { margin: 0; padding: 0 0 12px; border-radius: 0; background: none; }
+      .gb-n::after { display: none; }
+      .gb-d, .gb-r:not(:last-child) .gb-d { display: block; background: none; border-radius: 0; min-height: 0; }
+      .gb-c { display: block; text-align: left; border-left: 0; border-top: 1px solid rgba(16, 24, 32, .12); padding: 12px 0 0; margin-top: 12px; }
+      .gb-r.k3 .gb-c { border-top-color: rgba(255, 255, 255, .18); }
+      .gb-c::before { content: attr(data-l); display: block; margin-bottom: 4px; font: 600 11px/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+    }  </style>
 </head>
 
 <body>
@@ -7530,14 +7569,13 @@
           <p class="rz-p">These disciplines are complementary. Trust Intelligence&trade; connects their outputs to the
             business decision in front of leadership.</p>
         </div>
-        <div class="gq-wrap"><div class="gq" role="table" aria-label="Traditional GRC, typical CRQ and Fridrick Trust Intelligence compared">
-<div class="gq-r" role="row"><div class="gq-gap" role="columnheader"><span class="gq-sr">Dimension</span></div><div class="gq-ph k1" role="columnheader" style="--c:0"><span>Traditional GRC</span></div><div class="gq-ph k2" role="columnheader" style="--c:1"><span>Typical CRQ</span></div><div class="gq-ph k3" role="columnheader" style="--c:2"><span>Fridrick Trust Intelligence&trade;</span></div></div>
-<div class="gq-r gq-row1" role="row"><div class="gq-tab" role="rowheader"><span>Focus</span></div><div class="gq-card k1" role="cell" style="--c:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="m8.8 13.2 2.2 2.2 4.2-4.6"/></svg><p>Controls, governance and audit readiness</p></div><div class="gq-card k2" role="cell" style="--c:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><p>Financial risk modelling</p></div><div class="gq-card k3" role="cell" style="--c:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6z"/><path d="m8.8 12 2.4 2.4 4-4.6"/></svg><p>Trust, revenue and cyber decision intelligence</p></div></div>
-<div class="gq-r gq-row2" role="row"><div class="gq-tab" role="rowheader"><span>Core question</span></div><div class="gq-txt k1" role="cell" style="--c:0"><p>Are we compliant?</p></div><div class="gq-txt k2" role="cell" style="--c:1"><p>What is our financial exposure?</p></div><div class="gq-txt k3" role="cell" style="--c:2"><p>How does cyber risk affect our ability to win, grow and lead?</p></div></div>
-<div class="gq-r gq-row3" role="row"><div class="gq-tab" role="rowheader"><span>Primary outcome</span></div><div class="gq-txt k1" role="cell" style="--c:0"><p>Compliance reports and audit evidence</p></div><div class="gq-txt k2" role="cell" style="--c:1"><p>Board-level exposure estimates</p></div><div class="gq-txt k3" role="cell" style="--c:2"><p>Buyer confidence, investor readiness, executive decision support</p></div></div>
-<div class="gq-r gq-row4" role="row"><div class="gq-tab" role="rowheader"><span>Best fit</span></div><div class="gq-txt k1" role="cell" style="--c:0"><p>Audit preparation and control documentation</p></div><div class="gq-txt k2" role="cell" style="--c:1"><p>Risk quantification and capital allocation</p></div><div class="gq-txt k3" role="cell" style="--c:2"><p>Growth-stage teams facing enterprise, investor and customer due diligence</p></div></div>
-<div class="gq-r gq-row5" role="row"><div class="gq-tab" role="rowheader"><span>Relationship</span></div><div class="gq-txt k1" role="cell" style="--c:0"><p>Governance and assurance discipline</p></div><div class="gq-txt k2" role="cell" style="--c:1"><p>Quantification method</p></div><div class="gq-txt k3" role="cell" style="--c:2"><p>Decision layer that can use GRC evidence and CRQ insights</p></div></div>
-</div></div>
+        <div class="gb" role="table" aria-label="Traditional GRC, typical CRQ and Fridrick Trust Intelligence compared">
+<div class="gb-h" role="row"><span class="gb-sp" role="columnheader"><span class="gq-sr">Approach</span></span><div class="gb-hd"><span role="columnheader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg>Focus</span><span role="columnheader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2 1-1.2 1.9M12 17h.01"/></svg>Core question</span><span role="columnheader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>Primary outcome</span><span role="columnheader"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.5 3.2-5.5 6.5-5.5s5.9 2 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.7 2.8 2.4 3 5.2"/></svg>Best fit</span></div></div>
+<div class="gb-r k1" role="row"><div class="gb-n" role="rowheader"><h3>Traditional GRC</h3><span class="gb-chip">Governance and assurance discipline</span></div><div class="gb-d"><div class="gb-c" role="cell" data-l="Focus"><p>Controls, governance and audit readiness</p></div><div class="gb-c" role="cell" data-l="Core question"><p>Are we compliant?</p></div><div class="gb-c" role="cell" data-l="Primary outcome"><p>Compliance reports and audit evidence</p></div><div class="gb-c" role="cell" data-l="Best fit"><p>Audit preparation and control documentation</p></div></div></div>
+<div class="gb-r k2" role="row"><div class="gb-n" role="rowheader"><h3>Typical CRQ</h3><span class="gb-chip">Quantification method</span></div><div class="gb-d"><div class="gb-c" role="cell" data-l="Focus"><p>Financial risk modelling</p></div><div class="gb-c" role="cell" data-l="Core question"><p>What is our financial exposure?</p></div><div class="gb-c" role="cell" data-l="Primary outcome"><p>Board-level exposure estimates</p></div><div class="gb-c" role="cell" data-l="Best fit"><p>Risk quantification and capital allocation</p></div></div></div>
+<div class="gb-r k3" role="row"><div class="gb-n" role="rowheader"><h3>Fridrick Trust Intelligence&trade;</h3><span class="gb-chip">Decision layer that can use GRC evidence and CRQ insights</span></div><div class="gb-d"><div class="gb-c" role="cell" data-l="Focus"><p>Trust, revenue and cyber decision intelligence</p></div><div class="gb-c" role="cell" data-l="Core question"><p>How does cyber risk affect our ability to win, grow and lead?</p></div><div class="gb-c" role="cell" data-l="Primary outcome"><p>Buyer confidence, investor readiness, executive decision support</p></div><div class="gb-c" role="cell" data-l="Best fit"><p>Growth-stage teams facing enterprise, investor and customer due diligence</p></div></div></div>
+</div>
+
 <div class="cp-note"><strong>Important:</strong> Trust Intelligence&trade; does not replace GRC, CRQ, security
           testing or assurance. It connects relevant inputs to business context, priorities and decisions.</div>
       </div>
