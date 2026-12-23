@@ -7421,7 +7421,37 @@
     html body .ld-g .ld-b p:not(.ld-r) { order: 3; font-size: 14.5px; line-height: 1.55; font-weight: 400; color: #2C3A42; max-width: 34ch; }
     html body .ld-g .ld-cred { order: 4; margin-top: 10px; padding-top: 10px; border-top: 1px dashed #B7C3CD; max-width: 34ch; }
     @media (max-width: 900px) { html body .ld-g .ld-c, html body .ld-g .ld-c.ld-f { width: calc((100% - 4%) / 2); } }
-    @media (max-width: 560px) { html body .ld-g .ld-c, html body .ld-g .ld-c.ld-f { width: 100%; } html body .ld-g .ld-ph { width: 78%; max-width: 320px; } }  </style>
+    @media (max-width: 560px) { html body .ld-g .ld-c, html body .ld-g .ld-c.ld-f { width: 100%; } html body .ld-g .ld-ph { width: 78%; max-width: 320px; } }
+    /* delivery team: advisory (no photos) and CAOS (photo-ready) */
+    html body .ld-tm { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+    html body .ld-t { position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 36px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 28px; background: linear-gradient(165deg, #14212B, #0E1A22); box-shadow: 0 40px 60px -40px rgba(0, 0, 0, .8); }
+    html body .ld-t.adv::before { content: ""; position: absolute; right: -90px; top: -110px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(0, 217, 41, .28), transparent 70%); pointer-events: none; }
+    html body .ld-t h3 { margin: 0 0 10px; font: 400 clamp(26px, 2.6vw, 34px)/1.15 var(--fx-d); color: #fff; }
+    html body .ld-t > p { margin: 0 0 22px; color: #C3CFD8; font-size: 16px; line-height: 1.55; font-weight: 400; }
+    .ld-chip { align-self: flex-start; margin-bottom: 18px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(125, 242, 154, .5); color: #7DF29A; font: 600 11px/1 var(--fx-b); letter-spacing: .16em; text-transform: uppercase; }
+    .ld-track { display: flex; align-items: center; gap: 10px; margin: 0 0 24px; font: 500 11.5px/1 var(--fx-b); letter-spacing: .08em; text-transform: uppercase; color: #8EA0AD; }
+    .ld-track i { flex: 1; height: 2px; background: linear-gradient(90deg, #00D929, rgba(0, 217, 41, .25)); position: relative; }
+    .ld-track i::after { content: ""; position: absolute; right: -4px; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: #00D929; box-shadow: 0 0 0 4px rgba(0, 217, 41, .18); }
+    .ld-track i:last-of-type::after { background: #7DF29A; }
+    html body .ld-caps { list-style: none; margin: 0 0 22px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    html body .ld-caps li { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 18px 18px 20px; border-radius: 20px; border: 1px solid rgba(255, 255, 255, .09); background: rgba(255, 255, 255, .04); color: #E6ECF0; font-size: 14.5px; line-height: 1.45; transition: transform .3s, background .3s, border-color .3s; }
+    html body .ld-caps li:hover { transform: translateY(-4px); background: rgba(0, 217, 41, .08); border-color: rgba(0, 217, 41, .4); }
+    .ld-caps .n { position: absolute; right: 16px; top: 14px; font: 500 12px/1 var(--fx-b); letter-spacing: .1em; color: #6F8392; }
+    .ld-caps .ic { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: rgba(0, 217, 41, .12); color: #00D929; }
+    .ld-caps .ic svg { width: 22px; height: 22px; }
+    html body .ld-t .ld-std { display: flex; align-items: center; gap: 14px; margin-top: auto; padding: 16px 18px; border: 1px solid rgba(0, 217, 41, .45); border-radius: 16px; background: rgba(0, 217, 41, .07); color: #E6ECF0; font-size: 14.5px; line-height: 1.45; }
+    .ld-std .sl { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: #00D929; color: #06210C; }
+    .ld-std .sl svg { width: 22px; height: 22px; }
+    html body .ld-t .ld-std b { color: #00D929; }
+    .ld-tp { position: relative; aspect-ratio: 16 / 9; margin: -36px -36px 26px; background: #06101a url("assets/placeholders/ph-caos.svg") center / cover; overflow: hidden; }
+    .ld-tp img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ld-tp::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(14, 26, 34, .9)); pointer-events: none; }
+    .ld-tp .cap { position: absolute; left: 22px; bottom: 16px; z-index: 1; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .22); background: rgba(10, 20, 28, .55); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: #DFF7FF; font: 600 11px/1 var(--fx-b); letter-spacing: .12em; text-transform: uppercase; }
+    html body .ld-ck { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    html body .ld-ck li { position: relative; padding-left: 32px; color: #E6ECF0; font-size: 15px; line-height: 1.5; }
+    html body .ld-ck li::before { content: ""; position: absolute; left: 0; top: 2px; width: 20px; height: 20px; border-radius: 50%; background: rgba(0, 217, 41, .16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300D929' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8'/%3E%3C/svg%3E") center / 12px no-repeat; }
+    @media (max-width: 900px) { html body .ld-tm { grid-template-columns: 1fr; } }
+    @media (max-width: 520px) { html body .ld-caps { grid-template-columns: 1fr; } html body .ld-t { padding: 28px 22px; } .ld-tp { margin: -28px -22px 22px; } }  </style>
 </head>
 
 <body>
@@ -7697,31 +7727,24 @@
           <p class="rz-p" style="color:#D5DEE4">Two teams, each with a clear job.</p>
         </div>
         <div class="ld-tm">
-          <article class="ld-t">
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3v18M5 7h14M5 7l-2 6a3 3 0 0 0 4 0zM19 7l-2 6a3 3 0 0 0 4 0z" />
-              </svg></div>
+          <article class="ld-t adv">
+            <span class="ld-chip">Senior advisors</span>
             <h3>Advisory team</h3>
             <p>Senior professionals who lead engagements from the first conversation to the handover.</p>
-            <ul>
-              <li>Run Revenue Trust Sprint reviews against the buyer&rsquo;s actual request</li>
-              <li>Lead Decision Defense Advisory for boards and leadership</li>
-              <li>Build the scenario and assumption sets behind CRQ and Trust Intelligence work</li>
-              <li>Review evidence and agree the wording of each response with the service owner</li>
+            <div class="ld-track" aria-hidden="true"><span>First conversation</span><i></i><i></i><i></i><i></i><span>Handover</span></div>
+            <ul class="ld-caps">
+              <li><span class="n">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span><span class="t">Run Revenue Trust Sprint reviews against the buyer&rsquo;s actual request</span></li>
+              <li><span class="n">02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M5 7l-2 6a3 3 0 0 0 4 0zM19 7l-2 6a3 3 0 0 0 4 0z"/></svg></span><span class="t">Lead Decision Defense Advisory for boards and leadership</span></li>
+              <li><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="m8 15 3-4 3 2 4-6"/></svg></span><span class="t">Build the scenario and assumption sets behind CRQ and Trust Intelligence work</span></li>
+              <li><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span><span class="t">Review evidence and agree the wording of each response with the service owner</span></li>
             </ul>
-            <div class="ld-std"><b>Our standard:</b> advisors are senior professionals who hold recognised industry
-              certifications.</div>
+            <div class="ld-std"><span class="sl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.2 8 7.5 9.5 4.3-1.5 7.5-5 7.5-9.5V6z"/><path d="m8.8 12 2.4 2.4 4-4.6"/></svg></span><span><b>Our standard:</b> advisors are senior professionals who hold recognised industry certifications.</span></div>
           </article>
-          <article class="ld-t">
-            <div class="rz-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 20V4M4 20h16" />
-                <path d="M8 16v-4M12 16V8M16 16v-6" />
-              </svg></div>
+          <article class="ld-t caos">
+            <div class="ld-tp"><img src="assets/team/caos-team.jpg" alt="The CAOS team" loading="lazy" data-fallback="remove"><span class="cap">CAOS team</span></div>
             <h3>CAOS team</h3>
             <p>The team behind CAOS, the Cyber Risk Advisory Operating System for context, scenarios and decisions.</p>
-            <ul>
+            <ul class="ld-ck">
               <li>Maintain the platform advisors use to organise context and evidence</li>
               <li>Support scenario modelling and the reporting leaders receive</li>
               <li>Keep data handling and access aligned with engagement confidentiality</li>

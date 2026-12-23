@@ -47,7 +47,7 @@
       form {
         display: none
       }
-    </style>
+</style>
   </noscript>
   <link rel="stylesheet" href="assets/fct-motion.css" />
   <!-- end-fct-head -->
@@ -7803,6 +7803,47 @@
         --p: 1 !important
       }
     }
+    /* vision and mission: slider panel */
+    .vm { position: relative; display: grid; grid-template-columns: 46% 54%; min-height: 540px; border-radius: 34px; overflow: hidden; background: #E9EEEB; box-shadow: 0 40px 70px -44px rgba(16, 24, 32, .6); }
+    .vm-l { position: relative; padding: 60px 150px 60px 56px; color: #fff; background: radial-gradient(circle at 15% 90%, rgba(0, 217, 41, .22), transparent 55%), linear-gradient(160deg, #101820, #0A2A1A); display: flex; flex-direction: column; justify-content: center; }
+    .vm-k { margin: 0 0 18px; font: 600 12px/1 var(--fx-b); letter-spacing: .28em; text-transform: uppercase; color: #fff; }
+    .vm-h { margin: 0 0 26px; font: 500 clamp(36px, 4.4vw, 58px)/1.05 var(--fx-b); letter-spacing: -.02em; color: #fff; }
+    .vm-h em { display: block; font-style: normal; color: #7DF29A; }
+    .vm-panes { display: grid; }
+    .vm-pane { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateX(-36px); transition: opacity .6s, transform .7s cubic-bezier(.2, .8, .2, 1), visibility 0s .7s; }
+    .vm-pane.on { opacity: 1; visibility: visible; transform: none; transition-delay: .12s, .12s, 0s; }
+    .vm-pane p { margin: 0; font-size: 17px; line-height: 1.65; color: #D5DEE4; font-weight: 400; max-width: 38ch; }
+    .vm-emb { position: absolute; left: 46%; top: 50%; width: 270px; height: 270px; transform: translate(-50%, -50%); z-index: 3; border-radius: 50%; background: #fff; box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .5); display: grid; place-items: center; }
+    .vm-emb .ring { position: absolute; border-radius: 50%; }
+    .vm-emb .r1 { inset: 20px; background: #8BDD7E; transition: background .6s; }
+    .vm-emb .r2 { inset: 48px; background: #fff; }
+    .vm-emb .r3 { inset: 66px; background: #101820; }
+    .vm[data-i="1"] .vm-emb .r1 { background: #00D929; }
+    .vm-emb .e { position: absolute; width: 74px; height: 74px; display: grid; place-items: center; color: #7DF29A; opacity: 0; transform: rotate(-90deg) scale(.4); transition: opacity .5s, transform .7s cubic-bezier(.2, .8, .2, 1); }
+    .vm-emb .e svg { width: 100%; height: 100%; }
+    .vm[data-i="0"] .vm-emb .e0, .vm[data-i="1"] .vm-emb .e1 { opacity: 1; transform: none; }
+    .vm-r { display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 56px 64px 56px 170px; }
+    .vm-c { position: relative; display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: center; text-align: left; padding: 28px 32px; border: 0; border-radius: 24px; background: #fff; color: #101820; font: inherit; cursor: pointer; box-shadow: 0 18px 34px -26px rgba(16, 24, 32, .4); transition: transform .6s cubic-bezier(.2, .8, .2, 1), background .5s, box-shadow .5s; overflow: hidden; }
+    .vm-c .ic { display: grid; place-items: center; width: 56px; height: 56px; color: #101820; }
+    .vm-c .ic svg { width: 40px; height: 40px; }
+    .vm-c strong { display: block; margin-bottom: 6px; font: 700 clamp(18px, 1.8vw, 22px)/1.2 var(--fx-b); }
+    .vm-c .tx span { display: block; font-size: 15px; line-height: 1.45; color: #3A4856; }
+    .vm-c.on { transform: translateX(26px); background: #8BDD7E; box-shadow: 0 26px 40px -24px rgba(7, 101, 31, .6); }
+    .vm-c.on .tx span { color: #0B2E1C; }
+    .vm-c::after { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #07651F; }
+    .vm-c.on::after { animation: vmBar 7s linear forwards; }
+    .vm.is-paused .vm-c.on::after { animation-play-state: paused; }
+    .vm-c:focus-visible { outline: 3px solid #00D929; outline-offset: 3px; }
+    @keyframes vmBar { to { width: 100%; } }
+    @media (max-width: 860px) {
+      .vm { grid-template-columns: 1fr; }
+      .vm-l { padding: 44px 28px 150px; }
+      .vm-emb { left: 50%; top: 0; position: relative; margin: -110px auto 0; transform: none; width: 220px; height: 220px; grid-row: 2; }
+      .vm-emb .r1 { inset: 16px; } .vm-emb .r2 { inset: 40px; } .vm-emb .r3 { inset: 54px; }
+      .vm-r { padding: 24px 24px 44px; }
+      .vm-c.on { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { .vm-pane, .vm-emb .e, .vm-c { transition: none; } .vm-c.on::after { animation: none; width: 100%; } }
   </style>
   <link rel="stylesheet" href="assets/cta-card.css">
 </head>
@@ -7991,23 +8032,20 @@
 
     <section class="rz-sec rz-white" aria-labelledby="rz-vm-h">
       <div class="fx-wrap">
-        <div class="rz-head rz-head--c">
-          <p class="rz-k">Why we exist</p>
-          <h2 class="rz-h2" id="rz-vm-h">Vision and mission</h2>
-        </div>
-        <div class="ab-vm">
-          <article>
-            <h3>Our vision</h3>
-            <p>Reduce the noise, amplify the signal. Leaders receive clear, actionable intelligence, free of compliance
-              theatre, so they can focus on what moves the business forward.</p><b>Signal over noise. Clarity over
-              confusion.</b>
-          </article>
-          <article>
-            <h3>Our mission</h3>
-            <p>Simplify cybersecurity and turn checkboxes into revenue. By aligning every control to business outcomes,
-              we help clients move from reactive compliance to proactive revenue protection.</p><b>From checkbox to
-              revenue lever.</b>
-          </article>
+        <div class="vm" id="vm" data-i="0">
+          <div class="vm-l">
+            <p class="vm-k">Why we exist</p>
+            <h2 class="vm-h" id="rz-vm-h">Vision and <em>mission</em></h2>
+            <div class="vm-panes">
+              <div class="vm-pane on" id="vm-p0" role="tabpanel" aria-labelledby="vm-t0"><p>Reduce the noise, amplify the signal. Leaders receive clear, actionable intelligence, free of compliance theatre, so they can focus on what moves the business forward.</p></div>
+              <div class="vm-pane" id="vm-p1" role="tabpanel" aria-labelledby="vm-t1"><p>Simplify cybersecurity and turn checkboxes into revenue. By aligning every control to business outcomes, we help clients move from reactive compliance to proactive revenue protection.</p></div>
+            </div>
+          </div>
+          <div class="vm-emb" aria-hidden="true"><span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span><span class="e e0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="e e1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4.5"/><circle cx="11" cy="13" r="1"/><path d="m11 13 8.5-8.5M16 3.5V8h4.5"/></svg></span></div>
+          <div class="vm-r" role="tablist" aria-label="Vision and mission" aria-orientation="vertical">
+            <button type="button" class="vm-c on" role="tab" id="vm-t0" aria-selected="true" aria-controls="vm-p0"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="tx"><strong>Our vision</strong><span>Signal over noise. Clarity over confusion.</span></span></button>
+            <button type="button" class="vm-c" role="tab" id="vm-t1" aria-selected="false" aria-controls="vm-p1" tabindex="-1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4.5"/><circle cx="11" cy="13" r="1"/><path d="m11 13 8.5-8.5M16 3.5V8h4.5"/></svg></span><span class="tx"><strong>Our mission</strong><span>From checkbox to revenue lever.</span></span></button>
+          </div>
         </div>
       </div>
     </section>
@@ -8838,6 +8876,7 @@
   <script defer src="assets/section-navigation.js"></script>
   <script defer src="assets/fct-forms.js"></script>
   <script defer src="assets/fct-motion.js"></script>
+  <script defer src="assets/vm-slider.js"></script>
 
   <script>
     (function () {
