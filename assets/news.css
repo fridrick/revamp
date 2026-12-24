@@ -171,7 +171,7 @@ main .fct-post .blog-wrapper .bw-main .callout p,main .fct-post .blog-wrapper .b
 html body.ni-list{background:#f4f6f7;color:#101820}
 html body.ni-list main{background:#f4f6f7}
 /* compact hero so results sit in the first screen */
-html body.ni-list main .ni-rzhero{min-height:0;height:auto;padding:112px 0 30px;background:radial-gradient(900px 420px at 80% -60px,rgba(0,217,41,.16),transparent 65%),#0b1217;border-bottom:1px solid rgba(255,255,255,.07)}
+html body.ni-list main .ni-rzhero{min-height:0;height:auto;padding:112px 0 30px;border-bottom:1px solid rgba(255,255,255,.07)}
 html body.ni-list main .ni-rzhero .rz-crumb{margin:0 0 12px}
 html body.ni-list main .ni-rzhero .rz-title{font-size:clamp(2rem,3.6vw,2.9rem);line-height:1.08;margin:0 0 10px}
 html body.ni-list main .ni-rzhero .rz-lead{font-size:1.02rem;line-height:1.55;max-width:60ch;margin:0}
@@ -183,3 +183,4 @@ html body.ni-list .ni-rzhero .ni-chip:hover{border-color:#00D929;color:#fff}
 html body.ni-list .ni-rzhero .ni-chip[aria-pressed="true"]{background:#00D929;border-color:#00D929;color:#04170a}
 @media(max-width:620px){html body.ni-list main .ni-rzhero{padding:96px 0 22px}html body.ni-list .ni-rzhero .ni-search{max-width:none;flex-basis:100%}}
 html body.ni-list main .ni-rzhero .fx-wrap{width:min(1180px,calc(100% - 40px));max-width:none;margin-inline:auto;padding-inline:0}
+html body.ni-page.ni-list header#siteHeader{background:rgba(16,24,32,.88) !important}

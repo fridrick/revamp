@@ -1069,3 +1069,9 @@ html body .rz-hero .rz-cta .rz-lnk-btn:hover, html body .rz-hero .rz-cta a.rz-li
     font-size: 13px !important; line-height: 1.3 !important; color: #C4CFD6 !important;
   }
 }
+
+/* Footer social icons: self-contained so they show on every page, with or without fct-theme.css */
+html body footer.site-footer .footer-social{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
+html body footer.site-footer .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.38);color:#fff;opacity:1;visibility:visible}
+html body footer.site-footer .footer-social a svg{display:block;width:20px;height:20px;flex:none;stroke:currentColor;fill:none;opacity:1}
+html body footer.site-footer .footer-social a:hover,html body footer.site-footer .footer-social a:focus-visible{background:#00D929;border-color:#00D929;color:#06210D}

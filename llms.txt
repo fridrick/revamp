@@ -85,6 +85,8 @@ Website: https://fridrickcybertech.com/
 
 
 
+
+
 ## Articles
 - [SOC 2 Readiness Is an Operating Discipline, Not a Documentation Sprint](https://fridrickcybertech.com/en/soc2-readiness-operating-discipline.html): SOC 2 readiness depends on controls that run every month, not audit-week paperwork. See what a Type 2 report needs and where founders should focus. Topics: SOC 2 readiness, SOC 2 Type 2, SOC 2 Type 1, SOC 2 for startups, SOC 2 audit, SOC 2 cost, SOC 2 timeline, SOC 2 evidence, access reviews, change management, compliance automation, audit exceptions, enterprise security review, Trust Services Criteria, AICPA.
 - [Your Enterprise Customer Sent You 300 Security Questions. Who Is Responsible for Answering Them?](https://fridrickcybertech.com/en/security-questionnaire-founder-responsibility.html): Security questionnaires are a business risk, not an IT task. See why enterprise buyers ask hundreds of questions and how founders should own the answers. Topics: security questionnaire, enterprise security questionnaire, third-party risk, vendor security assessment, founder accountability, SOC 2, ISO 27001, NIST CSF 2.0, CAIQ, enterprise procurement, supply chain risk, security readiness, cyber risk advisory.
