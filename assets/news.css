@@ -112,3 +112,10 @@ html body.ni-page .ni-art:hover{transform:translateY(-4px);box-shadow:0 2px 4px 
 .ni-rel--full .ni-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:960px){.ni-rel--full .ni-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.ni-rel--full .ni-grid{grid-template-columns:1fr}}
+
+/* Article head (no hero banner) */
+.ni-arthead{padding-top:clamp(32px,6vw,64px)}
+.ni-post .ni-arthead .ni-meta{margin-bottom:14px}
+.ni-arthead .ni-meta a{color:#0f6f6f}
+html body.ni-page header#siteHeader{background:#101820 !important}
+.ni-arthead{padding-top:clamp(96px,12vw,140px) !important}

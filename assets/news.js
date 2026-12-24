@@ -43,7 +43,7 @@
         return (cat==='All'||p.category===cat)&&(!term||(p.title+' '+p.summary+' '+p.category).toLowerCase().indexOf(term)>-1);
       });
       latestBox.textContent='';grid.textContent='';
-      if(!list.length){grid.appendChild(el('p','ni-empty','No articles match. Clear the search or choose another topic.'));more.hidden=true;return;}
+      if(!list.length){grid.appendChild(el('p','ni-empty',(posts.length?'No articles match. Clear the search or choose another topic.':'New articles are coming soon.')));more.hidden=true;return;}
       var rest=list;
       if(!filtering){latestBox.appendChild(card(list[0],base,true));rest=list.slice(1);}
       rest.slice(0,shown).forEach(function(p){grid.appendChild(card(p,base,false));});

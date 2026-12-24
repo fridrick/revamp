@@ -72,6 +72,11 @@ Website: https://fridrickcybertech.com/
 - [FRIDRICK Cyber Risk Series](https://fridrickcybertech.com/podcast.html): FRIDRICK Cyber Risk Series: executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk and exposure.
 - [Contact FRIDRICK CYBER TECH](https://fridrickcybertech.com/contact.html): Talk to a FRIDRICK CYBER TECH advisor in confidence about a buyer security review, investor diligence or a cyber risk decision. Share the context and we reply.
 
+
+## Articles
+- [SOC 2 Readiness Is an Operating Discipline, Not a Documentation Sprint](https://fridrickcybertech.com/en/soc2-readiness-operating-discipline.html): SOC 2 readiness depends on controls that operate every month, not policies written for an audit. Learn what Type 2 requires and where founders should focus. Topics: SOC 2 readiness, SOC 2 Type 2, SOC 2 Type 1, SOC 2 for startups, SOC 2 audit, SOC 2 cost, SOC 2 timeline, SOC 2 evidence, access reviews, change management, compliance automation, audit exceptions, enterprise security review, Trust Services Criteria, AICPA.
+- [News & Insights index](https://fridrickcybertech.com/news-insights.html) and [RSS feed](https://fridrickcybertech.com/feed.xml)
+
 ## Topics
 enterprise security review, security questionnaire help, buyer due diligence, investor cyber due diligence, board cyber risk reporting, cyber risk quantification (CRQ), FAIR-informed financial exposure, executive cyber-risk advisory, fractional and virtual CISO alternatives, SOC 2 and ISO 27001 readiness questions, startup and SMB security readiness, fintech, healthtech, AI and SaaS security diligence.
 
