@@ -3,10 +3,10 @@ window.FCT_NEWS = { posts: [
     {
         "slug":  "soc2-readiness-operating-discipline",
         "title":  "SOC 2 Readiness Is an Operating Discipline, Not a Documentation Sprint",
-        "summary":  "SOC 2 readiness depends on controls that operate every month, not policies written for an audit. Learn what Type 2 requires and where founders should focus.",
+        "summary":  "SOC 2 readiness depends on controls that run every month, not audit-week paperwork. See what a Type 2 report needs and where founders should focus.",
         "category":  "SOC 2 Readiness",
         "published":  "2026-12-24T11:35:00+05:30",
-        "read":  15,
+        "read":  14,
         "image":  "assets/blog/soc2-readiness-hero.jpg",
         "rank":  1
     }
