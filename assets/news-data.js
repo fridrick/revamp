@@ -6,7 +6,7 @@ window.FCT_NEWS = { posts: [
         "summary":  "SOC 2 readiness depends on controls that run every month, not audit-week paperwork. See what a Type 2 report needs and where founders should focus.",
         "category":  "SOC 2 Readiness",
         "published":  "2026-12-24T11:35:00+05:30",
-        "read":  14,
+        "read":  16,
         "image":  "assets/blog/soc2-readiness-hero.jpg",
         "rank":  1
     },
@@ -16,7 +16,7 @@ window.FCT_NEWS = { posts: [
         "summary":  "Security questionnaires are a business risk, not an IT task. See why enterprise buyers ask hundreds of questions and how founders should own the answers.",
         "category":  "Third-Party Risk",
         "published":  "2026-12-17T10:00:00+05:30",
-        "read":  18,
+        "read":  20,
         "image":  "assets/blog/security-questionnaire-founder-responsibility-hero.jpg"
     }
 ] };
