@@ -1543,3 +1543,13 @@ html body .dg-n{margin:0;font-size:13.5px;color:#52606D}
 html body .cc-alt{display:inline-block;margin:18px 0 0 22px;padding-bottom:5px;border-bottom:1px solid currentColor;font-weight:600;font-size:15px;color:#07651F;text-decoration:none}
 html body .cc-alt:hover{color:#101820}
 @media(max-width:860px){html body .dg{grid-template-columns:1fr}html body .cc-alt{margin-left:0;display:block;width:fit-content}}
+
+/* Price note above buttons (hero of Contact etc.) */
+html body .rz-pricenote{margin:14px 0 28px!important}
+
+/* Dialog text must stay dark on the white dialog surface (page-wide light heading colour leaked in) */
+html body dialog.rz-dlg h2,html body dialog.rz-dlg h3,html body dialog.eb-dlg h2,html body dialog.eb-dlg h3{color:#101820!important}
+html body dialog.rz-dlg p,html body dialog.rz-dlg label,html body dialog.rz-dlg .cons,html body dialog.rz-dlg .cons span{color:#3A4856}
+html body dialog.rz-dlg label{color:#101820}
+html body .eb-dl{padding-top:16px}
+html body .eb-body{gap:10px}
