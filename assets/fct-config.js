@@ -150,3 +150,4 @@ window.FCT_CONFIG.emailBlocklist = {
     window.__fctCaptcha = v; window.__fctCaptchaForm = f;
   }, true);
 })();
+window.FCT_CONFIG.bookingUrl = 'https://tidycal.com/fridrick-cyber-tech/discovery-call';
