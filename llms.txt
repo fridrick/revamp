@@ -56,6 +56,7 @@ Website: https://fridrickcybertech.com/
 
 ### Evidence and comparison
 - [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer due diligence into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.
+- [Ebooks](https://fridrickcybertech.com/executive-briefings.html): Ten free executive ebooks from FRIDRICK CYBER TECH: board cyber reports, cyber risk in dollars, SOC 2 vs ISO 27001, vendor risk and incident readiness.
 - [Evidence & Results](https://fridrickcybertech.com/proof.html): See client results in their own words, and the evidence standard FRIDRICK CYBER TECH uses to keep every claim traceable.
 - [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint.
 - [Advisory FAQ](https://fridrickcybertech.com/advisory-faq.html): Straight answers on security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more. Find yours fast.

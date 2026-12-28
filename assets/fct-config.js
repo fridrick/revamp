@@ -55,11 +55,12 @@ window.FCT_CONFIG.emailBlocklist = {
     fd.append('access_key', window.FCT_CONFIG.web3formsKey);
     Object.keys(src).forEach(function (k) {
       var v = src[k];
-      if (v === null || v === undefined || v === '' || k === 'website' || k === 'h-captcha-response') return;
+      if (v === null || v === undefined || v === '' || k === 'website' || k === 'h-captcha-response' || k === 'subject') return;
       fd.append(k, typeof v === 'object' ? JSON.stringify(v) : String(v));
     });
     var where = src.source_page || src.source || src.page || src.form_id || location.pathname;
-    fd.append('subject', 'FCT website enquiry: ' + where);
+    fd.append('subject', src.subject ? String(src.subject) : 'FCT website enquiry: ' + where);
+    if (src.email && !src.replyto) fd.append('replyto', String(src.email));
     fd.append('from_name', 'FCT Website');
     fd.append('page_url', location.href);
     var cap = window.__fctCaptcha;
