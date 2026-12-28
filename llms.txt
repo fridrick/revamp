@@ -52,10 +52,10 @@ Website: https://fridrickcybertech.com/
 - [Cyber Risk Advisory for Fintech & Payments](https://fridrickcybertech.com/industries/fintech.html): Cyber risk advisory for fintech and payments: assurance for partner banks and customers, with services and dependencies tied to risk scenarios.
 - [Cyber Risk Advisory for Healthcare & Healthtech](https://fridrickcybertech.com/industries/healthcare.html): Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware cyber risk advisory for healthtech teams.
 - [Cyber Risk Advisory for AI & Data Platforms](https://fridrickcybertech.com/industries/ai.html): Answer enterprise diligence on LLMs, RAG and data privacy. Cyber risk advisory on data access, model and supplier dependencies for AI products.
-- [Cyber Risk Advisory for Manufacturing & Industrial](https://fridrickcybertech.com/industries/manufacturing.html): Protect operational continuity, IP and supply-chain trust. Business-led cyber risk advisory for manufacturers facing customer and supplier scrutiny.
+- [Cyber Risk Advisory for Manufacturing & Industrial](https://fridrickcybertech.com/industries/manufacturing.html): Protect operational continuity, IP and supply-chain trust. Cyber risk advisory for manufacturers facing customer and supplier due diligence.
 
 ### Evidence and comparison
-- [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer scrutiny into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.
+- [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer due diligence into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.
 - [Evidence & Results](https://fridrickcybertech.com/proof.html): See client results in their own words, and the evidence standard FRIDRICK CYBER TECH uses to keep every claim traceable.
 - [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint.
 - [Advisory FAQ](https://fridrickcybertech.com/advisory-faq.html): Straight answers on security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more. Find yours fast.
