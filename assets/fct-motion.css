@@ -1206,3 +1206,19 @@ html body #leadership .ld-g .ld-band::after{background:linear-gradient(90deg,#BF
 .aq-more{max-width:1040px;margin:26px auto 0;padding:0 4px}
 .aq-more a{color:#054A16;font-weight:700;font-size:15px;letter-spacing:.02em;border-bottom:2px solid #00D929;padding-bottom:2px;text-decoration:none}
 .aq-more a:hover{color:#101820}
+html body #leadership .ld-g{justify-content:flex-start}
+
+/* ---- Leadership: 3D framed portraits (rounded plate, extruded photo, floating chips, brand badge) ---- */
+html body #leadership .ld-g .ld-ph{position:relative;display:block;width:100%;max-width:300px;aspect-ratio:1/1;margin:0 0 6px;perspective:900px;overflow:visible;background:none}
+html body #leadership .ld-g .ld-ph::before{content:"";position:absolute;right:0;top:9%;left:13%;bottom:0;width:auto;height:auto;border-radius:32px;background:linear-gradient(150deg,#0A3D22 0%,#07651F 52%,#7DF29A 100%);box-shadow:0 34px 46px -26px rgba(7,101,31,.65),inset 0 1px 0 rgba(255,255,255,.35)}
+html body #leadership .ld-g .ld-ph::after{content:"";position:absolute;left:0;bottom:0;width:82%;height:82%;border-radius:28px;background:linear-gradient(125deg,rgba(255,255,255,.34) 0%,rgba(255,255,255,.08) 28%,transparent 46%);pointer-events:none;transform:rotateY(9deg) rotateX(2deg);transform-origin:70% 60%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+html body #leadership .ld-g .ld-ph img{position:absolute;left:0;bottom:0;top:auto;width:82%;height:82%;aspect-ratio:1/1;border-radius:28px;object-fit:cover;filter:none;transform:rotateY(9deg) rotateX(2deg);transform-origin:70% 60%;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(16,24,32,.12),12px 14px 0 -2px rgba(7,101,31,.28),0 36px 48px -20px rgba(16,24,32,.6)}
+html body #leadership .ld-g .ld-ph svg{left:0;bottom:0;width:82%;height:82%;border-radius:28px;padding:22%}
+html body #leadership .ld-g .ld-c:hover .ld-ph img,html body #leadership .ld-g .ld-c:hover .ld-ph::after{transform:rotateY(-5deg) rotateX(1deg) translateY(-5px) scale(1.03)}
+html body #leadership .ld-g .ld-chip{position:absolute;z-index:3;text-transform:none;padding:7px 16px;border-radius:999px;font:600 12px/1 var(--fx-b,'Inter',sans-serif);letter-spacing:.02em;white-space:nowrap;box-shadow:0 14px 24px -12px rgba(16,24,32,.55)}
+html body #leadership .ld-g .ld-chip.l{left:-12px;top:20%;padding-right:34px;color:#fff;background:linear-gradient(90deg,#14212B 0%,#1E4B33 62%,rgba(30,75,51,.0) 100%);box-shadow:none}
+html body #leadership .ld-g .ld-chip.r{right:-8px;top:52%;padding-left:30px;color:#054A16;background:linear-gradient(270deg,#fff 0%,#E6F5EC 60%,rgba(230,245,236,.0) 100%);box-shadow:none;text-shadow:0 0 6px #fff}
+html body #leadership .ld-g .ld-badge{position:absolute;z-index:3;left:10%;bottom:-14px;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#E6F5EC);box-shadow:0 0 0 4px rgba(255,255,255,.85),0 16px 26px -10px rgba(7,101,31,.6)}
+html body #leadership .ld-g .ld-badge img{position:static;width:24px;height:auto;border-radius:0;box-shadow:none;transform:none;aspect-ratio:auto}
+html body #leadership .ld-g .ld-b{padding-top:40px}
+@media (prefers-reduced-motion:reduce){html body #leadership .ld-g .ld-ph img,html body #leadership .ld-g .ld-ph::after{transition:none}html body #leadership .ld-g .ld-c:hover .ld-ph img,html body #leadership .ld-g .ld-c:hover .ld-ph::after{transform:rotateY(9deg) rotateX(2deg)}}
