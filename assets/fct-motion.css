@@ -1089,3 +1089,56 @@ html body footer.site-footer .footer-social a:hover,html body footer.site-footer
 .pg-mags .pg-mag small{margin:0 0 16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;letter-spacing:.02em}
 .pg-mags .pg-mag.lt small{border-top-color:#E4ECE8}
 .pg-mags .pg-mag .rz-btn{align-self:stretch;justify-content:center}
+
+/* Advisory FAQ groups (.fq-g): consistent gaps, card edges and alignment */
+html body .fq-g{display:flex;flex-direction:column;gap:12px;margin-top:0;margin-bottom:44px}
+html body .fq-g[hidden]{display:none}
+html body .fq-g>h3{margin:0;padding-top:4px;font-size:clamp(24px,2.4vw,30px)}
+html body .fq-g>p{margin:-6px 0 8px;font-size:1rem;line-height:1.5;color:#566570}
+html body .fq-g details{border:1px solid #DCE5E1;border-radius:14px;padding:0 24px;box-shadow:none;transition:border-color .2s,box-shadow .25s}
+html body .fq-g details:hover{border-color:#9FD9B0}
+html body .fq-g details[open]{border:1px solid #07951F;box-shadow:0 18px 36px -26px rgba(7,149,31,.5)}
+html body .fq-g summary{padding:20px 0;font-size:1.0625rem;line-height:1.45}
+html body .fq-g summary:focus-visible{outline:3px solid #00D929;outline-offset:2px;border-radius:10px}
+html body .fq-g details>p{padding:0 48px 22px 0;max-width:78ch;font-size:1rem;line-height:1.65}
+html body .fq-g[hidden],html body .fq-g details[hidden]{display:none}
+html body .fq-g{width:100%;max-width:none;margin-left:0;margin-right:0}
+
+/* Home: client words strip */
+.hq-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin:0}
+.hq-c{margin:0;display:flex;flex-direction:column;padding:28px;background:#fff;border:1px solid #D6E0DC;border-top:3px solid #00D929}
+.hq-s{margin:0 0 16px;font:600 12px/1.2 var(--fx-b,'Inter',sans-serif);letter-spacing:.12em;text-transform:uppercase;color:#3A4856}
+.hq-c blockquote{margin:0 0 24px;flex:1;font:400 clamp(18px,1.5vw,20px)/1.55 var(--fx-d,'Manrope',sans-serif);color:#101820}
+.hq-c figcaption{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid #E4ECE8;font-size:14px;line-height:1.4;color:#3A4856}
+.hq-c figcaption b{display:block;font-size:15px;color:#101820}
+.hq-a{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#14212B;color:#fff;font:700 14px var(--fx-b,'Inter',sans-serif)}
+.hq-more{margin:28px 0 0}
+.hq-more a{color:#054A16;font-weight:700;font-size:15px;letter-spacing:.02em;border-bottom:2px solid #00D929;padding-bottom:2px;text-decoration:none}
+.hq-more a:hover{color:#101820}
+
+/* About: noise-to-signal bridge (premium connector between the two cards) */
+html body .ab-gap{grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);gap:0;align-items:stretch}
+html body .ab-gap .ab-box{position:relative;z-index:1;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+html body .ab-gap .ab-box.sol{background:linear-gradient(180deg,rgba(0,217,41,.10),rgba(0,217,41,.02));box-shadow:0 0 0 1px rgba(0,217,41,.25),0 30px 70px -40px rgba(0,217,41,.55)}
+html body .ab-br{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:0;color:#fff}
+html body .ab-br::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;transform:translateY(-50%);z-index:-1;background:linear-gradient(90deg,#FF9B9B 0,rgba(255,155,155,.35) 30%,rgba(0,217,41,.35) 70%,#00D929 100%)}
+html body .ab-br::after{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);z-index:-1;background:radial-gradient(circle,#fff 0 1.6px,transparent 2.2px) 0 50%/26px 6px repeat-x;opacity:.9;animation:abPipe 1.6s linear infinite;-webkit-mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}
+@keyframes abPipe{to{background-position:26px 50%}}
+html body .ab-br span{position:relative;width:76px;height:76px;border:0;border-radius:50%;background:radial-gradient(circle at 30% 25%,#1d3a2a,#0b1812 70%);box-shadow:0 0 0 1px rgba(0,217,41,.7),0 0 34px rgba(0,217,41,.45),inset 0 0 18px rgba(0,217,41,.25);color:#00D929;animation:abNode 2.6s ease-in-out infinite}
+html body .ab-br span::before{content:"";position:absolute;inset:-7px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 70%,#00D929 100%);-webkit-mask:radial-gradient(circle,transparent 0 calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(circle,transparent 0 calc(100% - 3px),#000 calc(100% - 2px));animation:abSpin 3.2s linear infinite}
+html body .ab-br span::after{content:"";position:absolute;inset:-18px;border-radius:50%;border:1px solid rgba(0,217,41,.35);animation:abRing 2.6s ease-out infinite}
+html body .ab-br span svg{width:30px;height:30px;animation:abNudge 1.6s ease-in-out infinite}
+html body .ab-br em{font:700 11px/1 var(--fx-b,'Inter',sans-serif);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#06210d;background:#00D929;padding:8px 14px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(0,217,41,.7);white-space:nowrap}
+@keyframes abSpin{to{transform:rotate(360deg)}}
+@keyframes abRing{0%{transform:scale(.8);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+@keyframes abNode{50%{box-shadow:0 0 0 1px rgba(0,217,41,.9),0 0 52px rgba(0,217,41,.65),inset 0 0 22px rgba(0,217,41,.35)}}
+@keyframes abNudge{0%,100%{transform:translateX(-3px)}50%{transform:translateX(4px)}}
+@media (max-width:900px){
+html body .ab-gap{grid-template-columns:1fr}
+html body .ab-br{flex-direction:row;min-height:130px;gap:16px}
+html body .ab-br::before{left:50%;right:auto;top:0;bottom:0;width:2px;height:auto;transform:translateX(-50%);background:linear-gradient(180deg,#FF9B9B,rgba(255,155,155,.35) 30%,rgba(0,217,41,.35) 70%,#00D929)}
+html body .ab-br::after{display:none}
+html body .ab-br span svg{transform:rotate(90deg);animation:none}
+html body .ab-br em{position:absolute;left:calc(50% + 56px)}
+}
+@media (prefers-reduced-motion:reduce){html body .ab-br::after,html body .ab-br span,html body .ab-br span::before,html body .ab-br span::after,html body .ab-br span svg{animation:none!important}}
