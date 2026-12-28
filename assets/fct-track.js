@@ -37,6 +37,7 @@
     if (!a) return;
     var h = a.getAttribute('href') || '', label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
     if (/tidycal\.com/i.test(h)) send('book_call_click', { label: label });
+    else if (/forms\.cloud\.microsoft/i.test(h)) send('diagnostic_click', { label: label });
     else if (/^mailto:/i.test(h)) send('email_click', { label: h.slice(7, 60) });
     else if (/^tel:/i.test(h)) send('phone_click', { label: label });
     else if (/\.pdf(\?|$)/i.test(h)) send('file_download', { label: h.split('/').pop().slice(0, 60) });

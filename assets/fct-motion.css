@@ -1508,3 +1508,38 @@ html body .eb-dlg [hidden],html body .eb-form [hidden],html body .eb-dlg form[hi
 /* Dialogs opened by fct-config.js (non-top-layer so the hCaptcha challenge can appear above them) */
 html body dialog.fct-modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;z-index:1000}
 html body .fct-dlg-bk{position:fixed;inset:0;z-index:999;background:rgba(16,24,32,.72)}
+
+/* Why FCT split band: spacing and alignment */
+html body .cp-split{gap:clamp(32px,5vw,72px);padding-top:clamp(8px,2vw,24px);padding-bottom:clamp(8px,2vw,24px)}
+html body .cp-split .rz-k{margin:0 0 14px}
+html body .cp-split .rz-h2{margin:0 0 22px}
+html body .cp-split .rz-p{margin:0 0 34px;max-width:52ch;line-height:1.7}
+html body .cp-split .rz-cta{margin:0;gap:18px 30px;align-items:center}
+html body .cp-split .rz-cta .rz-link{display:inline-block;padding-bottom:6px}
+html body .cp-flow{display:grid;gap:14px;align-content:center}
+html body .cp-flow .cp-fn{margin:0}
+@media(max-width:900px){html body .cp-split{gap:36px}}
+
+/* Demo / quote band (CAOS, Sprint, Contact): spacing and readable price note */
+html body .rz-band{gap:clamp(32px,5vw,72px)}
+html body .rz-band .rz-k{margin:0 0 14px}
+html body .rz-band h2{margin:0 0 20px}
+html body .rz-band>div:first-child>p{margin:0 0 16px;max-width:56ch;line-height:1.7}
+html body .rz-band .rz-pricenote{margin:0 0 30px!important;font-size:14.5px!important;opacity:1!important;line-height:1.6}
+html body .rz-white .rz-band .rz-pricenote,html body .rz-tint .rz-band .rz-pricenote{color:#52606D}
+html body .rz-band .rz-pricenote a{font-weight:600}
+html body .rz-band .rz-cta{margin:0}
+html body .rz-band .rz-kit{align-self:center}
+
+
+/* Free diagnostic band + links */
+html body .dg{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;max-width:1040px;margin:0 auto}
+html body .dg .rz-k{margin:0 0 12px}
+html body .dg .rz-h2{margin:0 0 16px}
+html body .dg .rz-p{margin:0;max-width:56ch;line-height:1.7}
+html body .dg-act{display:grid;gap:12px;justify-items:start;padding:26px;background:#fff;border:1px solid #D8E0E6;border-radius:16px;box-shadow:0 10px 30px rgba(16,24,32,.06)}
+html body .dg-act .fx-btn{white-space:normal;text-align:left}
+html body .dg-n{margin:0;font-size:13.5px;color:#52606D}
+html body .cc-alt{display:inline-block;margin:18px 0 0 22px;padding-bottom:5px;border-bottom:1px solid currentColor;font-weight:600;font-size:15px;color:#07651F;text-decoration:none}
+html body .cc-alt:hover{color:#101820}
+@media(max-width:860px){html body .dg{grid-template-columns:1fr}html body .cc-alt{margin-left:0;display:block;width:fit-content}}
