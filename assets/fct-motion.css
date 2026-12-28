@@ -1075,3 +1075,17 @@ html body footer.site-footer .footer-social{display:flex;flex-wrap:wrap;align-it
 html body footer.site-footer .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.38);color:#fff;opacity:1;visibility:visible}
 html body footer.site-footer .footer-social a svg{display:block;width:20px;height:20px;flex:none;stroke:currentColor;fill:none;opacity:1}
 html body footer.site-footer .footer-social a:hover,html body footer.site-footer .footer-social a:focus-visible{background:#00D929;border-color:#00D929;color:#06210D}
+
+/* Download cards (.pg-mags): aligned titles, marked question lists, pinned footer + button */
+.pg-mags{align-items:stretch;gap:20px}
+.pg-mags .pg-mag .rz-ic{flex:none;margin-bottom:6px}
+.pg-mags .pg-mag h3{margin:14px 0 10px;font-size:23px;line-height:1.25}
+@media (min-width:1000px){.pg-mags .pg-mag h3{min-height:3.75em}}
+.pg-mags .pg-mag>p{margin:0 0 14px;line-height:1.6}
+.pg-mags .pg-mag ul{list-style:none;padding:14px 0 0;margin:0 0 20px;gap:10px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;line-height:1.5;flex:1 1 auto;align-content:start}
+.pg-mags .pg-mag.lt ul{border-top-color:#E4ECE8}
+.pg-mags .pg-mag ul li{position:relative;padding-left:24px}
+.pg-mags .pg-mag ul li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border:1.5px solid var(--fx-green,#00d929);border-radius:50%;background:radial-gradient(circle,var(--fx-green,#00d929) 0 38%,transparent 42%)}
+.pg-mags .pg-mag small{margin:0 0 16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;letter-spacing:.02em}
+.pg-mags .pg-mag.lt small{border-top-color:#E4ECE8}
+.pg-mags .pg-mag .rz-btn{align-self:stretch;justify-content:center}
