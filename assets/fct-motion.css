@@ -1294,3 +1294,23 @@ html body .aw-dots button{width:9px;height:9px;padding:0;border:1px solid rgba(2
 html body .aw-dots button.on{background:#fff;transform:scale(1.2)}
 @media(max-width:700px){html body .aw-gal.aw-car .aw-ph{width:76%}html body .aw-gal.aw-car .aw-ph.is-p{transform:translate(-112%,-50%) scale(.85)}html body .aw-gal.aw-car .aw-ph.is-n{transform:translate(12%,-50%) scale(.85)}html body .aw-gal.aw-car .aw-ph.is-p:hover{transform:translate(-112%,-50%) scale(.85)}html body .aw-gal.aw-car .aw-ph.is-n:hover{transform:translate(12%,-50%) scale(.85)}html body .aw-nav{display:none}}
 @media(prefers-reduced-motion:reduce){html body .aw-gal.aw-car .aw-ph,html body .aw-nav,html body .aw-dots button{transition:none}}
+
+/* Awards: trophy photo beside the story */
+html body .aw-trophy{margin:26px 0 0;max-width:520px;border-radius:20px;overflow:hidden;border:1px solid rgba(7,101,31,.25);box-shadow:0 30px 60px -34px rgba(0,0,0,.55),0 0 46px -22px rgba(0,217,41,.5)}
+html body .aw-trophy img{display:block;width:100%;height:auto}
+
+/* Awards carousel: premium blended finish */
+html body .aw-gal.aw-car{background:radial-gradient(ellipse 60% 70% at 50% 45%,rgba(0,217,41,.16),transparent 70%),radial-gradient(ellipse at 50% 120%,rgba(120,170,200,.14),transparent 60%),linear-gradient(160deg,#1B2227,#0C1114);border:1px solid rgba(255,255,255,.08)}
+html body .aw-gal.aw-car::before{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(90deg,#0C1114 0,rgba(12,17,20,0) 18%,rgba(12,17,20,0) 82%,#0C1114 100%)}
+html body .aw-gal.aw-car .aw-ph{border:0;background-image:none;box-shadow:0 30px 60px -26px rgba(0,0,0,.9)}
+html body .aw-gal.aw-car .aw-ph.is-c{border-radius:18px;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 40px 80px -30px rgba(0,0,0,.95),0 0 90px -20px rgba(0,217,41,.45)}
+html body .aw-gal.aw-car .aw-ph.is-p{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 75%);mask-image:linear-gradient(90deg,transparent 0,#000 75%);filter:brightness(.6) saturate(.85)}
+html body .aw-gal.aw-car .aw-ph.is-n{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 75%);mask-image:linear-gradient(270deg,transparent 0,#000 75%);filter:brightness(.6) saturate(.85)}
+html body .aw-nav{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+html body .aw-nav:hover{background:#00D929;color:#06140a;border-color:#00D929}
+html body .aw-dots button{border-color:rgba(255,255,255,.55);width:8px;height:8px}
+html body .aw-dots button.on{width:26px;border-radius:8px;background:#00D929;border-color:#00D929;transform:none}
+
+/* Awards carousel: show the full trophy photo uncropped */
+html body .aw-gal.aw-car .aw-ph.aw-full{background:linear-gradient(160deg,#20272c,#0C1114)}
+html body .aw-gal.aw-car .aw-ph.aw-full img{object-fit:contain}
