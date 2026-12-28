@@ -152,3 +152,27 @@ window.FCT_CONFIG.emailBlocklist = {
   }, true);
 })();
 window.FCT_CONFIG.bookingUrl = 'https://tidycal.com/fridrick-cyber-tech/discovery-call';
+
+/* 3. Dialogs open as "modal" in the top layer, which hides the hCaptcha challenge popup behind them and makes the
+      captcha impossible to complete. Open them as normal fixed-position dialogs with our own backdrop instead. */
+(function () {
+  if (typeof HTMLDialogElement === 'undefined') return;
+  HTMLDialogElement.prototype.showModal = function () {
+    var d = this;
+    if (d.open) return;
+    d.show();
+    d.classList.add('fct-modal');
+    d.setAttribute('aria-modal', 'true');
+    var bk = document.createElement('div');
+    bk.className = 'fct-dlg-bk';
+    bk.addEventListener('click', function () { d.close(); });
+    document.body.appendChild(bk);
+    function onKey(e) { if (e.key === 'Escape') d.close(); }
+    document.addEventListener('keydown', onKey);
+    d.addEventListener('close', function () {
+      document.removeEventListener('keydown', onKey);
+      if (bk.parentNode) bk.parentNode.removeChild(bk);
+      d.classList.remove('fct-modal');
+    }, { once: true });
+  };
+})();
