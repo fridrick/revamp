@@ -27,7 +27,7 @@
     s.forEach(function (e, k) {
       var d = (k - i + n) % n, c = '';
       if (d === 0) c = 'is-c'; else if (d === 1) c = 'is-n'; else if (d === n - 1) c = 'is-p';
-      e.className = 'aw-ph ' + c;
+      e.classList.remove('is-c', 'is-n', 'is-p'); if (c) e.classList.add(c);
       e.setAttribute('aria-hidden', d === 0 ? 'false' : 'true');
       e.onclick = d === 1 ? function () { go(i + 1); } : d === n - 1 ? function () { go(i - 1); } : null;
     });
