@@ -5,8 +5,8 @@
   <!-- fct-security -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EtBBQrwVxjhozLcmKwUjr178ArYOAMcmdeaKFJ4Gs2g=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src https://www.youtube-nocookie.com https://hcaptcha.com https://*.hcaptcha.com; manifest-src 'self'; media-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <script defer src="assets/fct-security.js?v=20270111"></script>
-  <script defer src="assets/fct-dial.js?v=20270111"></script>
+  <script defer src="assets/fct-security.js?v=20270113"></script>
+  <script defer src="assets/fct-dial.js?v=20270113"></script>
   <!-- end-fct-security -->
 
 
@@ -32,10 +32,10 @@
     rel="stylesheet">
 
   <link rel="icon" type="image/png" sizes="64x64" href="assets/image-1.png">
-  <link rel="stylesheet" href="assets/tokens.css?v=20270111" />
-  <link rel="stylesheet" href="assets/site.min.css?v=20270111">
+  <link rel="stylesheet" href="assets/tokens.css?v=20270113" />
+  <link rel="stylesheet" href="assets/site.min.css?v=20270113">
 
-  <script defer src="assets/fct-config.js?v=20270111"></script><!-- fct-head -->
+  <script defer src="assets/fct-config.js?v=20270113"></script><!-- fct-head -->
   <title>Enterprise Security Review Advisory | FRIDRICK CYBER TECH</title>
   <meta name="description"
     content="FRIDRICK CYBER TECH (Fredrick Cyber Tech): clear enterprise security reviews, answer buyer questionnaires and turn cyber risk into board-ready decisions." />
@@ -522,7 +522,7 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="assets/fct-motion.css?v=20270111" />
+  <link rel="stylesheet" href="assets/fct-motion.css?v=20270113" />
   <!-- end-fct-head -->
 
   <style>
@@ -2626,449 +2626,6 @@
       }
     }
 
-    /* ---------- PROOF / ARTEFACT VIEWER ---------- */
-    .pf {
-      background: var(--fx-ink);
-      color: #F5F7F8;
-      position: relative;
-      overflow: hidden;
-      padding: clamp(64px, 8vw, 112px) 0;
-      font-family: var(--fx-b);
-      border-top: 1px solid var(--fx-line);
-    }
-
-    .pf::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background: radial-gradient(ellipse 50% 45% at 100% 100%, rgba(0, 217, 41, .10), transparent 70%), radial-gradient(ellipse 40% 40% at 0% 0%, rgba(20, 33, 43, .9), transparent 70%);
-    }
-
-    .pf .fx-head {
-      text-align: center;
-      margin-left: auto;
-      margin-right: auto;
-      max-width: 760px;
-      position: relative;
-    }
-
-    .pf .fx-h2 {
-      max-width: none;
-      margin: 0 auto;
-    }
-
-    .pf .fx-lead {
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .pf-split {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-      gap: clamp(24px, 4vw, 56px);
-      align-items: start;
-      max-width: 1100px;
-      margin: 0 auto;
-      position: relative;
-    }
-
-    .pf-view {
-      background: var(--fx-navy);
-      border: 1px solid #3A4C5A;
-      border-radius: 20px;
-      padding: 0;
-      box-shadow: 0 50px 100px -50px rgba(0, 0, 0, .85);
-      overflow: hidden;
-    }
-
-    .pf-panels {
-      display: grid;
-    }
-
-    .pf-panel {
-      grid-area: 1 / 1;
-      padding: 28px 30px 30px;
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(10px);
-      transition: opacity .4s ease, transform .45s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .4s;
-    }
-
-    .pf-panel.is-active {
-      opacity: 1;
-      visibility: visible;
-      transform: none;
-      transition-delay: 0s;
-    }
-
-    .pf-top {
-      flex-wrap: wrap;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-
-    .pf-brand {
-      font: 700 12px/1 var(--fx-b);
-      letter-spacing: .16em;
-      color: var(--fx-mute);
-      text-transform: uppercase;
-    }
-
-    .pf-tag {
-      font: 700 10.5px/1 var(--fx-b);
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--fx-green);
-      border: 1px solid rgba(0, 217, 41, .4);
-      background: rgba(0, 217, 41, .08);
-      border-radius: 6px;
-      padding: 6px 9px;
-      white-space: nowrap;
-    }
-
-    .pf-title {
-      font: 800 22px/1.2 var(--fx-d);
-      color: #fff;
-      margin: 0 0 6px;
-      letter-spacing: -.01em;
-    }
-
-    .pf-sub {
-      margin: 0 0 20px;
-      font-size: 13.5px;
-      color: var(--fx-mute);
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--fx-line);
-    }
-
-    .pf-lab {
-      font: 700 11px/1 var(--fx-b);
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--fx-mute);
-      margin: 0 0 12px;
-    }
-
-    .pf-meter {
-      height: 6px;
-      border-radius: 3px;
-      background: #243442;
-      margin-bottom: 12px;
-      overflow: hidden;
-    }
-
-    .pf-meter span {
-      display: block;
-      height: 100%;
-      background: var(--fx-green);
-      border-radius: 3px;
-    }
-
-    .pf-txt {
-      margin: 0 0 22px;
-      font-size: 14px;
-      line-height: 1.55;
-      color: var(--fx-text-dark);
-    }
-
-    .pf-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 0;
-      border-top: 1px solid var(--fx-line);
-      font: 600 14px/1.3 var(--fx-b);
-      color: #F5F7F8;
-    }
-
-    .pf-row:last-child {
-      border-bottom: 1px solid var(--fx-line);
-    }
-
-    .chip-s {
-      font: 700 10.5px/1 var(--fx-b);
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      padding: 6px 9px;
-      border-radius: 6px;
-      white-space: nowrap;
-      border: 1px solid transparent;
-    }
-
-    .chip-h {
-      color: #FF8F8F;
-      background: rgba(255, 107, 107, .12);
-      border-color: rgba(255, 107, 107, .35);
-    }
-
-    .chip-m {
-      color: #FEBC2E;
-      background: rgba(254, 188, 46, .12);
-      border-color: rgba(254, 188, 46, .35);
-    }
-
-    .chip-l {
-      color: var(--fx-green);
-      background: rgba(0, 217, 41, .10);
-      border-color: rgba(0, 217, 41, .35);
-    }
-
-    .chip-n {
-      color: var(--fx-text-dark);
-      background: rgba(139, 152, 165, .12);
-      border-color: rgba(139, 152, 165, .35);
-    }
-
-    .pf-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13.5px;
-    }
-
-    .pf-table th {
-      text-align: left;
-      font: 700 10.5px/1 var(--fx-b);
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--fx-mute);
-      padding: 0 8px 10px 0;
-    }
-
-    .pf-table td {
-      padding: 13px 8px 13px 0;
-      border-top: 1px solid var(--fx-line);
-      color: #F5F7F8;
-      font-weight: 600;
-      vertical-align: middle;
-    }
-
-    .pf-table td.mu {
-      color: var(--fx-mute);
-      font-weight: 400;
-    }
-
-    .lv {
-      display: inline-flex;
-      gap: 4px;
-      align-items: center;
-    }
-
-    .lv i {
-      width: 14px;
-      height: 6px;
-      border-radius: 3px;
-      background: #2A3C4B;
-    }
-
-    .lv i.on {
-      background: var(--fx-green);
-    }
-
-    .pf-cols {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-
-    .pf-box {
-      background: rgba(255, 255, 255, .03);
-      border: 1px solid var(--fx-line);
-      border-radius: 12px;
-      padding: 14px;
-    }
-
-    .pf-box p {
-      margin: 0 0 10px;
-      font-size: 13px;
-      font-weight: 600;
-      color: #F5F7F8;
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .pf-box p:last-child {
-      margin: 0;
-    }
-
-    .pf-dec {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      font-size: 13px;
-      line-height: 1.45;
-      color: #F5F7F8;
-      margin: 0 0 10px;
-    }
-
-    .pf-dec:last-child {
-      margin: 0;
-    }
-
-    .pf-dec svg {
-      flex: none;
-      width: 18px;
-      height: 18px;
-      margin-top: 1px;
-      color: var(--fx-green);
-    }
-
-    .pf-tl {
-      position: relative;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      padding-top: 14px;
-    }
-
-    .pf-tl::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 19px;
-      height: 2px;
-      background: #2A3C4B;
-    }
-
-    .pf-tl div {
-      position: relative;
-      font-size: 12px;
-      color: var(--fx-text-dark);
-      padding-top: 20px;
-    }
-
-    .pf-tl div::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: var(--fx-navy);
-      border: 2px solid #4A5D6C;
-      box-sizing: border-box;
-      margin-top: 0;
-    }
-
-    .pf-tl div.on::before {
-      background: var(--fx-green);
-      border-color: var(--fx-green);
-    }
-
-    .pf-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .pf-list h3 {
-      font: 800 20px/1.2 var(--fx-d);
-      color: #fff;
-      margin: 0;
-    }
-
-    .pf-list>p {
-      margin: -4px 0 4px;
-      font-size: 14px;
-      color: var(--fx-mute);
-    }
-
-    .pf-item {
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
-      text-align: left;
-      width: 100%;
-      padding: 16px 18px;
-      background: var(--fx-navy);
-      border: 1px solid var(--fx-line);
-      border-radius: 14px;
-      cursor: pointer;
-      font-family: var(--fx-b);
-      color: #F5F7F8;
-      transition: border-color .25s, background .25s, transform .25s;
-    }
-
-    .pf-item:hover {
-      border-color: #4A6A5A;
-      transform: translateY(-1px);
-    }
-
-    .pf-item[aria-selected="true"] {
-      border-color: var(--fx-green);
-      background: #12281F;
-      box-shadow: 0 0 0 1px rgba(0, 217, 41, .25), 0 20px 40px -26px rgba(0, 217, 41, .5);
-    }
-
-    .pf-item:focus-visible {
-      outline: 3px solid rgba(0, 217, 41, .55);
-      outline-offset: 3px;
-    }
-
-    .pf-n {
-      flex: none;
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font: 800 13px/1 var(--fx-d);
-      color: var(--fx-green);
-      background: #0E1A22;
-      border: 1px solid var(--fx-line);
-    }
-
-    .pf-item[aria-selected="true"] .pf-n {
-      background: var(--fx-green);
-      color: #04230F;
-      border-color: var(--fx-green);
-    }
-
-    .pf-item strong {
-      display: block;
-      font: 700 16px/1.3 var(--fx-d);
-      margin-bottom: 4px;
-    }
-
-    .pf-item[aria-selected="true"] strong {
-      color: var(--fx-green);
-    }
-
-    .pf-item span.d {
-      display: block;
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--fx-text-dark);
-    }
-
-    @media (max-width: 900px) {
-      .pf-split {
-        grid-template-columns: 1fr;
-      }
-
-      .pf-cols {
-        grid-template-columns: 1fr;
-      }
-
-      .pf-panel {
-        padding: 22px 18px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .pf-panel {
-        transition: none;
-      }
-    }
-
     /* ---------- CALCULATOR ---------- */
     .cc {
       display: grid;
@@ -5117,7 +4674,7 @@
     html body .cs .cs-snd:hover { border-color: #00D929; }
     html body .cs .cs-snd:focus-visible { outline: 3px solid #00D929; outline-offset: 2px; }
   </style>
-  <link rel="stylesheet" href="assets/cta-card.css?v=20270111">
+  <link rel="stylesheet" href="assets/cta-card.css?v=20270113">
 </head>
 
 <body>
@@ -5998,175 +5555,34 @@
           </div>
         </div>
       </section>
-      <section class="pf" id="proof" aria-labelledby="pf-h">
+      <section class="pw" id="proof" aria-labelledby="pw-h">
         <div class="fx-wrap">
           <div class="fx-head">
-            <p class="fx-kicker" style="color:var(--fx-green)">Illustrative samples</p>
-            <h2 class="fx-h2" id="pf-h" style="color:#F5F7F8">What working with FCT produces.</h2>
-            <p class="fx-lead" style="color:var(--fx-text-dark)">Every FCT engagement produces defensible artefacts, not
-              slide decks. Samples are labelled illustrative until client-approved examples are available.</p>
+            <p class="fx-kicker">What you get</p>
+            <h2 class="fx-h2" id="pw-h">Defensible artefacts, not slide decks.</h2>
+            <p class="fx-lead">Three of the documents a Revenue Trust Sprint produces. Samples are illustrative until client-approved examples are available.</p>
           </div>
-          <div class="pf-split">
-            <div class="pf-view">
-              <div class="pf-panels">
-                <div class="pf-panel is-active" id="pf-p0" role="tabpanel" aria-labelledby="pf-t0">
-                  <div class="pf-top"><span class="pf-brand">FRIDRICK CYBER TECH</span><span class="pf-tag">Illustrative
-                      sample</span></div>
-                  <h3 class="pf-title">Security Review Readiness Summary</h3>
-                  <p class="pf-sub">Illustrative sample &mdash; not a client deliverable</p>
-                  <p class="pf-lab">Executive summary</p>
-                  <div class="pf-meter"><span style="width:72%"></span></div>
-                  <p class="pf-txt">Ready for the buyer review; two items require supporting evidence confirmation
-                    before submission.</p>
-                  <p class="pf-lab">Prioritised gaps</p>
-                  <div class="pf-row"><span><b>1.</b> Evidence retention policy</span><span
-                      class="chip-s chip-h">High</span></div>
-                  <div class="pf-row"><span><b>2.</b> MFA coverage documentation</span><span
-                      class="chip-s chip-m">Medium</span></div>
-                  <div class="pf-row"><span><b>3.</b> Vendor register ownership</span><span
-                      class="chip-s chip-l">Low</span></div>
-                </div>
-                <div class="pf-panel" id="pf-p1" role="tabpanel" aria-labelledby="pf-t1">
-                  <div class="pf-top"><span class="pf-brand">FRIDRICK CYBER TECH</span><span class="pf-tag">Illustrative
-                      sample</span></div>
-                  <h3 class="pf-title">Prioritised Gap Register</h3>
-                  <p class="pf-sub">Illustrative sample &mdash; severity ratings, owners and status</p>
-                  <table class="pf-table">
-                    <thead>
-                      <tr>
-                        <th>Gap</th>
-                        <th>Severity</th>
-                        <th>Owner</th>
-                        <th>Status</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td>Evidence retention policy</td>
-                        <td><span class="chip-s chip-h">High</span></td>
-                        <td class="mu">[Owner]</td>
-                        <td><span class="chip-s chip-n">Open</span></td>
-                      </tr>
-                      <tr>
-                        <td>MFA coverage documentation</td>
-                        <td><span class="chip-s chip-m">Medium</span></td>
-                        <td class="mu">[Owner]</td>
-                        <td><span class="chip-s chip-n">In review</span></td>
-                      </tr>
-                      <tr>
-                        <td>Vendor register ownership</td>
-                        <td><span class="chip-s chip-l">Low</span></td>
-                        <td class="mu">[Owner]</td>
-                        <td><span class="chip-s chip-n">Planned</span></td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <p class="pf-txt" style="margin:18px 0 0">Each gap is linked to the buyer requirement it affects and
-                    to a named owner.</p>
-                </div>
-                <div class="pf-panel" id="pf-p2" role="tabpanel" aria-labelledby="pf-t2">
-                  <div class="pf-top"><span class="pf-brand">FRIDRICK CYBER TECH</span><span class="pf-tag">Illustrative
-                      sample</span></div>
-                  <h3 class="pf-title">Evidence Inventory</h3>
-                  <p class="pf-sub">Illustrative sample &mdash; freshness, ownership and assurance level</p>
-                  <table class="pf-table">
-                    <thead>
-                      <tr>
-                        <th>Evidence</th>
-                        <th>Owner</th>
-                        <th>Freshness</th>
-                        <th>Level</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td>Access control policy</td>
-                        <td class="mu">[Role]</td>
-                        <td><span class="chip-s chip-l">Current</span></td>
-                        <td><span class="lv" aria-label="Evidence level 2 of 4"><i class="on"></i><i class="on"></i><i
-                              class=""></i><i class=""></i></span></td>
-                      </tr>
-                      <tr>
-                        <td>Incident response plan</td>
-                        <td class="mu">[Role]</td>
-                        <td><span class="chip-s chip-m">Review due</span></td>
-                        <td><span class="lv" aria-label="Evidence level 3 of 4"><i class="on"></i><i class="on"></i><i
-                              class="on"></i><i class=""></i></span></td>
-                      </tr>
-                      <tr>
-                        <td>Supplier assessments</td>
-                        <td class="mu">[Role]</td>
-                        <td><span class="chip-s chip-h">Missing</span></td>
-                        <td><span class="lv" aria-label="Evidence level 1 of 4"><i class="on"></i><i class=""></i><i
-                              class=""></i><i class=""></i></span></td>
-                      </tr>
-                      <tr>
-                        <td>Penetration test report</td>
-                        <td class="mu">[Role]</td>
-                        <td><span class="chip-s chip-l">Current</span></td>
-                        <td><span class="lv" aria-label="Evidence level 4 of 4"><i class="on"></i><i class="on"></i><i
-                              class="on"></i><i class="on"></i></span></td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <p class="pf-txt" style="margin:18px 0 0">Levels: policy exists &middot; control described &middot;
-                    operating evidence &middot; independent assurance.</p>
-                </div>
-                <div class="pf-panel" id="pf-p3" role="tabpanel" aria-labelledby="pf-t3">
-                  <div class="pf-top"><span class="pf-brand">FRIDRICK CYBER TECH</span><span class="pf-tag">Illustrative
-                      sample</span></div>
-                  <h3 class="pf-title">Board Decision Brief</h3>
-                  <p class="pf-sub">Illustrative sample &mdash; material risks, decisions and cadence</p>
-                  <div class="pf-cols">
-                    <div class="pf-box">
-                      <p class="pf-lab">Material risks</p>
-                      <p>Service disruption <span class="chip-s chip-h">High</span></p>
-                      <p>Third-party access <span class="chip-s chip-m">Medium</span></p>
-                      <p>Evidence gaps <span class="chip-s chip-l">Low</span></p>
-                    </div>
-                    <div class="pf-box">
-                      <p class="pf-lab">Decisions required</p>
-                      <div class="pf-dec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M5 12.5l4.2 4.2L19 7" />
-                        </svg><span>Approve treatment for the top risk</span></div>
-                      <div class="pf-dec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-                          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M5 12.5l4.2 4.2L19 7" />
-                        </svg><span>Confirm owner and review date</span></div>
-                    </div>
-                  </div>
-                  <p class="pf-lab">Reporting rhythm</p>
-                  <div class="pf-tl">
-                    <div class="on">Q1 review</div>
-                    <div class="on">Q2 review</div>
-                    <div>Q3 review</div>
-                    <div>Q4 review</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="pf-list">
-              <h3>Select an artefact</h3>
-              <p>Choose an item to preview its structure.</p>
-              <div role="tablist" aria-label="Sample artefacts" style="display:flex;flex-direction:column;gap:12px"
-                id="pfTabs"><button class="pf-item" type="button" role="tab" id="pf-t0" aria-controls="pf-p0"
-                  aria-selected="true" tabindex="0"><span class="pf-n">01</span><span><strong>Executive readiness
-                      summary</strong><span class="d">One-page readout connecting readiness, key issues, decisions
-                      required and named owners.</span></span></button><button class="pf-item" type="button" role="tab"
-                  id="pf-t1" aria-controls="pf-p1" aria-selected="false" tabindex="-1"><span
-                    class="pf-n">02</span><span><strong>Prioritised gap register</strong><span class="d">Evidence
-                      retention, MFA coverage and vendor register ownership with severity
-                      ratings.</span></span></button><button class="pf-item" type="button" role="tab" id="pf-t2"
-                  aria-controls="pf-p2" aria-selected="false" tabindex="-1"><span
-                    class="pf-n">03</span><span><strong>Evidence inventory</strong><span class="d">Freshness notes,
-                      ownership mapping and independently assured artefacts across all
-                      domains.</span></span></button><button class="pf-item" type="button" role="tab" id="pf-t3"
-                  aria-controls="pf-p3" aria-selected="false" tabindex="-1"><span
-                    class="pf-n">04</span><span><strong>Board decision brief</strong><span class="d">Executive reporting
-                      rhythm, material-risk register and decision cadence for board review.</span></span></button></div>
-            </div>
+          <div class="pw-g">
+            <article class="pw-c">
+              <span class="pw-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+              <h3>Readiness summary</h3>
+              <p>A one-page answer to &ldquo;are we ready for this buyer review?&rdquo;, with the items that still need evidence.</p>
+              <div class="pw-v" aria-hidden="true"><div class="pw-m"><span style="width:72%"></span></div><span class="pw-t">Ready, 2 items to confirm</span></div>
+            </article>
+            <article class="pw-c">
+              <span class="pw-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="1.6"/></svg></span>
+              <h3>Prioritised gap register</h3>
+              <p>Every gap ranked by the buyer requirement it affects, each with a named owner.</p>
+              <div class="pw-v" aria-hidden="true"><span class="chip-s chip-h">High</span><span class="chip-s chip-m">Medium</span><span class="chip-s chip-l">Low</span></div>
+            </article>
+            <article class="pw-c">
+              <span class="pw-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <h3>Evidence inventory</h3>
+              <p>What proof you hold, who owns it, how fresh it is and how strongly it is assured.</p>
+              <div class="pw-v" aria-hidden="true"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="pw-t">Assurance level 3 of 4</span></div>
+            </article>
           </div>
+          <p class="pw-more"><a class="fx-btn fx-btn--g" href="revenue-trust-sprint.html#samples">See the full sample deliverables <svg class="rz-ar" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
         </div>
       </section>
       <section class="fx-sec fx-sec--tint" id="client-words" aria-labelledby="cw-h">
@@ -6466,12 +5882,12 @@
         <path d="M5 12h14M13 6l6 6-6 6" />
       </svg></a></div>
 
-  <script defer src="assets/site.js?v=20270111"></script>
+  <script defer src="assets/site.js?v=20270113"></script>
 
-  <script defer src="assets/section-navigation.js?v=20270111"></script>
-  <script defer src="assets/fct-forms.js?v=20270111"></script>
-  <script defer src="assets/fct-motion.js?v=20270111"></script>
-  <script defer src="assets/video-sound.js?v=20270111"></script>
+  <script defer src="assets/section-navigation.js?v=20270113"></script>
+  <script defer src="assets/fct-forms.js?v=20270113"></script>
+  <script defer src="assets/fct-motion.js?v=20270113"></script>
+  <script defer src="assets/video-sound.js?v=20270113"></script>
 
   <script>
     (function () {
