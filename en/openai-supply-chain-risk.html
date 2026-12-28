@@ -1,0 +1,1443 @@
+<!doctype html>
+<html lang="en-IN"><head>
+  <!-- fct-security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; media-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script defer src="../assets/fct-security.js?v=20261224"></script>
+  <script defer src="../assets/fct-dial.js?v=20261224"></script>
+  <!-- end-fct-security -->
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="#101820" name="theme-color">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/image-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght..72,300;6..72,400;6..72,500&family=Noto+Sans:wght;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/tokens.css?v=20261224"/>
+<link rel="stylesheet" href="../assets/site.min.css?v=20261224"><!-- fct-head -->
+  <title>Software Supply Chain Risk: The OpenAI Breach | FCT</title>
+  <meta name="description" content="Software supply chain risk beyond vulnerability counts: the OpenAI breach and how to quantify the financial impact with a CRQ framework.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="FRIDRICK CYBER TECH">
+  <meta name="application-name" content="FRIDRICK CYBER TECH">
+  <link rel="canonical" href="https://fridrickcybertech.com/en/openai-supply-chain-risk.html">
+  <link rel="alternate" hreflang="en-IN" href="https://fridrickcybertech.com/en/openai-supply-chain-risk.html">
+  <link rel="alternate" hreflang="x-default" href="https://fridrickcybertech.com/en/openai-supply-chain-risk.html">
+  <link rel="manifest" href="../site.webmanifest">
+  <noscript><style>main .reveal,main .caos-section{opacity:1;transform:none}form{display:none}</style></noscript>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FRIDRICK CYBER TECH">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Software Supply Chain Risk: The OpenAI Breach | FCT">
+  <meta property="og:description" content="Software supply chain risk beyond vulnerability counts: the OpenAI breach and how to quantify the financial impact with a CRQ framework.">
+  <meta property="og:url" content="https://fridrickcybertech.com/en/openai-supply-chain-risk.html">
+  <meta property="og:image" content="https://fridrickcybertech.com/assets/blog/openai-supply-chain-risk-hero.jpg">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="756">
+  <meta property="og:image:alt" content="Software supply chain cyber risk and the OpenAI breach">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Software Supply Chain Risk: The OpenAI Breach | FCT">
+  <meta name="twitter:description" content="Software supply chain risk beyond vulnerability counts: the OpenAI breach and how to quantify the financial impact with a CRQ framework.">
+  <meta name="twitter:image" content="https://fridrickcybertech.com/assets/blog/openai-supply-chain-risk-hero.jpg">
+<link rel="stylesheet" href="../assets/fct-motion.css?v=20261224"/>
+  <!-- end-fct-head -->
+  <link rel="stylesheet" href="../assets/fct-theme.css?v=20261224">
+<link rel="stylesheet" href="../assets/news.css?v=e7657c39">
+<meta name="keywords" content="software supply chain risk, OpenAI breach, supply chain cyber risk, third-party risk, open source security, AI security, cyber risk quantification, supply chain risk register, software supply chain attack, vendor risk quantification, board reporting supply chain, supply chain risk assessment">
+<meta property="article:published_time" content="2026-05-15T10:49:26+05:30">
+<meta property="article:modified_time" content="2026-05-15T10:49:26+05:30">
+<meta property="article:section" content="Third-Party Risk">
+<meta property="article:tag" content="software supply chain risk">
+<meta property="article:tag" content="OpenAI breach">
+<meta property="article:tag" content="supply chain cyber risk">
+<meta property="article:tag" content="third-party risk">
+<meta property="article:tag" content="open source security">
+<meta property="article:tag" content="AI security">
+<meta property="article:tag" content="cyber risk quantification">
+<meta property="article:tag" content="supply chain risk register">
+<meta name="twitter:label1" content="Reading time"><meta name="twitter:data1" content="17 min read">
+<meta name="twitter:image:alt" content="Software supply chain cyber risk and the OpenAI breach">
+<link rel="alternate" type="application/rss+xml" title="FRIDRICK CYBER TECH News &amp; Insights" href="https://fridrickcybertech.com/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fridrickcybertech.com/#org","name":"FRIDRICK CYBER TECH","url":"https://fridrickcybertech.com/","logo":{"@type":"ImageObject","url":"https://fridrickcybertech.com/assets/image-1.png"}},{"@type":"WebSite","@id":"https://fridrickcybertech.com/#website","url":"https://fridrickcybertech.com/","name":"FRIDRICK CYBER TECH","inLanguage":"en-IN","publisher":{"@id":"https://fridrickcybertech.com/#org"}},{"@type":"WebPage","@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#webpage","url":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html","name":"Software Supply Chain Risk: The OpenAI Breach | FCT","description":"Software supply chain risk beyond vulnerability counts: the OpenAI breach and how to quantify the financial impact with a CRQ framework.","inLanguage":"en-IN","isPartOf":{"@id":"https://fridrickcybertech.com/#website"},"about":{"@id":"https://fridrickcybertech.com/#org"},"breadcrumb":{"@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#breadcrumb"},"datePublished":"2026-05-15T10:49:26+05:30","dateModified":"2026-05-15T10:49:26+05:30","primaryImageOfPage":{"@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#primaryimage"}},{"@type":"ImageObject","@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#primaryimage","url":"https://fridrickcybertech.com/assets/blog/openai-supply-chain-risk-hero.jpg","contentUrl":"https://fridrickcybertech.com/assets/blog/openai-supply-chain-risk-hero.jpg","width":1440,"height":756,"caption":"Software supply chain cyber risk and the OpenAI breach"},{"@type":"BlogPosting","@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#article","headline":"Software Supply Chain Cyber Risk: The OpenAI Breach and the £0 on Your Risk Register","name":"Software Supply Chain Cyber Risk: The OpenAI Breach and the £0 on Your Risk Register","description":"Software supply chain risk beyond vulnerability counts: the OpenAI breach and how to quantify the financial impact with a CRQ framework.","url":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#webpage"},"datePublished":"2026-05-15T10:49:26+05:30","dateModified":"2026-05-15T10:49:26+05:30","inLanguage":"en-IN","isAccessibleForFree":true,"articleSection":["Third-Party Risk","\"No Customer Data Was Stolen.\" That Statement Is Worth Reading Twice.","What Actually Happened — The Technical Story in Plain Language","The Detail Nobody Covered: The Code-Signing Certificates","\"No Customer Data Was Stolen\" — The Statement That Creates False Comfort","The Supply Chain Risk Sitting Unpriced on Every AI Company\u0027s Balance Sheet","The Three Assumptions That Keep Supply Chain Risk Off the Board Agenda","How FRIDRICK Models Software Supply Chain Cyber Risk","Decision Framework: Is Your Supply Chain Risk on the Board Agenda?","What OpenAI\u0027s Clean Disclosure Statement Does Not Tell Your Board","Frequently Asked Questions"],"wordCount":3328,"timeRequired":"PT17M","author":{"@id":"https://fridrickcybertech.com/#org"},"publisher":{"@id":"https://fridrickcybertech.com/#org"},"copyrightHolder":{"@id":"https://fridrickcybertech.com/#org"},"copyrightYear":2026,"isPartOf":{"@type":"Blog","@id":"https://fridrickcybertech.com/news-insights.html#blog","name":"FRIDRICK CYBER TECH News \u0026 Insights","url":"https://fridrickcybertech.com/news-insights.html","publisher":{"@id":"https://fridrickcybertech.com/#org"}},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".bw-standfirst"]},"potentialAction":{"@type":"ReadAction","target":["https://fridrickcybertech.com/en/openai-supply-chain-risk.html"]},"keywords":"software supply chain risk, OpenAI breach, supply chain cyber risk, third-party risk, open source security, AI security, cyber risk quantification, supply chain risk register, software supply chain attack, vendor risk quantification, board reporting supply chain, supply chain risk assessment","about":[{"@type":"Thing","name":"software supply chain risk"},{"@type":"Thing","name":"OpenAI breach"},{"@type":"Thing","name":"supply chain cyber risk"},{"@type":"Thing","name":"third-party risk"}],"image":{"@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#primaryimage"},"thumbnailUrl":"https://fridrickcybertech.com/assets/blog/openai-supply-chain-risk-hero.jpg"},{"@type":"BreadcrumbList","@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fridrickcybertech.com/"},{"@type":"ListItem","position":2,"name":"News \u0026 Insights","item":"https://fridrickcybertech.com/news-insights.html"},{"@type":"ListItem","position":3,"name":"Software Supply Chain Cyber Risk: The OpenAI Breach and the £0 on Your Risk Register","item":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html"}]},{"@type":"FAQPage","@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#faq","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/openai-supply-chain-risk.html#webpage"},"inLanguage":"en-IN","mainEntity":[{"@type":"Question","name":"What is software supply chain risk?","acceptedAnswer":{"@type":"Answer","text":"It is the risk that components you depend on, such as open source libraries, build tools, vendors and update mechanisms, are compromised or defective. Because you inherit their exposure, their incidents can become yours."}},{"@type":"Question","name":"Why is a vulnerability count not enough to measure supply chain risk?","acceptedAnswer":{"@type":"Answer","text":"A count shows how many issues exist, not which ones are exploitable, which systems they affect or what the business would lose. Pairing findings with scenarios and financial ranges makes the risk usable by leaders."}},{"@type":"Question","name":"What is an SBOM?","acceptedAnswer":{"@type":"Answer","text":"A software bill of materials is an inventory of the components inside a piece of software. It helps teams find affected systems quickly when a component is found to be vulnerable or malicious."}},{"@type":"Question","name":"How can companies quantify supply chain cyber risk?","acceptedAnswer":{"@type":"Answer","text":"Define scenarios, such as compromise of a critical vendor or dependency, estimate how often they could occur and what they would cost, and express results as ranges. This links technical exposure to financial impact."}},{"@type":"Question","name":"What should a vendor disclosure statement tell customers?","acceptedAnswer":{"@type":"Answer","text":"It should say what happened, which data or services were affected, the timeline, what the vendor has done and what customers should do. Clear and timely disclosure helps customers assess their own exposure."}},{"@type":"Question","name":"How do you assess third-party software risk?","acceptedAnswer":{"@type":"Answer","text":"Keep an inventory, rank vendors by criticality, review their security posture, set contract terms for security and notification and monitor for changes. Reassess when usage or data access changes."}},{"@type":"Question","name":"What is open source dependency risk?","acceptedAnswer":{"@type":"Answer","text":"It is the risk from vulnerabilities, malicious packages, unmaintained projects and licence issues in open source components. Scanning, version pinning, review of critical packages and a patching process reduce it."}},{"@type":"Question","name":"What does NIST SP 800-161 cover?","acceptedAnswer":{"@type":"Answer","text":"NIST SP 800-161 provides guidance on cybersecurity supply chain risk management, helping organisations identify, assess and mitigate risks from suppliers, products and services."}},{"@type":"Question","name":"Who should own supply chain cyber risk?","acceptedAnswer":{"@type":"Answer","text":"Ownership usually sits with security or vendor risk management, supported by procurement, engineering and the business owners of each critical supplier. The board should see the top exposures."}},{"@type":"Question","name":"How should boards see supply chain risk?","acceptedAnswer":{"@type":"Answer","text":"Present a short list of critical dependencies, the scenarios that could affect them, estimated loss ranges and the actions under way. This replaces a long technical list with a decision-ready view."}}]}]}</script><style>.fct-post .blog-wrapper{
+    --ink: #0b1a2e;
+    --body: #22303f;
+    --muted: #6b7c8f;
+    --line: #e6ebf1;
+    --line-2: #cdd7e2;
+    --surface: #f7f9fb;
+    --teal: #50d7bb;
+    --teal-deep: #0e7c66;
+    --serif: 'Newsreader', 'Times New Roman', serif;
+    --sans: 'Noto Sans', sans-serif;
+
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+    background: #ffffff;
+    color: var(--body);
+    
+    font-size: 17px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }.fct-post .blog-wrapper *,.fct-post .blog-wrapper *::before,.fct-post .blog-wrapper *::after{
+    box-sizing: border-box;
+  }.fct-post .blog-wrapper p{
+    margin: 0 0 1.35rem;
+  }.fct-post .blog-wrapper a{
+    color: var(--teal-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }.fct-post .blog-wrapper a:hover{
+    color: var(--ink);
+  }.fct-post .blog-wrapper strong{
+    font-weight: 600;
+    color: var(--ink);
+  }.fct-post .blog-wrapper h1,.fct-post .blog-wrapper h2,.fct-post .blog-wrapper h3{
+    
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }.fct-post .bw-hero{
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-kicker{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-kicker::before{
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    background: var(--teal);
+  }.fct-post .blog-wrapper h1{
+    font-size: clamp(2.15rem, 1.15rem + 3.4vw, 4.05rem);
+    line-height: 1.05;
+    margin: 0 0 26px;
+    max-width: 1020px;
+  }.fct-post .bw-standfirst{
+    font-size: clamp(1.06rem, 0.98rem + 0.4vw, 1.3rem);
+    line-height: 1.55;
+    color: #43556a;
+    max-width: 720px;
+    margin: 0 0 34px;
+  }.fct-post .bw-meta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+  }.fct-post .bw-meta .sep{
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--line-2);
+  }.fct-post .bw-layout{
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 72px;
+    padding: 56px 0 0;
+    align-items: start;
+  }.fct-post .bw-aside{
+    position: sticky;
+    top: 24px;
+  }.fct-post .bw-aside-title{
+    margin: 0 0 6px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--ink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-aside a{
+    display: grid;
+    grid-template-columns: 10px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #4a5c71;
+    text-decoration: none;
+    transition: color 0.18s ease;
+  }.fct-post .bw-aside a::before{
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-top: 5px;
+    border: 1px solid var(--teal-deep);
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }.fct-post .bw-aside a:hover{
+    color: var(--ink);
+  }.fct-post .bw-aside a:hover::before{
+    background: var(--teal);
+    border-color: var(--teal);
+  }.fct-post .bw-main{
+    min-width: 0;
+    max-width: 760px;
+  }.fct-post .bw-main h2{
+    font-size: clamp(1.7rem, 1.25rem + 1.5vw, 2.45rem);
+    line-height: 1.12;
+    margin: 68px 0 20px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }.fct-post .bw-main > h2:first-of-type{
+    margin-top: 0;
+    padding-top: 26px;
+  }.fct-post .bw-main h3{
+    font-size: clamp(1.2rem, 1.08rem + 0.4vw, 1.45rem);
+    line-height: 1.25;
+    margin: 36px 0 10px;
+    font-weight: 500;
+  }.fct-post .bw-main ul{
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding-left: 0;
+  }.fct-post .bw-main ul > li{
+    position: relative;
+    padding-left: 22px;
+    margin: 0 0 0.55rem;
+    font-size: 16.5px;
+    line-height: 1.65;
+  }.fct-post .bw-main ul > li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+  }.fct-post .bw-main .bw-takeaways{
+    margin: 0 0 4px;
+    padding: 24px 0 18px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .bw-takeaways h2{
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+    
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-takeaways li{
+    font-size: 15.5px;
+  }.fct-post .bw-main .pull-quote{
+    margin: 44px 0;
+    padding: 30px 0;
+    border-top: 1px solid var(--line-2);
+    border-bottom: 1px solid var(--line-2);
+    
+    font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.95rem);
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }.fct-post .bw-main .pull-quote p{
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+  }.fct-post .bw-main .callout{
+    margin: 34px 0;
+    padding: 22px 26px;
+    background: var(--surface);
+    border-left: 2px solid var(--teal);
+  }.fct-post .bw-main .callout p{
+    font-size: 16px;
+  }.fct-post .bw-main .callout p:last-child{
+    margin-bottom: 0;
+  }.fct-post .bw-main .stat-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin: 36px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .stat{
+    padding: 26px 26px 26px 0;
+    background: none;
+  }.fct-post .bw-main .stat + .stat{
+    border-left: 1px solid var(--line);
+    padding-left: 26px;
+  }.fct-post .bw-main .stat .num{
+    
+    font-size: clamp(2.2rem, 1.6rem + 2vw, 3.2rem);
+    line-height: 1;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }.fct-post .bw-main .stat .label{
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--body);
+  }.fct-post .bw-main .stat .source{
+    margin-top: 10px;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-main .pillar-grid{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 32px 0;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .pillar{
+    padding: 20px 14px;
+    text-align: center;
+    border-left: 1px solid var(--line);
+  }.fct-post .bw-main .pillar:first-child{
+    border-left: 0;
+  }.fct-post .bw-main .pillar svg{
+    width: 24px;
+    height: 24px;
+    margin: 0 auto 10px;
+    display: block;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .pillar h4{
+    margin: 0;
+    
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }.fct-post .bw-main .table-wrap{
+    overflow-x: auto;
+    margin: 34px 0;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main table{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 620px;
+    font-size: 14px;
+  }.fct-post .bw-main th{
+    padding: 12px 16px 12px 0;
+    text-align: left;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main td{
+    padding: 16px 16px 16px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+    font-size: 14px;
+    line-height: 1.6;
+  }.fct-post .bw-main tr:last-child td{
+    border-bottom: 0;
+  }.fct-post .bw-main .case-card{
+    margin: 34px 0;
+    padding: 26px 0 22px;
+    border-top: 1px solid var(--line-2);
+  }.fct-post .bw-main .case-card .tag{
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #b34239;
+  }.fct-post .bw-main .case-card h3{
+    margin: 10px 0 12px;
+  }.fct-post .bw-main .case-card .lesson{
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    color: #3a4a5c;
+  }.fct-post .bw-main .steps{
+    display: grid;
+    margin: 34px 0;
+    border-top: 1px solid var(--line);
+  }.fct-post .bw-main .step{
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 16px;
+    padding: 26px 0;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .step .num{
+    
+    font-size: 2.1rem;
+    line-height: 1;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .step h3{
+    margin: 0 0 8px;
+  }.fct-post .bw-main .step p{
+    margin: 0;
+    font-size: 15.5px;
+  }.fct-post .bw-main .visual{
+    margin: 40px 0;
+  }.fct-post .bw-main .visual svg{
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .visual figcaption{
+    margin-top: 14px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--muted);
+  }.fct-post .bw-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 26px;
+    background: var(--ink);
+    color: #ffffff !important;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.18s ease;
+  }.fct-post .bw-btn:hover{
+    background: var(--teal-deep);
+    color: #ffffff !important;
+  }.fct-post .bw-main .resource-cta{
+    margin: 40px 0 0;
+    padding: 28px 0 0;
+    border-top: 1px solid var(--ink);
+    text-align: left;
+  }.fct-post .bw-main .resource-cta p{
+    margin: 0 0 18px;
+    font-size: 16px;
+  }.fct-post .bw-main .bw-faq{
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }.fct-post .bw-main .bw-faq details{
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .bw-faq summary{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+    cursor: pointer;
+    list-style: none;
+    
+    font-size: clamp(1.08rem, 1rem + 0.3vw, 1.25rem);
+    line-height: 1.32;
+    color: var(--ink);
+  }.fct-post .bw-main .bw-faq summary::-webkit-details-marker{
+    display: none;
+  }.fct-post .bw-main .bw-faq summary::after{
+    content: "+";
+    flex: 0 0 auto;
+    
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .bw-faq details[open] summary::after{
+    content: "–";
+  }.fct-post .bw-main .bw-faq .faq-body{
+    padding: 0 0 22px;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--body);
+  }.fct-post .bw-main .soft-cta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 40px 0 0;
+    padding: 26px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: none;
+  }.fct-post .bw-main .soft-cta p{
+    margin: 0;
+    max-width: 420px;
+    font-size: 15.5px;
+  }.fct-post .bw-main .bw-refs{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    counter-reset: ref;
+  }.fct-post .bw-main .bw-refs li{
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 8px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #3a4a5c;
+  }.fct-post .bw-main .bw-refs li::before{
+    counter-increment: ref;
+    content: counter(ref, decimal-leading-zero);
+    
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .cta-box{
+    margin: 64px 0 0;
+    padding: 44px 44px 40px;
+    background: var(--ink);
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box h3{
+    margin: 0 0 14px;
+    
+    font-size: clamp(1.6rem, 1.3rem + 0.8vw, 2.1rem);
+    line-height: 1.15;
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box p{
+    margin: 0 0 26px;
+    max-width: 560px;
+    font-size: 16px;
+    color: #b9c8d6;
+  }.fct-post .bw-main .cta-box .cta-btn{
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 26px;
+    background: var(--teal);
+    color: #04231d !important;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.18s ease;
+  }.fct-post .bw-main .cta-box .cta-btn:hover{
+    background: #7ee6d0;
+  }@media (max-width: 980px){.fct-post .blog-wrapper{
+      padding: 0 20px 72px;
+    }.fct-post .bw-layout{
+      grid-template-columns: 1fr;
+      gap: 40px;
+      padding-top: 40px;
+    }.fct-post .bw-aside{
+      position: static;
+    }.fct-post .bw-main{
+      max-width: none;
+    }}@media (max-width: 640px){.fct-post .bw-hero{
+      padding: 40px 0 30px;
+    }.fct-post .blog-wrapper h1{
+      font-size: clamp(1.9rem, 1.3rem + 2.6vw, 2.5rem);
+      margin-bottom: 20px;
+    }.fct-post .bw-standfirst{
+      font-size: 1rem;
+      margin-bottom: 26px;
+    }.fct-post .bw-meta{
+      font-size: 12px;
+      gap: 8px 14px;
+    }.fct-post .bw-main h2{
+      margin-top: 48px;
+      padding-top: 20px;
+    }.fct-post .bw-main .stat-grid{
+      grid-template-columns: 1fr;
+    }.fct-post .bw-main .stat{
+      padding: 22px 0;
+    }.fct-post .bw-main .stat + .stat{
+      border-left: 0;
+      border-top: 1px solid var(--line);
+      padding-left: 0;
+    }.fct-post .bw-main .pillar-grid{
+      grid-template-columns: repeat(2, 1fr);
+    }.fct-post .bw-main .pillar{
+      border-left: 1px solid var(--line);
+      border-top: 1px solid var(--line);
+    }.fct-post .bw-main .pillar:nth-child(1),.fct-post .bw-main .pillar:nth-child(2){
+      border-top: 0;
+    }.fct-post .bw-main .pillar:nth-child(odd){
+      border-left: 0;
+    }.fct-post .bw-main .step{
+      grid-template-columns: 48px 1fr;
+      gap: 12px;
+      padding: 22px 0;
+    }.fct-post .bw-main .step .num{
+      font-size: 1.6rem;
+    }.fct-post .bw-main .pull-quote{
+      margin: 34px 0;
+      padding: 22px 0;
+    }.fct-post .bw-main .cta-box{
+      padding: 32px 24px 30px;
+    }.fct-post .bw-main .soft-cta{
+      flex-direction: column;
+      align-items: flex-start;
+    }}</style>
+</head>
+
+<body class="ni-page" data-slug="openai-supply-chain-risk">
+  <div class="fx-bg" aria-hidden="true"></div>
+  <div aria-hidden="true" class="scroll-progress"><span></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- ============================================================
+     HEADER
+     ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="../index.html" aria-label="FRIDRICK CYBER TECH home"><img
+          class="brand-shield" width="104" height="128" alt=""
+          src="../assets/image-2.png"><span class="brand-lockup"><strong>FRIDRICK CYBER TECH</strong><small>Ready for
+            enterprise trust.</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">What we do <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-4">
+              <section class="mm-col"><span class="mm-heading">Platform</span><a class="mm-item" href="../caos.html"><span
+                    class="mm-text-wrap"><span class="mm-title">CAOS&#8482; Platform <span
+                        class="tag">OS</span></span><span class="mm-desc">Cyber Risk Advisory Operating System for
+                      context, scenarios and decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Advisory engagements</span><a class="mm-item"
+                  href="../revenue-trust-sprint.html"><span class="mm-text-wrap"><span class="mm-title">Revenue Trust
+                      Sprint&#8482; <span class="tag">ENTRY</span></span><span class="mm-desc">Unblock enterprise
+                      security reviews and buyer due diligence with focused readiness work.</span></span></a><a
+                  class="mm-item" href="../decision-defense.html"><span class="mm-text-wrap"><span
+                      class="mm-title">Decision Defense Advisory&#8482;</span><span class="mm-desc">Ongoing executive
+                      risk governance, reporting and prioritisation.</span></span></a><a class="mm-item"
+                  href="../crq.html"><span class="mm-text-wrap"><span class="mm-title">CRQ &amp; Trust
+                      Intelligence&#8482;</span><span class="mm-desc">Scenario-based financial loss ranges with stated
+                      assumptions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Risk intelligence</span><a class="mm-item" href="../calculator.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Cyber Exposure Calculator <span
+                        class="tag">FREE</span></span><span class="mm-desc">An indicative financial exposure diagnostic
+                      for leadership teams.</span></span></a><a class="mm-item" href="../security-readiness.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Security Readiness</span><span class="mm-desc">Find
+                      support for buyer reviews, investor diligence and board scrutiny.</span></span></a><a class="mm-item" href="../about.html#trust"><span class="mm-text-wrap"><span class="mm-title">T.R.U.S.T. Methodology</span><span class="mm-desc">The five values that shape how we scope, evidence and report.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Start here</span>
+                <div class="mm-feature"><span class="mm-title">Facing a security review?</span>
+                  <p>Tell us what the buyer is asking for and when it is due. We reply within one business day.</p><a
+                    class="fx-btn fx-btn--p" style="min-height:46px;padding:0 20px;font-size:15px"
+                    href="../contact.html">Discuss your review <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg></a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Who we help <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">By industry</span><a class="mm-item"
+                  href="../industries/saas.html"><span class="mm-text-wrap"><span class="mm-title">B2B SaaS &amp;
+                      Technology <span class="tag">PRIMARY</span></span><span class="mm-desc">Win enterprise procurement
+                      and vendor due diligence reviews.</span></span></a><a class="mm-item"
+                  href="../industries/fintech.html"><span class="mm-text-wrap"><span class="mm-title">Fintech &amp;
+                      Payments</span><span class="mm-desc">Partner bank assurance and financial-grade trust
+                      readiness.</span></span></a><a class="mm-item" href="../industries/healthcare.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Healthcare &amp; Healthtech</span><span
+                      class="mm-desc">Sensitive patient data, privacy and service continuity.</span></span></a><a
+                  class="mm-item" href="../industries/ai.html"><span class="mm-text-wrap"><span class="mm-title">AI &amp;
+                      Data Platforms</span><span class="mm-desc">Address LLM, RAG and data-privacy diligence from
+                      enterprise buyers.</span></span></a><a class="mm-item" href="../industries/manufacturing.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Manufacturing &amp; Industrial</span><span
+                      class="mm-desc">Operational continuity, IP protection and supply-chain trust.</span></span></a>
+              </section>
+              <section class="mm-col"><span class="mm-heading">By situation</span><a class="mm-item"
+                  href="../enterprise-deal-readiness.html"><span class="mm-text-wrap"><span class="mm-title">Enterprise
+                      deal readiness</span><span class="mm-desc">Prepare for detailed buyer security questionnaires and
+                      evidence reviews.</span></span></a><a class="mm-item" href="../investor-board-diligence.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Investor &amp; board diligence</span><span
+                      class="mm-desc">Bring clear cyber-risk context into fundraising and board
+                      decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">By company stage</span><a class="mm-item"
+                  href="../startups.html"><span class="mm-text-wrap"><span class="mm-title">Startups &amp;
+                      scale-ups</span><span class="mm-desc">First enterprise buyer, first formal
+                      review.</span></span></a><a class="mm-item" href="../smb.html"><span class="mm-text-wrap"><span
+                      class="mm-title">SMBs</span><span class="mm-desc">Practical trust
+                      readiness without enterprise overhead.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../comparison.html">Why FCT</a></div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Resources <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">Library</span><a class="mm-item"
+                  href="../resources.html"><span class="mm-text-wrap"><span class="mm-title">Resources</span><span
+                      class="mm-desc">Collection page linking to each format.</span></span></a><a class="mm-item"
+                  href="../case-studies.html"><span class="mm-text-wrap"><span class="mm-title">Case studies</span><span
+                      class="mm-desc">Client proof and engagement structures.</span></span></a><a class="mm-item"
+                  href="../executive-briefings.html"><span class="mm-text-wrap"><span class="mm-title">Ebooks <span
+                        class="tag">DOWNLOAD</span></span><span class="mm-desc">Guides, the Enterprise Trust Checklist
+                      and Board Reporting Templates.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Media</span><a class="mm-item" href="../podcast.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Podcasts <span class="tag">LISTEN</span></span><span
+                      class="mm-desc">Executive conversations where cyber risk meets business
+                      decisions.</span></span></a><a class="mm-item" href="../webinars.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Webinars</span><span class="mm-desc">Live sessions with
+                      FCT advisors and guests.</span></span></a><a class="mm-item" href="../news-insights.html"><span class="mm-text-wrap"><span class="mm-title">News &amp; Insights</span><span class="mm-desc">Latest articles and most-read perspectives on cyber risk.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Guidance</span><a class="mm-item"
+                  href="../advisory-faq.html"><span class="mm-text-wrap"><span class="mm-title">Advisory FAQs</span><span
+                      class="mm-desc">Common questions on scope, evidence and engagement mechanics.</span></span></a><a
+                  class="mm-item" href="../proof.html"><span class="mm-text-wrap"><span class="mm-title">Evidence &amp;
+                      Method</span><span class="mm-desc">How FCT makes assumptions traceable.</span></span></a>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">About Us <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-2">
+              <section class="mm-col"><span class="mm-heading">The firm</span><a class="mm-item" href="../about.html"><span
+                    class="mm-text-wrap"><span class="mm-title">About the firm</span><span class="mm-desc">Vision,
+                      mission, journey and T.R.U.S.T. values.</span></span></a><a class="mm-item"
+                  href="../leadership.html"><span class="mm-text-wrap"><span class="mm-title">Leadership &amp; Team</span><span
+                      class="mm-desc">The people and roles accountable for delivery.</span></span></a><a class="mm-item" href="../partners.html"><span class="mm-text-wrap"><span class="mm-title">Partner Programme</span><span class="mm-desc">Channel, MSSP/MSP and IT service partner programme.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Recognition and careers</span><a class="mm-item"
+                  href="../awards.html"><span class="mm-text-wrap"><span class="mm-title">Awards and
+                      recognition</span><span class="mm-desc">Recognition and standards we hold.</span></span></a><a
+                  class="mm-item" href="../careers.html"><span class="mm-text-wrap"><span class="mm-title">Careers <span
+                        class="tag">HIRING</span></span><span class="mm-desc">Join a team focused on business-led
+                      cyber-risk decisions.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../pricing.html">Pricing</a></div>
+        <div class="nav-item nav-mobile-cta"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></a></div>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" href="../contact.html">Talk to an Advisor</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false"
+          aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="fct-post">
+<div class="blog-wrapper"><header class="bw-hero"><div class="bw-kicker">Software Supply Chain Risk</div><h1>Software Supply Chain Cyber Risk: The OpenAI Breach and the &#163;0 on Your Risk Register</h1><p class="bw-standfirst">Move beyond vulnerability counts to financial impact. Explore the OpenAI supply chain breach and learn to quantify software risk using FRIDRICK’s CRQ framework.</p><div class="bw-meta"><span>17 min read</span><span class="sep" aria-hidden="true"></span><span>By FRIDRICK CYBER TECH</span></div></header><figure class="blog-image" style="margin: 36px 0 56px; width: 100%;"><img width="1440" height="756" src="../assets/blog/openai-supply-chain-risk-hero.jpg" alt="Software supply chain cyber risk and the OpenAI breach" loading="eager" fetchpriority="high" style="display:block;width:100%;height:auto;"></figure><div class="bw-layout"><aside class="bw-aside" aria-label="On this page"><div class="bw-aside-title">On this page</div><nav>
+    <a href="#section-no-customer-data-was-stolen-that-statement-is-worth-reading-twice">"No Customer Data Was Stolen." That Statement Is Worth Reading Twice.</a>
+    <a href="#section-what-actually-happened-the-technical-story-in-plain-language">What Actually Happened — The Technical Story in Plain Language</a>
+    <a href="#section-the-detail-nobody-covered-the-code-signing-certificates">The Detail Nobody Covered: The Code-Signing Certificates</a>
+    <a href="#section-no-customer-data-was-stolen-the-statement-that-creates-false-comfort">"No Customer Data Was Stolen" — The Statement That Creates False Comfort</a>
+    <a href="#section-the-supply-chain-risk-sitting-unpriced-on-every-ai-company-s-balance-sheet">The Supply Chain Risk Sitting Unpriced on Every AI Company's Balance Sheet</a>
+    <a href="#section-the-three-assumptions-that-keep-supply-chain-risk-off-the-board-agenda">The Three Assumptions That Keep Supply Chain Risk Off the Board Agenda</a>
+    <a href="#section-how-fridrick-models-software-supply-chain-cyber-risk">How FRIDRICK Models Software Supply Chain Cyber Risk</a>
+    <a href="#section-decision-framework-is-your-supply-chain-risk-on-the-board-agenda">Decision Framework: Is Your Supply Chain Risk on the Board Agenda?</a>
+    <a href="#section-what-openai-s-clean-disclosure-statement-does-not-tell-your-board">What OpenAI's Clean Disclosure Statement Does Not Tell Your Board</a>
+    <a href="#next-step">Next Step: Quantify Your Supply Chain Exposure</a>
+<a href="#faq">Frequently Asked Questions</a>
+</nav></aside>
+<div class="bw-main"><article>
+        
+        
+        
+        
+        <p><strong>Last Updated:</strong> May 2026 | <strong>By:</strong> FRIDRICK CYBER TECH</p>
+        
+        <h2 id="section-no-customer-data-was-stolen-that-statement-is-worth-reading-twice">"No Customer Data Was Stolen." That Statement Is Worth Reading Twice.</h2>
+        <p>On 15 May 2026, OpenAI confirmed what every AI company's security team had been quietly watching since 11
+            May:
+            two employee devices had been silently compromised in a coordinated software supply chain attack targeting
+            TanStack, one of the most widely installed JavaScript libraries in the modern web development ecosystem.</p>
+        <p>The official statement was swift and carefully worded. No customer data affected. No production systems
+            altered.
+            No intellectual property stolen. The story, as reported, had a tidy resolution.</p>
+        <p>By the end of this article, you will understand why that statement — accurate as it is — does not tell you
+            what
+            this breach actually cost. And more importantly, you will understand why the software supply chain cyber
+            risk
+            sitting inside your organisation's own dependency tree has a financial value your board has never seen on a
+            risk
+            register.</p>
+        
+        <h2 id="section-what-actually-happened-the-technical-story-in-plain-language">What Actually Happened — The Technical Story in Plain Language</h2>
+        <p>The attack campaign, labelled "Mini Shai-Hulud" by its perpetrators, was orchestrated by TeamPCP — an
+            extortion
+            gang that identified a structural weakness in TanStack's open-source release process.</p>
+        <p>TanStack is not a niche library. It is a foundational tool used by thousands of engineering teams worldwide
+            for
+            building data tables, queries, forms, and routing in web applications. The name on the npm package carries
+            the
+            weight of trusted infrastructure.</p>
+        <p>The attack exploited weaknesses in TanStack's <strong>GitHub Actions workflows</strong> and <strong>CI/CD
+                configuration</strong> — the automated pipelines that build, test, and publish new package versions. By
+            compromising these workflows, TeamPCP injected malicious code into TanStack's legitimate release pipeline,
+            publishing poisoned package versions that appeared entirely authentic to any consuming system performing a
+            standard dependency installation.</p>
+        <p><strong>The attack timeline:</strong></p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date / Time</th>
+                        <th>Event</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>11 May 2026 (UTC)</td>
+                        <td>TeamPCP launches "Mini Shai-Hulud" campaign across npm and PyPI</td>
+                    </tr>
+                    <tr>
+                        <td>Shortly after</td>
+                        <td>OpenAI's corporate environment ingests compromised TanStack package</td>
+                    </tr>
+                    <tr>
+                        <td>Hours later</td>
+                        <td>Two employee workstations silently infected; credential-focused exfiltration begins</td>
+                    </tr>
+                    <tr>
+                        <td>Detection</td>
+                        <td>OpenAI identifies malicious activity; isolates impacted systems and identities</td>
+                    </tr>
+                    <tr>
+                        <td>Response</td>
+                        <td>Sessions revoked, credentials rotated, code-deployment workflows restricted; third-party IR
+                            firm engaged
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>15 May 2026</td>
+                        <td>OpenAI publicly confirms breach; mandatory macOS app update deadline set for 12 June 2026
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p><strong>What the malware targeted across all victims — not just OpenAI:</strong></p>
+        <p>The campaign was not interested in documents or databases. It specifically went after:</p>
+        <ul>
+            <li>GitHub tokens</li>
+            <li>npm publish tokens</li>
+            <li>AWS credentials</li>
+            <li>Kubernetes secrets</li>
+            <li>SSH keys</li>
+            <li><code>.env</code> files</li>
+        </ul>
+        <p>This is a deliberate collection profile. Every item on that list is a key to something larger: production
+            infrastructure, deployment pipelines, cloud environments, application secrets. An attacker with this set of
+            credentials does not need to break down the front door. They already have every key in the building.</p>
+        <p>The campaign extended far beyond OpenAI — also hitting Mistral AI, UiPath, Guardrails AI, and OpenSearch, as
+            well
+            as hundreds of npm and PyPI packages across the broader open-source ecosystem. This was not a targeted
+            attack on
+            one company. It was an infrastructure harvest at scale.</p>
+        
+        <h2 id="section-the-detail-nobody-covered-the-code-signing-certificates">The Detail Nobody Covered: The Code-Signing Certificates</h2>
+        <p>Here is the line in OpenAI's disclosure that received the least analysis and carried the most financial
+            weight:
+        </p>
+        <p><em>The impacted repositories contained code-signing certificates for OpenAI products across iOS, macOS,
+                Windows,
+                and Android platforms.</em></p>
+        <p>Code-signing certificates are the mechanism by which operating systems and app stores verify that software is
+            authentic — that a file claiming to be ChatGPT Desktop is actually ChatGPT Desktop, signed by OpenAI, and
+            has not
+            been tampered with. When you see the padlock or the developer name in an installation prompt, you are
+            trusting the
+            certificate.</p>
+        <p>OpenAI confirmed no evidence of certificate misuse. They are rotating all certificates as a precaution, and
+            macOS
+            users must update all affected applications before 12 June 2026, after which Apple's Gatekeeper will block
+            any app
+            still signed with the old certificate.</p>
+        <p>That is the correct and responsible response. But the financial question it raises is the one that should be
+            in
+            every AI company's board pack:</p>
+        <p><strong>What is the Maximum Probable Loss (MPL) from a compromised code-signing certificate for a platform
+                with
+                300 million users?</strong></p>
+        <p>The answer is not a technical metric. It is a financial number — and it is very large.</p>
+        <p>A certificate that signs software distributed to hundreds of millions of users, if misused, enables:</p>
+        <ul>
+            <li>Mass distribution of malware bearing OpenAI's identity to OpenAI's entire user base</li>
+            <li>Credential theft, ransomware, or spyware deployed through a trusted update mechanism</li>
+            <li>Liability claims from every affected user under GDPR, CCPA, and tort law</li>
+            <li>Criminal and civil regulatory enforcement across multiple jurisdictions</li>
+            <li>Permanent reputational damage to one of the most recognised brands in technology</li>
+        </ul>
+        <p>OpenAI did not suffer this outcome. They were one step away from it. That distance — between "credential
+            material
+            exfiltrated" and "certificates misused" — was fortunate timing and a fast detection window, not a structural
+            control.</p>
+        <p>CRQ models both the outcome that happened and the outcome that nearly happened. The latter is the number that
+            should appear on the board's risk register as Maximum Probable Loss. For an organisation with OpenAI's
+            distribution scale, that figure is in the hundreds of millions.</p>
+        <p>It has never appeared on a risk register as a financial number. Until now, for most companies, it has not
+            appeared at all.</p>
+        
+        <h2 id="section-no-customer-data-was-stolen-the-statement-that-creates-false-comfort">"No Customer Data Was Stolen" — The Statement That Creates False Comfort</h2>
+        <p>When a breach occurs and the company confirms no customer data was stolen, boards and investors exhale. The
+            technical team moves to remediation. The communications team drafts the disclosure. The incident moves from
+            crisis
+            to post-mortem.</p>
+        <p>This sequence has a critical flaw: it treats the absence of confirmed harm as equivalent to the absence of
+            financial exposure. They are not the same thing.</p>
+        <p>The OpenAI breach produced several real financial costs that exist regardless of what data was or was not
+            exfiltrated:</p>
+        <p><strong>Incident Response Engagement:</strong> A third-party digital forensics and incident response firm was
+            engaged for full forensic analysis across compromised repositories, credential environments, and affected
+            devices.
+            Industry benchmark: <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                        <semantics>
+                            <mrow>
+                                <mn>500</mn>
+                                <mi>K</mi>
+                                <mtext>–</mtext>
+                            </mrow>
+                            <annotation encoding="application/x-tex">500K–</annotation>
+                        </semantics>
+                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">500</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord">–</span></span></span></span>2M+
+            for an
+            engagement of this complexity and scope. [Source: IBM Cost of a Data Breach 2024]</p>
+        <p><strong>Credential Rotation at Scale:</strong> All credentials across all impacted repositories were rotated.
+            All
+            active user sessions were revoked. Code-deployment workflows were temporarily restricted. In an engineering
+            organisation at OpenAI's scale, this operational disruption carries a real cost measured in engineer-hours
+            and
+            deployment delay.</p>
+        <p><strong>Certificate Rotation and App Distribution:</strong> Rotating code-signing certificates for iOS,
+            macOS,
+            Windows, and Android platforms requires coordination with Apple, Google, and Microsoft, re-signing all
+            affected
+            builds, and pushing mandatory updates to every affected user. The required macOS update deadline — 12 June
+            2026 —
+            means any user who does not update loses access to ChatGPT Desktop, Codex, and Atlas on macOS. That is a
+            user
+            experience and support cost.</p>
+        <p><strong>Mandatory Update Friction:</strong> A forced update deadline for a consumer application creates churn
+            risk. Some percentage of affected users will not update, will lose access, and will attribute that loss to
+            OpenAI's security posture rather than their own inaction. In a competitive AI market, security incidents
+            translate
+            directly to user acquisition cost for competitors.</p>
+        <p><strong>Regulatory Monitoring Window:</strong> The breach created notification obligations across
+            jurisdictions.
+            Even where no customer data was confirmed stolen, many regulators require disclosure of credential
+            compromise
+            incidents. The cost of regulatory engagement — legal counsel, filings, monitoring — runs for 12–18 months
+            post-incident.</p>
+        <p><strong>Total estimated cost of the OpenAI breach — not the near-miss, the actual incident:</strong></p>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cost Category</th>
+                        <th>Estimated Range</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Third-party IR and forensics</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>500</mn>
+                                                <mi>K</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">500K–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">500</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord">–</span></span></span></span>2M</td>
+                        <td>Scale of repo and credential analysis</td>
+                    </tr>
+                    <tr>
+                        <td>Credential rotation and operational disruption</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>200</mn>
+                                                <mi>K</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">200K–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">200</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord">–</span></span></span></span>800K</td>
+                        <td>Engineer-hours, pipeline downtime, deployment restriction</td>
+                    </tr>
+                    <tr>
+                        <td>Certificate rotation and app redistribution</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>300</mn>
+                                                <mi>K</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">300K–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">300</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord">–</span></span></span></span>1M</td>
+                        <td>Multi-platform, coordination with Apple / Google / Microsoft</td>
+                    </tr>
+                    <tr>
+                        <td>Regulatory engagement and legal</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>300</mn>
+                                                <mi>K</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">300K–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">300</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord">–</span></span></span></span>1M</td>
+                        <td>Multi-jurisdiction disclosure obligations</td>
+                    </tr>
+                    <tr>
+                        <td>User churn from forced update deadline</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>1</mn>
+                                                <mi>M</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">1M–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">1</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord">–</span></span></span></span>5M</td>
+                        <td>macOS user base forced-update friction; competitive acquisition cost</td>
+                    </tr>
+                    <tr>
+                        <td>Reputational / trust impact (market)</td>
+                        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                        <semantics>
+                                            <mrow>
+                                                <mn>50</mn>
+                                                <mi>M</mi>
+                                                <mtext>–</mtext>
+                                            </mrow>
+                                            <annotation encoding="application/x-tex">50M–</annotation>
+                                        </semantics>
+                                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">50</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord">–</span></span></span></span>200M+</td>
+                        <td>OpenAI is privately valued at $300B+; trust is a core valuation driver</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Near-miss MPL (certificate misuse scenario)</strong></td>
+                        <td><strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                            <semantics>
+                                                <mrow>
+                                                    <mn>500</mn>
+                                                    <mi>M</mi>
+                                                    <mtext>–</mtext>
+                                                </mrow>
+                                                <annotation encoding="application/x-tex">500M–</annotation>
+                                            </semantics>
+                                        </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">500</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord">–</span></span></span></span>2B+</strong></td>
+                        <td><strong>Mass malware distribution to 300M+ users bearing OpenAI's signature</strong></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total actual incident cost</strong></td>
+                        <td><strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                            <semantics>
+                                                <mrow>
+                                                    <mn>2</mn>
+                                                    <mi>M</mi>
+                                                    <mtext>–</mtext>
+                                                </mrow>
+                                                <annotation encoding="application/x-tex">2M–</annotation>
+                                            </semantics>
+                                        </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord">–</span></span></span></span>10M</strong></td>
+                        <td>Significant but contained</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total exposure if near-miss had realised</strong></td>
+                        <td><strong><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                                            <semantics>
+                                                <mrow>
+                                                    <mn>500</mn>
+                                                    <mi>M</mi>
+                                                    <mtext>–</mtext>
+                                                </mrow>
+                                                <annotation encoding="application/x-tex">500M–</annotation>
+                                            </semantics>
+                                        </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">500</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord">–</span></span></span></span>2B+</strong></td>
+                        <td>This is the number that belongs on the board's risk register</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p><em>Estimates modelled using IBM Cost of a Data Breach 2024, Ponemon Institute supply chain breach
+                benchmarks,
+                and GDPR/CCPA enforcement precedent.</em></p>
+        <p>The gap between <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML">
+                        <semantics>
+                            <mrow>
+                                <mn>2</mn>
+                                <mtext>–</mtext>
+                                <mn>10</mn>
+                                <mi>M</mi>
+                                <mi>a</mi>
+                                <mi>n</mi>
+                                <mi>d</mi>
+                            </mrow>
+                            <annotation encoding="application/x-tex">2–10M and </annotation>
+                        </semantics>
+                    </math></span><span class="katex-html"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">2–10</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">an</span><span class="mord mathnormal">d</span></span></span></span>500M–$2B+ is the gap between the
+            incident that
+            happened and the incident that was one step away. CRQ models both. Most boards have seen neither number.</p>
+        
+        <h2 id="section-the-supply-chain-risk-sitting-unpriced-on-every-ai-company-s-balance-sheet">The Supply Chain Risk Sitting Unpriced on Every AI Company's Balance Sheet</h2>
+        <p>The OpenAI incident is not a story about OpenAI's security failure. It is a story about a risk architecture
+            that
+            every company building on modern open-source software carries — and that virtually none of them have priced
+            as a
+            financial liability.</p>
+        <p>Consider what is in a typical AI startup's dependency tree. LangChain. HuggingFace Transformers. FastAPI.
+            React.
+            TanStack. Axios. Dozens of npm and PyPI packages, each maintained by teams with varying levels of CI/CD
+            security
+            maturity. Each a potential injection point for the next "Mini Shai-Hulud."</p>
+        <p>The question CRQ asks is not "which of these packages is vulnerable?" That is a question for a security
+            scanner.
+            The question CRQ asks is: <strong>"What is the annual expected financial loss from operating with this
+                dependency
+                architecture, given the threat event frequency for supply chain attacks on our sector and the loss
+                magnitude of
+                a credential harvest or certificate compromise?"</strong></p>
+        <p>That question produces a number. For most AI and SaaS companies, that number is material. And it is currently
+            sitting at £0 on their risk register.</p>
+        <blockquote>
+            <p><strong>Is your board carrying software supply chain cyber risk it has never quantified?</strong>
+                Download
+                FRIDRICK's Open-Source Dependency Risk Self-Assessment — a structured 15-minute review that identifies
+                your
+                highest-ALE dependency exposures before they appear on a threat actor's target list.</p>
+            <p><a href="../contact.html"><strong>→
+                        Download the Supply Chain Risk Self-Assessment</strong></a>
+            </p>
+        </blockquote>
+        
+        <h2 id="section-the-three-assumptions-that-keep-supply-chain-risk-off-the-board-agenda">The Three Assumptions That Keep Supply Chain Risk Off the Board Agenda</h2>
+        <p>FRIDRICK encounters three consistent assumptions in AI and SaaS companies when supply chain risk is raised at
+            board or C-suite level:</p>
+        <p><strong>Assumption 1: "We have an SBOM. We know what's in our stack."</strong><br>
+            A Software Bill of Materials is an inventory, not a risk model. Knowing what packages you depend on tells
+            you
+            nothing about the expected annual financial loss from a compromise of those packages. An SBOM without an ALE
+            attached is a list, not a risk management tool. Most companies that have an SBOM treat it as a compliance
+            artifact
+            for SOC 2 or ISO 27001. None of those frameworks require it to carry a financial value.</p>
+        <p><strong>Assumption 2: "Our CI/CD pipeline has security controls."</strong><br>
+            OpenAI had deployed hardened CI/CD controls after their earlier Axios compromise. The two devices
+            compromised in
+            the May 2026 incident had not yet received those updated configurations. The gap between "controls deployed"
+            and
+            "controls deployed everywhere" is where supply chain attacks live. A technical security review confirms
+            controls
+            exist. A CRQ model prices the gap between deployment and complete coverage.</p>
+        <p><strong>Assumption 3: "Open-source packages from established projects are trustworthy."</strong><br>
+            TanStack is not a poorly maintained hobbyist project. It is a widely used, professionally maintained
+            open-source
+            library with significant community adoption. The attack succeeded not because TanStack was careless, but
+            because
+            CI/CD workflow security across the open-source ecosystem is structurally immature — and attackers have
+            identified
+            this as a scalable attack surface. Trustworthiness of the package author is orthogonal to the security
+            posture of
+            their release pipeline.</p>
+        <p>All three assumptions share a common feature: they are technical assessments being used to answer financial
+            questions. CRQ replaces all three with a single financial answer: <em>this is the ALE of your current
+                open-source
+                dependency posture.</em></p>
+        
+        <h2 id="section-how-fridrick-models-software-supply-chain-cyber-risk">How FRIDRICK Models Software Supply Chain Cyber Risk</h2>
+        <p>FRIDRICK applies the FAIR (Factor Analysis of Information Risk) methodology to supply chain risk across three
+            financial outputs:</p>
+        <p><strong>Output 1: Dependency Tier Risk Register</strong></p>
+        <p>Every dependency category — core infrastructure packages, AI/ML frameworks, developer tooling, CI/CD
+            integrations
+            — is assigned a Threat Event Frequency based on the attack pattern data for that package category and an ALE
+            based
+            on the credential types and production access available through compromise of each tier.</p>
+        <p>For a company with OpenAI's architecture, the TanStack tier would have been identified as: moderate-to-high
+            TEF
+            (widely targeted JavaScript ecosystem), high vulnerability (CI/CD workflow exposure pattern
+            well-documented), and
+            very high loss magnitude (developer credentials providing access to code-signing infrastructure and
+            production
+            repositories). ALE: material. Control investment: justified.</p>
+        <p><strong>Output 2: Near-Miss Maximum Probable Loss Modelling</strong></p>
+        <p>Unlike technical security assessments, FRIDRICK explicitly models the MPL scenarios — the outcomes that did
+            not
+            happen but were accessible from the attacker's position. In the OpenAI case, the MPL scenario (certificate
+            misuse
+            at scale) is orders of magnitude larger than the actual incident cost. Boards that only see the actual
+            incident
+            cost do not understand the risk they were holding.</p>
+        <p><strong>Output 3: CI/CD and Pipeline Control ROI</strong></p>
+        <p>For each identified gap in CI/CD security posture — unpatched workflow configurations, missing
+            <code>minimumReleaseAge</code> controls, incomplete deployment coverage — FRIDRICK models the cost of
+            remediation
+            against the ALE reduction it delivers. OpenAI's gap was specifically that updated controls had not reached
+            two
+            devices. The cost of complete coverage enforcement: modest. The ALE eliminated: significant.
+        </p>
+        
+        <h2 id="section-decision-framework-is-your-supply-chain-risk-on-the-board-agenda">Decision Framework: Is Your Supply Chain Risk on the Board Agenda?</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Indicator</th>
+                        <th>Risk Signal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>No ALE assigned to open-source dependency categories</td>
+                        <td><strong>Critical</strong> — supply chain risk is invisible as a financial liability</td>
+                    </tr>
+                    <tr>
+                        <td>SBOM exists but carries no financial risk values</td>
+                        <td><strong>High</strong> — compliance artifact, not a risk management tool</td>
+                    </tr>
+                    <tr>
+                        <td>CI/CD security controls deployed but coverage not verified at 100%</td>
+                        <td><strong>High</strong> — mirrors the exact gap TeamPCP exploited at OpenAI</td>
+                    </tr>
+                    <tr>
+                        <td>Code-signing certificates stored in repositories accessible to developer tooling</td>
+                        <td><strong>Critical</strong> — MPL from certificate misuse is existential-level financial
+                            exposure</td>
+                    </tr>
+                    <tr>
+                        <td>No post-compromise credential harvest scenario modelled financially</td>
+                        <td><strong>High</strong> — secondary losses from developer credential theft are almost always
+                            larger than
+                            primary</td>
+                    </tr>
+                    <tr>
+                        <td>Board cannot state the ALE of the company's open-source dependency architecture</td>
+                        <td><strong>Critical</strong> — the risk exists; it simply has no number</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p><strong>If three or more apply:</strong> your company is carrying software supply chain cyber risk that your
+            current security programme is not pricing. A Risk Clarity Sprint is the appropriate next step.</p>
+        
+        <h2 id="section-what-openai-s-clean-disclosure-statement-does-not-tell-your-board">What OpenAI's Clean Disclosure Statement Does Not Tell Your Board</h2>
+        <p>OpenAI responded well. Detection was fast. Containment was effective. The disclosure was transparent and
+            detailed. By the standards of the industry, this was a well-managed incident.</p>
+        <p>And yet two devices connected to code-signing certificates for products used by hundreds of millions of
+            people
+            were compromised by a poisoned npm package. The campaign hit Mistral AI, UiPath, Guardrails AI, and
+            OpenSearch
+            simultaneously. Hundreds of packages across npm and PyPI were compromised in a single coordinated operation.
+        </p>
+        <p>The "clean" outcome was not a function of structural risk elimination. It was a function of fast detection,
+            fortunate timing, and the attackers not having yet moved from credential harvest to certificate exploitation
+            before containment was achieved.</p>
+        <p>That gap — between the incident that happened and the incident that was structurally possible — is a
+            financial
+            number. It belongs on your board's risk register. It belongs in your investor due diligence pack. It belongs
+            in
+            your next security budget conversation.</p>
+        <p>FRIDRICK puts that number on paper, in sterling and dollars, before the extortion notice arrives.</p>
+        </article>
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="bw-faq">
+<details>
+<summary>What is software supply chain risk?</summary>
+<div class="faq-body">It is the risk that components you depend on, such as open source libraries, build tools, vendors and update mechanisms, are compromised or defective. Because you inherit their exposure, their incidents can become yours.</div>
+</details>
+<details>
+<summary>Why is a vulnerability count not enough to measure supply chain risk?</summary>
+<div class="faq-body">A count shows how many issues exist, not which ones are exploitable, which systems they affect or what the business would lose. Pairing findings with scenarios and financial ranges makes the risk usable by leaders.</div>
+</details>
+<details>
+<summary>What is an SBOM?</summary>
+<div class="faq-body">A software bill of materials is an inventory of the components inside a piece of software. It helps teams find affected systems quickly when a component is found to be vulnerable or malicious.</div>
+</details>
+<details>
+<summary>How can companies quantify supply chain cyber risk?</summary>
+<div class="faq-body">Define scenarios, such as compromise of a critical vendor or dependency, estimate how often they could occur and what they would cost, and express results as ranges. This links technical exposure to financial impact.</div>
+</details>
+<details>
+<summary>What should a vendor disclosure statement tell customers?</summary>
+<div class="faq-body">It should say what happened, which data or services were affected, the timeline, what the vendor has done and what customers should do. Clear and timely disclosure helps customers assess their own exposure.</div>
+</details>
+<details>
+<summary>How do you assess third-party software risk?</summary>
+<div class="faq-body">Keep an inventory, rank vendors by criticality, review their security posture, set contract terms for security and notification and monitor for changes. Reassess when usage or data access changes.</div>
+</details>
+<details>
+<summary>What is open source dependency risk?</summary>
+<div class="faq-body">It is the risk from vulnerabilities, malicious packages, unmaintained projects and licence issues in open source components. Scanning, version pinning, review of critical packages and a patching process reduce it.</div>
+</details>
+<details>
+<summary>What does NIST SP 800-161 cover?</summary>
+<div class="faq-body">NIST SP 800-161 provides guidance on cybersecurity supply chain risk management, helping organisations identify, assess and mitigate risks from suppliers, products and services.</div>
+</details>
+<details>
+<summary>Who should own supply chain cyber risk?</summary>
+<div class="faq-body">Ownership usually sits with security or vendor risk management, supported by procurement, engineering and the business owners of each critical supplier. The board should see the top exposures.</div>
+</details>
+<details>
+<summary>How should boards see supply chain risk?</summary>
+<div class="faq-body">Present a short list of critical dependencies, the scenarios that could affect them, estimated loss ranges and the actions under way. This replaces a long technical list with a decision-ready view.</div>
+</details>
+</div>
+
+<h3>Related reading</h3>
+<ul>
+<li><a href="../en/cyber-risk-quantification-for-founders-and-cfo.html">Cyber-Risk Quantification for Founders and CFOs: Turning Security Risk Into Business Decisions</a></li>
+<li><a href="../en/cyber-risk-quantification-for-startups.html">Cyber Risk Quantification for Startups: A Founder&#39;s Guide</a></li>
+<li><a href="../en/cost-of-a-data-breach-2025-saas-leaders.html">Cost of a Data Breach 2026: What SaaS Leaders Must Know</a></li>
+<li><a href="../en/compliance-passed-breach-happened-risk-ownership.html">Compliance Passed. Breach Happened. Now Who Owns the Risk?</a></li>
+<li><a href="../crq.html">Cyber risk quantification and trust intelligence</a></li>
+<li><a href="../calculator.html">Cyber financial exposure calculator</a></li>
+<li><a href="../resources.html">Cyber risk resources and deliverable samples</a></li>
+</ul>
+<div class="cta-box" id="next-step"><h3>Next Step: Let's Quantify Your Supply Chain Exposure</h3>
+        <p>Every AI company, every SaaS company, and every engineering team building on the modern open-source ecosystem
+            is
+            carrying this exposure. The question is not whether the risk exists — the OpenAI incident confirms it does,
+            at
+            scale, for the most well-resourced AI company in the world.</p>
+        <p>The question is whether your board has ever seen it as a financial number.</p>
+        <p><strong><a class="cta-btn" href="../contact.html">Book
+                    a free 30-minute Risk Clarity Sprint
+                    →</a></strong> </p>
+        <p>In 30 minutes, FRIDRICK will walk through your dependency architecture, model the ALE of your highest-risk
+            supply
+            chain exposure categories, and give your board the number that currently sits at £0 on their risk register —
+            but
+            should not.</p></div></div></div></div>
+    </div>
+    <section class="ni-wrap ni-rel ni-rel--full" id="niRel" aria-labelledby="niRelH"><h2 class="ni-label" id="niRelH">Recent posts</h2><div class="ni-grid"></div><p style="margin-top:20px"><a href="../news-insights.html" style="color:#0f6f6f;font-weight:600">View all articles</a></p></section>
+  </main>
+
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a aria-label="FRIDRICK CYBER TECH home" class="brand footer-logo" href="../index.html"><img class="brand-shield"
+              src="../assets/image-2.png" width="104" height="128" alt=""><span class="brand-lockup"><strong>FRIDRICK CYBER
+                TECH</strong><small>Ready for enterprise trust.</small></span></a>
+          <p>Expert-led cyber-risk advisory for high-trust businesses preparing for security reviews, buyer due
+            diligence and leadership scrutiny.</p>
+          <div class="footer-contact">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" />
+              </svg><a href="tel:+917795223172" aria-label="Call FRIDRICK CYBER TECH on +91 7795223172">+91 7795223172</a></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h18v12H3z" />
+                <path d="M3 7l9 7 9-7" />
+              </svg><a href="mailto:contact@fridrickcybertech.com" aria-label="Email FRIDRICK CYBER TECH">contact@fridrickcybertech.com</a></span>
+          </div>
+          <div class="footer-social"><a href="https://in.linkedin.com/company/fridrickcybertech" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5a2.5 2.5 0 0 1 5 0V16" />
+              </svg></a><a href="https://x.com/FridrickCyber" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg></a><a href="https://www.youtube.com/@FRIDRICKCYBERTECH" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="M10.5 9.5v5l4-2.5z" />
+              </svg></a><a href="https://www.instagram.com/fridrickcybertech/" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17 7h.01" />
+              </svg></a></div>
+        </div>
+        <div class="footer-col">
+          <h2>Advisory</h2><a href="../caos.html">CAOS&#8482; Platform</a><a href="../revenue-trust-sprint.html">Revenue Trust
+            Sprint&#8482;</a><a href="../decision-defense.html">Decision Defense Advisory&#8482;</a><a href="../crq.html">CRQ
+            &amp; Trust Intelligence&#8482;</a><a href="../calculator.html">Exposure Calculator</a><a
+            href="../security-readiness.html">Security Readiness</a><a href="../about.html#trust">T.R.U.S.T. Methodology</a>
+        </div>
+        <div class="footer-col">
+          <h2>Industries</h2><a href="../industries/saas.html">B2B SaaS &amp; Tech</a><a
+            href="../industries/fintech.html">Fintech &amp; Payments</a><a
+            href="../industries/healthcare.html">Healthcare</a><a href="../industries/ai.html">AI &amp; Data Platforms</a><a
+            href="../industries/manufacturing.html">Manufacturing</a>
+        </div>
+        <div class="footer-col">
+          <h2>Situations</h2><a href="../enterprise-deal-readiness.html">Enterprise deal readiness</a><a
+            href="../investor-board-diligence.html">Investor &amp; board diligence</a><a
+            href="../startups.html">Startups &amp; scale-ups</a><a href="../smb.html">SMBs</a><a
+            href="../comparison.html">Why FCT</a>
+        </div>
+        <div class="footer-col">
+          <h2>Resources</h2><a href="../resources.html">All resources</a><a href="../case-studies.html">Case studies</a><a
+            href="../executive-briefings.html">Ebooks</a><a href="../podcast.html">Podcast</a><a
+            href="../webinars.html">Webinars</a><a href="../advisory-faq.html">Advisory FAQs</a><a href="../news-insights.html">News &amp; Insights</a>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2><a href="../about.html">About FCT</a><a href="../pricing.html">Pricing</a><a href="../trust-center.html">Trust Center</a><a href="../leadership.html">Leadership &amp; Team</a><a
+            href="../awards.html">Awards</a><a href="../careers.html">Careers</a><a href="../partners.html">Partners</a><a href="../contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&#169; <span id="footerYear">2026</span> FRIDRICK CYBER TECH. All rights reserved. Business-led cyber-risk
+          advisory.</span>
+        <span class="legal-links"><a href="../legal/privacy-policy.html">Privacy policy</a><a
+            href="../legal/terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <div class="fx-sticky" id="fxSticky"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg></a></div>
+  
+
+  
+  
+
+  
+
+  
+
+
+
+<script defer src="../assets/site.js?v=20261224"></script><script defer src="../assets/section-navigation.js?v=20261224"></script><script defer src="../assets/fct-motion.js?v=20261224"></script>
+<script defer src="../assets/news-data.js?v=202612281111"></script><script defer src="../assets/news.js?v=73ccca41"></script></body></html>

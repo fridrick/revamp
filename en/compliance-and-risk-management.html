@@ -1,0 +1,1332 @@
+<!doctype html>
+<html lang="en-IN"><head>
+  <!-- fct-security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; media-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script defer src="../assets/fct-security.js?v=20261224"></script>
+  <script defer src="../assets/fct-dial.js?v=20261224"></script>
+  <!-- end-fct-security -->
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="#101820" name="theme-color">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/image-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght..72,300;6..72,400;6..72,500&family=Noto+Sans:wght;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/tokens.css?v=20261224"/>
+<link rel="stylesheet" href="../assets/site.min.css?v=20261224"><!-- fct-head -->
+  <title>AI Security Compliance and Risk Management Guide | FCT</title>
+  <meta name="description" content="AI security compliance and risk management: a framework for CISOs and tech leaders covering risk assessment, FAIR quantification, controls and governance.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="FRIDRICK CYBER TECH">
+  <meta name="application-name" content="FRIDRICK CYBER TECH">
+  <link rel="canonical" href="https://fridrickcybertech.com/en/compliance-and-risk-management.html">
+  <link rel="alternate" hreflang="en-IN" href="https://fridrickcybertech.com/en/compliance-and-risk-management.html">
+  <link rel="alternate" hreflang="x-default" href="https://fridrickcybertech.com/en/compliance-and-risk-management.html">
+  <link rel="manifest" href="../site.webmanifest">
+  <noscript><style>main .reveal,main .caos-section{opacity:1;transform:none}form{display:none}</style></noscript>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FRIDRICK CYBER TECH">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="AI Security Compliance and Risk Management Guide | FCT">
+  <meta property="og:description" content="AI security compliance and risk management: a framework for CISOs and tech leaders covering risk assessment, FAIR quantification, controls and governance.">
+  <meta property="og:url" content="https://fridrickcybertech.com/en/compliance-and-risk-management.html">
+  <meta property="og:image" content="https://fridrickcybertech.com/assets/blog/compliance-and-risk-management-hero.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="756">
+  <meta property="og:image:alt" content="AI Security Compliance &amp; Risk Management: A Strategic Guide for Security Leaders">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Security Compliance and Risk Management Guide | FCT">
+  <meta name="twitter:description" content="AI security compliance and risk management: a framework for CISOs and tech leaders covering risk assessment, FAIR quantification, controls and governance.">
+  <meta name="twitter:image" content="https://fridrickcybertech.com/assets/blog/compliance-and-risk-management-hero.jpg">
+<link rel="stylesheet" href="../assets/fct-motion.css?v=20261224"/>
+  <!-- end-fct-head -->
+  <link rel="stylesheet" href="../assets/fct-theme.css?v=20261224">
+<link rel="stylesheet" href="../assets/news.css?v=e7657c39">
+<meta name="keywords" content="AI security compliance, AI risk management, NIST AI RMF, FAIR methodology AI, AI governance framework, data poisoning, model inversion, explainable AI, AI security checklist, AI vendor risk, AI product onboarding, AI risk assessment, secure AI adoption, AI governance for CISOs">
+<meta property="article:published_time" content="2026-03-10T10:00:00+05:30">
+<meta property="article:modified_time" content="2026-03-10T10:00:00+05:30">
+<meta property="article:section" content="AI Security">
+<meta property="article:tag" content="AI security compliance">
+<meta property="article:tag" content="AI risk management">
+<meta property="article:tag" content="NIST AI RMF">
+<meta property="article:tag" content="FAIR methodology AI">
+<meta property="article:tag" content="AI governance framework">
+<meta property="article:tag" content="data poisoning">
+<meta property="article:tag" content="model inversion">
+<meta property="article:tag" content="explainable AI">
+<meta name="twitter:label1" content="Reading time"><meta name="twitter:data1" content="9 min read">
+<meta name="twitter:image:alt" content="AI Security Compliance &amp; Risk Management: A Strategic Guide for Security Leaders">
+<link rel="alternate" type="application/rss+xml" title="FRIDRICK CYBER TECH News &amp; Insights" href="https://fridrickcybertech.com/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fridrickcybertech.com/#org","name":"FRIDRICK CYBER TECH","url":"https://fridrickcybertech.com/","logo":{"@type":"ImageObject","url":"https://fridrickcybertech.com/assets/image-1.png"}},{"@type":"WebSite","@id":"https://fridrickcybertech.com/#website","url":"https://fridrickcybertech.com/","name":"FRIDRICK CYBER TECH","inLanguage":"en-IN","publisher":{"@id":"https://fridrickcybertech.com/#org"}},{"@type":"WebPage","@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#webpage","url":"https://fridrickcybertech.com/en/compliance-and-risk-management.html","name":"AI Security Compliance and Risk Management Guide | FCT","description":"AI security compliance and risk management: a framework for CISOs and tech leaders covering risk assessment, FAIR quantification, controls and governance.","inLanguage":"en-IN","isPartOf":{"@id":"https://fridrickcybertech.com/#website"},"about":{"@id":"https://fridrickcybertech.com/#org"},"breadcrumb":{"@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#breadcrumb"},"datePublished":"2026-03-10T10:00:00+05:30","dateModified":"2026-03-10T10:00:00+05:30","primaryImageOfPage":{"@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#primaryimage"}},{"@type":"ImageObject","@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#primaryimage","url":"https://fridrickcybertech.com/assets/blog/compliance-and-risk-management-hero.jpg","contentUrl":"https://fridrickcybertech.com/assets/blog/compliance-and-risk-management-hero.jpg","width":1024,"height":756,"caption":"AI Security Compliance \u0026 Risk Management: A Strategic Guide for Security Leaders"},{"@type":"BlogPosting","@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#article","headline":"AI Security Compliance \u0026 Risk Management: A Strategic Guide for Security Leaders","name":"AI Security Compliance \u0026 Risk Management: A Strategic Guide for Security Leaders","description":"AI security compliance and risk management: a framework for CISOs and tech leaders covering risk assessment, FAIR quantification, controls and governance.","url":"https://fridrickcybertech.com/en/compliance-and-risk-management.html","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#webpage"},"datePublished":"2026-03-10T10:00:00+05:30","dateModified":"2026-03-10T10:00:00+05:30","inLanguage":"en-IN","isAccessibleForFree":true,"articleSection":["AI Security","Executive Summary","The AI Security Imperative: Beyond the Hype","A Role-Based Perspective on AI Risk","Foundational Pillars for Secure AI Onboarding","Pre-Implementation Risk Assessment: The FAIR Methodology Applied to AI","Case Study: Secure AI Implementation at “FinServe Corp”","AI Security Compliance: Do’s \u0026 Don’ts","AI Security Onboarding Checklist","Frequently Asked Questions"],"wordCount":1701,"timeRequired":"PT9M","author":{"@id":"https://fridrickcybertech.com/#org"},"publisher":{"@id":"https://fridrickcybertech.com/#org"},"copyrightHolder":{"@id":"https://fridrickcybertech.com/#org"},"copyrightYear":2026,"isPartOf":{"@type":"Blog","@id":"https://fridrickcybertech.com/news-insights.html#blog","name":"FRIDRICK CYBER TECH News \u0026 Insights","url":"https://fridrickcybertech.com/news-insights.html","publisher":{"@id":"https://fridrickcybertech.com/#org"}},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".bw-standfirst",".bw-takeaways"]},"potentialAction":{"@type":"ReadAction","target":["https://fridrickcybertech.com/en/compliance-and-risk-management.html"]},"keywords":"AI security compliance, AI risk management, NIST AI RMF, FAIR methodology AI, AI governance framework, data poisoning, model inversion, explainable AI, AI security checklist, AI vendor risk, AI product onboarding, AI risk assessment, secure AI adoption, AI governance for CISOs","about":[{"@type":"Thing","name":"AI security compliance"},{"@type":"Thing","name":"AI risk management"},{"@type":"Thing","name":"NIST AI RMF"},{"@type":"Thing","name":"FAIR methodology AI"}],"image":{"@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#primaryimage"},"thumbnailUrl":"https://fridrickcybertech.com/assets/blog/compliance-and-risk-management-hero.jpg"},{"@type":"BreadcrumbList","@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fridrickcybertech.com/"},{"@type":"ListItem","position":2,"name":"News \u0026 Insights","item":"https://fridrickcybertech.com/news-insights.html"},{"@type":"ListItem","position":3,"name":"AI Security Compliance \u0026 Risk Management: A Strategic Guide for Security Leaders","item":"https://fridrickcybertech.com/en/compliance-and-risk-management.html"}]},{"@type":"FAQPage","@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#faq","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/compliance-and-risk-management.html#webpage"},"inLanguage":"en-IN","mainEntity":[{"@type":"Question","name":"What is AI security compliance?","acceptedAnswer":{"@type":"Answer","text":"AI security compliance means meeting the legal, regulatory, contractual and internal requirements that apply to securing AI systems and the data they use. It covers governance, risk assessment, data protection, vendor management and evidence that controls work in practice."}},{"@type":"Question","name":"What is the NIST AI Risk Management Framework?","acceptedAnswer":{"@type":"Answer","text":"It is a voluntary framework from the US National Institute of Standards and Technology to help organisations manage AI risk. It is organised around four functions: Govern, Map, Measure and Manage, and can be adapted to different sizes and sectors."}},{"@type":"Question","name":"How should you assess risk when onboarding an AI product?","acceptedAnswer":{"@type":"Answer","text":"Review what data the product receives, where it is processed and stored, whether your data trains the vendor\u0027s models, how access is controlled, what is logged and how incidents are handled. Then record the residual risk, an owner and conditions for approval."}},{"@type":"Question","name":"What is data poisoning in AI systems?","acceptedAnswer":{"@type":"Answer","text":"Data poisoning is an attack in which someone corrupts training or fine-tuning data so a model behaves incorrectly or carries hidden weaknesses. Controls include data provenance checks, access control on datasets, validation and monitoring of model behaviour."}},{"@type":"Question","name":"What is a model inversion attack?","acceptedAnswer":{"@type":"Answer","text":"Model inversion tries to infer sensitive information about training data by studying a model\u0027s outputs. It matters when models are trained on personal or confidential data, and mitigations include limiting output detail, access controls and privacy-preserving training techniques."}},{"@type":"Question","name":"Why does explainable AI matter for compliance?","acceptedAnswer":{"@type":"Answer","text":"Regulators, auditors and customers may ask how an automated decision was reached. Explainability supports audit trails, fairness reviews and incident analysis, and it helps teams show that AI outputs are monitored rather than accepted blindly."}},{"@type":"Question","name":"How can FAIR be used to assess AI risk?","acceptedAnswer":{"@type":"Answer","text":"FAIR breaks risk into how often a loss event may occur and how large the loss may be. Applying it to AI scenarios, such as data leakage through a model, produces ranges in money that leaders can compare with the cost of controls."}},{"@type":"Question","name":"Who should own AI governance in an organisation?","acceptedAnswer":{"@type":"Answer","text":"Ownership should be cross-functional, with an accountable executive and input from security, legal, privacy, data and product teams. A single accountable owner prevents gaps, while the wider group keeps decisions informed and consistent."}},{"@type":"Question","name":"What should an AI vendor contract cover?","acceptedAnswer":{"@type":"Answer","text":"Look for clear terms on data use and retention, whether customer data trains models, security obligations, breach notification, subprocessors, audit rights and exit arrangements. These clauses turn assurances in a sales deck into obligations you can enforce."}},{"@type":"Question","name":"What belongs in an AI security checklist?","acceptedAnswer":{"@type":"Answer","text":"A practical checklist covers an inventory of AI systems, data classification, access control, input and output safeguards, logging, vendor reviews, testing, human oversight and an incident plan. Review it whenever a new AI tool or use case is introduced."}}]}]}</script><style>.fct-post .blog-wrapper{
+    --ink: #0b1a2e;
+    --body: #22303f;
+    --muted: #6b7c8f;
+    --line: #e6ebf1;
+    --line-2: #cdd7e2;
+    --surface: #f7f9fb;
+    --teal: #50d7bb;
+    --teal-deep: #0e7c66;
+    --red: #b34239;
+    --blue: #1a5a8c;
+    --amber: #a8640b;
+    --serif: 'Newsreader', 'Times New Roman', serif;
+    --sans: 'Noto Sans', sans-serif;
+
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+    background: #ffffff;
+    color: var(--body);
+    
+    font-size: 17px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }.fct-post .blog-wrapper *,.fct-post .blog-wrapper *::before,.fct-post .blog-wrapper *::after{
+    box-sizing: border-box;
+  }.fct-post .blog-wrapper p{
+    margin: 0 0 1.35rem;
+  }.fct-post .blog-wrapper a{
+    color: var(--teal-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }.fct-post .blog-wrapper a:hover{
+    color: var(--ink);
+  }.fct-post .blog-wrapper strong{
+    font-weight: 600;
+    color: var(--ink);
+  }.fct-post .blog-wrapper h1,.fct-post .blog-wrapper h2,.fct-post .blog-wrapper h3{
+    
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }.fct-post .bw-hero{
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-kicker{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-kicker::before{
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    background: var(--teal);
+  }.fct-post .blog-wrapper h1{
+    font-size: clamp(2.15rem, 1.15rem + 3.4vw, 3.85rem);
+    line-height: 1.07;
+    margin: 0 0 26px;
+    max-width: 1020px;
+  }.fct-post .bw-standfirst{
+    font-size: clamp(1.06rem, 0.98rem + 0.4vw, 1.3rem);
+    line-height: 1.55;
+    color: #43556a;
+    max-width: 780px;
+    margin: 0 0 34px;
+  }.fct-post .bw-meta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+  }.fct-post .bw-meta .sep{
+    width: 4px;
+    height: 4px;
+    flex: 0 0 4px;
+    border-radius: 50%;
+    background: var(--line-2);
+  }.fct-post .bw-layout{
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 72px;
+    padding: 56px 0 0;
+    align-items: start;
+  }.fct-post .bw-aside{
+    position: sticky;
+    top: 24px;
+  }.fct-post .bw-aside-title{
+    margin: 0 0 6px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--ink);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-aside a{
+    display: grid;
+    grid-template-columns: 10px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #4a5c71;
+    text-decoration: none;
+    transition: color 0.18s ease;
+  }.fct-post .bw-aside a::before{
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-top: 5px;
+    border: 1px solid var(--teal-deep);
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }.fct-post .bw-aside a:hover{
+    color: var(--ink);
+  }.fct-post .bw-aside a:hover::before{
+    background: var(--teal);
+    border-color: var(--teal);
+  }.fct-post .bw-main{
+    min-width: 0;
+    width: 100%;
+    max-width: 760px;
+  }.fct-post .bw-main h2{
+    font-size: clamp(1.7rem, 1.25rem + 1.5vw, 2.45rem);
+    line-height: 1.12;
+    margin: 64px 0 20px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }.fct-post .bw-main > h2:first-of-type,.fct-post .bw-main article > h2:first-of-type{
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }.fct-post .bw-main h3{
+    font-size: clamp(1.2rem, 1.08rem + 0.4vw, 1.45rem);
+    line-height: 1.25;
+    margin: 28px 0 10px;
+    font-weight: 500;
+  }.fct-post .bw-main ul{
+    list-style: none;
+    margin: 0 0 1.4rem;
+    padding-left: 0;
+  }.fct-post .bw-main ul > li{
+    position: relative;
+    padding-left: 22px;
+    margin: 0 0 0.55rem;
+    font-size: 16.5px;
+    line-height: 1.65;
+  }.fct-post .bw-main ul > li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+  }.fct-post .bw-main .bw-takeaways{
+    margin: 0 0 40px;
+    padding: 26px 0 10px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }.fct-post .bw-main .bw-takeaways h2{
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+    
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-takeaways p{
+    font-size: 16px;
+    line-height: 1.68;
+  }.fct-post .bw-main .role-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 22px 0 28px;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .role-card{
+    padding: 20px 22px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+  }.fct-post .bw-main .role-card:nth-child(2n){
+    border-right: 0;
+  }.fct-post .bw-main .role-card:nth-last-child(-n+2){
+    border-bottom: 0;
+  }.fct-post .bw-main .role-card .role-label{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .role-card p{
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--body);
+  }.fct-post .bw-main .pillar-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 24px 0 30px;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .pillar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 26px 22px;
+    text-align: center;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: #ffffff;
+  }.fct-post .bw-main .pillar:nth-child(2n){
+    border-right: 0;
+  }.fct-post .bw-main .pillar:nth-last-child(-n+2){
+    border-bottom: 0;
+  }.fct-post .bw-main .pillar svg{
+    width: 24px;
+    height: 24px;
+    margin: 0 auto 12px;
+    display: block;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .pillar h4{
+    margin: 0 0 8px;
+    
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }.fct-post .bw-main .pillar p{
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #43556a;
+  }.fct-post .bw-main .steps{
+    display: grid;
+    margin: 22px 0 28px;
+    border-top: 1px solid var(--line);
+  }.fct-post .bw-main .step{
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 16px;
+    align-items: start;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .step .num{
+    
+    font-size: 2rem;
+    line-height: 1.05;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .step-body{
+    min-width: 0;
+  }.fct-post .bw-main .step h3{
+    margin: 0 0 8px;
+    font-size: clamp(1.16rem, 1.06rem + 0.35vw, 1.38rem);
+  }.fct-post .bw-main .step p{
+    margin: 0 0 10px;
+    font-size: 15.5px;
+    line-height: 1.62;
+  }.fct-post .bw-main .step p:last-child,.fct-post .bw-main .step ul:last-child{
+    margin-bottom: 0;
+  }.fct-post .bw-main .step ul{
+    margin: 8px 0 0;
+  }.fct-post .bw-main .step ul > li{
+    font-size: 15px;
+    margin-bottom: 0.45rem;
+  }.fct-post .bw-main .case-card{
+    margin: 22px 0 32px;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--blue);
+    background: var(--surface);
+  }.fct-post .bw-main .case-head{
+    padding: 22px 26px;
+    border-bottom: 1px solid var(--line);
+    background: #ffffff;
+  }.fct-post .bw-main .case-tag{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }.fct-post .bw-main .case-head p{
+    margin: 0;
+    font-size: 16px;
+    color: var(--ink);
+  }.fct-post .bw-main .case-row{
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 24px;
+    padding: 20px 26px;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .case-row-label{
+    display: block;
+    margin-bottom: 4px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-main .case-row p{
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.58;
+  }.fct-post .bw-main .case-stats{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 22px 26px;
+    background: var(--ink);
+    color: #ffffff;
+  }.fct-post .bw-main .case-stat + .case-stat{
+    padding-left: 20px;
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+  }.fct-post .bw-main .case-stat:not(:last-child){
+    padding-right: 16px;
+  }.fct-post .bw-main .case-stat .n{
+    
+    font-size: 2rem;
+    line-height: 1.05;
+    color: var(--teal);
+    margin-bottom: 4px;
+  }.fct-post .bw-main .case-stat .l{
+    font-size: 12.5px;
+    line-height: 1.4;
+    color: #c8d6e3;
+  }.fct-post .bw-main .case-outcome{
+    padding: 20px 26px;
+    font-size: 15px;
+    line-height: 1.6;
+    background: #ffffff;
+  }.fct-post .bw-main .case-outcome p{
+    margin: 0;
+  }.fct-post .bw-main .compare-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 24px 0 32px;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .compare-card{
+    padding: 24px 26px 20px;
+    background: var(--surface);
+    border-top: 3px solid var(--teal-deep);
+  }.fct-post .bw-main .compare-card + .compare-card{
+    border-left: 1px solid var(--line);
+    border-top-color: var(--red);
+    background: #ffffff;
+  }.fct-post .bw-main .compare-card h3{
+    margin: 0 0 16px;
+    font-size: 1.25rem;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .compare-card.is-dont h3{
+    color: var(--red);
+  }.fct-post .bw-main .icon-list{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }.fct-post .bw-main .icon-list > li{
+    display: grid;
+    grid-template-columns: 18px 1fr;
+    gap: 10px;
+    align-items: start;
+    padding-left: 0;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }.fct-post .bw-main .icon-list > li::before{
+    display: none;
+  }.fct-post .bw-main .icon-list svg{
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .compare-card.is-dont .icon-list svg{
+    color: var(--red);
+  }.fct-post .bw-main .callout{
+    margin: 24px 0 30px;
+    padding: 26px 28px;
+    background: var(--surface);
+    border-top: 2px solid var(--ink);
+  }.fct-post .bw-main .callout.is-teal{ border-top-color: var(--teal-deep); }.fct-post .bw-main .callout .tag{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .callout p{
+    font-size: 15.5px;
+    margin-bottom: 18px;
+  }.fct-post .bw-main .callout p:last-child{
+    margin-bottom: 0;
+  }.fct-post .bw-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 26px;
+    background: var(--ink);
+    color: #ffffff !important;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.18s ease;
+  }.fct-post .bw-btn:hover{
+    background: var(--teal-deep);
+    color: #ffffff !important;
+  }.fct-post .bw-main .visual{
+    margin: 30px 0 32px;
+  }.fct-post .bw-main .visual img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .visual figcaption{
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-topics{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin: 34px 0 0;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-topics-label{
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-right: 4px;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-topics span.topic{
+    padding: 4px 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: #4a5c71;
+    line-height: 1.3;
+  }.fct-post .bw-main .cta-box{
+    margin: 56px 0 0;
+    padding: 44px 44px 40px;
+    background: var(--ink);
+    color: #ffffff;
+    scroll-margin-top: 24px;
+  }.fct-post .bw-main .cta-kicker{
+    display: block;
+    margin: 0 0 12px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--teal);
+  }.fct-post .bw-main .cta-box h3{
+    margin: 0 0 14px;
+    
+    font-size: clamp(1.6rem, 1.3rem + 0.8vw, 2.15rem);
+    line-height: 1.15;
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box p{
+    margin: 0 0 18px;
+    max-width: 580px;
+    font-size: 16px;
+    color: #b9c8d6;
+  }.fct-post .bw-main .cta-box ul{
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+  }.fct-post .bw-main .cta-box ul > li{
+    position: relative;
+    padding-left: 20px;
+    margin: 0 0 8px;
+    font-size: 15.5px;
+    color: #eef4f8;
+  }.fct-post .bw-main .cta-box ul > li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+  }.fct-post .bw-main .cta-box .cta-sub{
+    margin: 18px 0 0;
+    font-size: 14.5px;
+    color: #9bb0c4;
+  }.fct-post .bw-main .cta-box .cta-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 26px;
+    background: var(--teal);
+    color: #04231d !important;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.18s ease;
+  }.fct-post .bw-main .cta-box .cta-btn:hover{
+    background: #7ee6d0;
+  }@media (max-width: 980px){.fct-post .blog-wrapper{
+      padding: 0 20px 72px;
+    }.fct-post .bw-layout{
+      grid-template-columns: 1fr;
+      gap: 40px;
+      padding-top: 40px;
+    }.fct-post .bw-aside{
+      position: static;
+    }.fct-post .bw-main{
+      max-width: none;
+    }}@media (max-width: 640px){.fct-post .bw-hero{
+      padding: 40px 0 30px;
+    }.fct-post .blog-wrapper h1{
+      font-size: clamp(1.85rem, 1.3rem + 2.4vw, 2.45rem);
+      margin-bottom: 20px;
+    }.fct-post .bw-standfirst{
+      font-size: 1rem;
+      margin-bottom: 26px;
+    }.fct-post .bw-meta{
+      font-size: 12px;
+      gap: 8px 14px;
+    }.fct-post .bw-main h2{
+      margin-top: 48px;
+      padding-top: 20px;
+    }.fct-post .bw-main > h2:first-of-type,.fct-post .bw-main article > h2:first-of-type{
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }.fct-post .bw-main .role-grid,.fct-post .bw-main .pillar-grid,.fct-post .bw-main .compare-grid,.fct-post .bw-main .case-row,.fct-post .bw-main .case-stats{
+      grid-template-columns: 1fr;
+    }.fct-post .bw-main .role-card,.fct-post .bw-main .pillar{
+      border-right: 0;
+      border-bottom: 1px solid var(--line) !important;
+    }.fct-post .bw-main .role-card:last-child,.fct-post .bw-main .pillar:last-child{
+      border-bottom: 0 !important;
+    }.fct-post .bw-main .compare-card + .compare-card{
+      border-left: 0;
+      border-top: 3px solid var(--red);
+    }.fct-post .bw-main .case-stats{
+      gap: 18px;
+    }.fct-post .bw-main .case-stat + .case-stat{
+      padding-left: 0;
+      padding-top: 16px;
+      border-left: 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }.fct-post .bw-main .step{
+      grid-template-columns: 48px 1fr;
+      gap: 12px;
+      padding: 20px 0;
+    }.fct-post .bw-main .step .num{
+      font-size: 1.6rem;
+    }.fct-post .bw-main .cta-box{
+      padding: 32px 24px 30px;
+    }}</style>
+</head>
+
+<body class="ni-page" data-slug="compliance-and-risk-management">
+  <div class="fx-bg" aria-hidden="true"></div>
+  <div aria-hidden="true" class="scroll-progress"><span></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- ============================================================
+     HEADER
+     ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="../index.html" aria-label="FRIDRICK CYBER TECH home"><img
+          class="brand-shield" width="104" height="128" alt=""
+          src="../assets/image-2.png"><span class="brand-lockup"><strong>FRIDRICK CYBER TECH</strong><small>Ready for
+            enterprise trust.</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">What we do <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-4">
+              <section class="mm-col"><span class="mm-heading">Platform</span><a class="mm-item" href="../caos.html"><span
+                    class="mm-text-wrap"><span class="mm-title">CAOS&#8482; Platform <span
+                        class="tag">OS</span></span><span class="mm-desc">Cyber Risk Advisory Operating System for
+                      context, scenarios and decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Advisory engagements</span><a class="mm-item"
+                  href="../revenue-trust-sprint.html"><span class="mm-text-wrap"><span class="mm-title">Revenue Trust
+                      Sprint&#8482; <span class="tag">ENTRY</span></span><span class="mm-desc">Unblock enterprise
+                      security reviews and buyer due diligence with focused readiness work.</span></span></a><a
+                  class="mm-item" href="../decision-defense.html"><span class="mm-text-wrap"><span
+                      class="mm-title">Decision Defense Advisory&#8482;</span><span class="mm-desc">Ongoing executive
+                      risk governance, reporting and prioritisation.</span></span></a><a class="mm-item"
+                  href="../crq.html"><span class="mm-text-wrap"><span class="mm-title">CRQ &amp; Trust
+                      Intelligence&#8482;</span><span class="mm-desc">Scenario-based financial loss ranges with stated
+                      assumptions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Risk intelligence</span><a class="mm-item" href="../calculator.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Cyber Exposure Calculator <span
+                        class="tag">FREE</span></span><span class="mm-desc">An indicative financial exposure diagnostic
+                      for leadership teams.</span></span></a><a class="mm-item" href="../security-readiness.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Security Readiness</span><span class="mm-desc">Find
+                      support for buyer reviews, investor diligence and board scrutiny.</span></span></a><a class="mm-item" href="../about.html#trust"><span class="mm-text-wrap"><span class="mm-title">T.R.U.S.T. Methodology</span><span class="mm-desc">The five values that shape how we scope, evidence and report.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Start here</span>
+                <div class="mm-feature"><span class="mm-title">Facing a security review?</span>
+                  <p>Tell us what the buyer is asking for and when it is due. We reply within one business day.</p><a
+                    class="fx-btn fx-btn--p" style="min-height:46px;padding:0 20px;font-size:15px"
+                    href="../contact.html">Discuss your review <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg></a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Who we help <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">By industry</span><a class="mm-item"
+                  href="../industries/saas.html"><span class="mm-text-wrap"><span class="mm-title">B2B SaaS &amp;
+                      Technology <span class="tag">PRIMARY</span></span><span class="mm-desc">Win enterprise procurement
+                      and vendor due diligence reviews.</span></span></a><a class="mm-item"
+                  href="../industries/fintech.html"><span class="mm-text-wrap"><span class="mm-title">Fintech &amp;
+                      Payments</span><span class="mm-desc">Partner bank assurance and financial-grade trust
+                      readiness.</span></span></a><a class="mm-item" href="../industries/healthcare.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Healthcare &amp; Healthtech</span><span
+                      class="mm-desc">Sensitive patient data, privacy and service continuity.</span></span></a><a
+                  class="mm-item" href="../industries/ai.html"><span class="mm-text-wrap"><span class="mm-title">AI &amp;
+                      Data Platforms</span><span class="mm-desc">Address LLM, RAG and data-privacy diligence from
+                      enterprise buyers.</span></span></a><a class="mm-item" href="../industries/manufacturing.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Manufacturing &amp; Industrial</span><span
+                      class="mm-desc">Operational continuity, IP protection and supply-chain trust.</span></span></a>
+              </section>
+              <section class="mm-col"><span class="mm-heading">By situation</span><a class="mm-item"
+                  href="../enterprise-deal-readiness.html"><span class="mm-text-wrap"><span class="mm-title">Enterprise
+                      deal readiness</span><span class="mm-desc">Prepare for detailed buyer security questionnaires and
+                      evidence reviews.</span></span></a><a class="mm-item" href="../investor-board-diligence.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Investor &amp; board diligence</span><span
+                      class="mm-desc">Bring clear cyber-risk context into fundraising and board
+                      decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">By company stage</span><a class="mm-item"
+                  href="../startups.html"><span class="mm-text-wrap"><span class="mm-title">Startups &amp;
+                      scale-ups</span><span class="mm-desc">First enterprise buyer, first formal
+                      review.</span></span></a><a class="mm-item" href="../smb.html"><span class="mm-text-wrap"><span
+                      class="mm-title">SMBs</span><span class="mm-desc">Practical trust
+                      readiness without enterprise overhead.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../comparison.html">Why FCT</a></div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Resources <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">Library</span><a class="mm-item"
+                  href="../resources.html"><span class="mm-text-wrap"><span class="mm-title">Resources</span><span
+                      class="mm-desc">Collection page linking to each format.</span></span></a><a class="mm-item"
+                  href="../case-studies.html"><span class="mm-text-wrap"><span class="mm-title">Case studies</span><span
+                      class="mm-desc">Client proof and engagement structures.</span></span></a><a class="mm-item"
+                  href="../executive-briefings.html"><span class="mm-text-wrap"><span class="mm-title">Ebooks <span
+                        class="tag">DOWNLOAD</span></span><span class="mm-desc">Guides, the Enterprise Trust Checklist
+                      and Board Reporting Templates.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Media</span><a class="mm-item" href="../podcast.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Podcasts <span class="tag">LISTEN</span></span><span
+                      class="mm-desc">Executive conversations where cyber risk meets business
+                      decisions.</span></span></a><a class="mm-item" href="../webinars.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Webinars</span><span class="mm-desc">Live sessions with
+                      FCT advisors and guests.</span></span></a><a class="mm-item" href="../news-insights.html"><span class="mm-text-wrap"><span class="mm-title">News &amp; Insights</span><span class="mm-desc">Latest articles and most-read perspectives on cyber risk.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Guidance</span><a class="mm-item"
+                  href="../advisory-faq.html"><span class="mm-text-wrap"><span class="mm-title">Advisory FAQs</span><span
+                      class="mm-desc">Common questions on scope, evidence and engagement mechanics.</span></span></a><a
+                  class="mm-item" href="../proof.html"><span class="mm-text-wrap"><span class="mm-title">Evidence &amp;
+                      Method</span><span class="mm-desc">How FCT makes assumptions traceable.</span></span></a>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">About Us <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-2">
+              <section class="mm-col"><span class="mm-heading">The firm</span><a class="mm-item" href="../about.html"><span
+                    class="mm-text-wrap"><span class="mm-title">About the firm</span><span class="mm-desc">Vision,
+                      mission, journey and T.R.U.S.T. values.</span></span></a><a class="mm-item"
+                  href="../leadership.html"><span class="mm-text-wrap"><span class="mm-title">Leadership &amp; Team</span><span
+                      class="mm-desc">The people and roles accountable for delivery.</span></span></a><a class="mm-item" href="../partners.html"><span class="mm-text-wrap"><span class="mm-title">Partner Programme</span><span class="mm-desc">Channel, MSSP/MSP and IT service partner programme.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Recognition and careers</span><a class="mm-item"
+                  href="../awards.html"><span class="mm-text-wrap"><span class="mm-title">Awards and
+                      recognition</span><span class="mm-desc">Recognition and standards we hold.</span></span></a><a
+                  class="mm-item" href="../careers.html"><span class="mm-text-wrap"><span class="mm-title">Careers <span
+                        class="tag">HIRING</span></span><span class="mm-desc">Join a team focused on business-led
+                      cyber-risk decisions.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../pricing.html">Pricing</a></div>
+        <div class="nav-item nav-mobile-cta"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></a></div>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" href="../contact.html">Talk to an Advisor</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false"
+          aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="fct-post">
+
+
+<div class="blog-wrapper">
+
+  <!-- ─── HERO ─── -->
+  <header class="bw-hero">
+    <div class="bw-kicker">AI Security &amp; Governance</div>
+
+    <h1>AI Security Compliance &amp; Risk Management: A Strategic Guide for Security Leaders</h1>
+
+    <p class="bw-standfirst">For CISOs, CIROs, and technology leaders, the mandate is clear: enable AI innovation without compromising security, compliance, or operational resilience.</p>
+
+    <div class="bw-meta">
+      <span>By FRIDRICK CYBER TECH</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>9 min read</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Target: CISOs, CIROs, CIOs, SMB Leaders</span>
+    </div>
+  </header>
+
+  <figure class="blog-image" style="margin: 36px 0 56px; width: 100%;">
+    <img width="1024" height="756" src="../assets/blog/compliance-and-risk-management-hero.jpg" alt="AI Security Compliance &amp; Risk Management: A Strategic Guide for Security Leaders" loading="eager" style="display: block; width: 100%; height: auto;">
+  </figure>
+
+  <div class="bw-layout">
+
+    <!-- ─── ANCHOR NAVIGATION ─── -->
+    <aside class="bw-aside" aria-label="On this page">
+      <div class="bw-aside-title">On this page</div>
+      <nav>
+        <a href="#executive-summary">Executive summary</a>
+        <a href="#ai-imperative">1. The AI security imperative</a>
+        <a href="#role-perspective">2. Role-based perspective</a>
+        <a href="#foundational-pillars">3. Foundational pillars</a>
+        <a href="#fair-methodology">4. FAIR risk methodology</a>
+        <a href="#case-study">5. FinServe Corp case study</a>
+        <a href="#dos-and-donts">6. Do&rsquo;s &amp; Don&rsquo;ts</a>
+        <a href="#checklist">7. Onboarding checklist</a>
+        <a href="#next-steps">8. Next steps</a>
+      <a href="#faq">Frequently Asked Questions</a>
+</nav>
+    </aside>
+
+    <!-- ─── MAIN EDITORIAL BODY ─── -->
+    <div class="bw-main">
+      <article>
+
+        <!-- Executive Summary -->
+        <section id="executive-summary" class="bw-takeaways" aria-label="Executive summary">
+          <h2>Executive Summary</h2>
+          <p>The rapid adoption of Artificial Intelligence (AI) across enterprises has created unprecedented opportunities for automation, predictive analytics, and enhanced decision-making. Yet this transformation brings complex security challenges that demand structured approaches to risk management and compliance. For CISOs, CIROs, Security Managers, Security Directors, CIOs, and SMB leaders, the secure onboarding of AI products requires navigating intricate landscapes of data privacy, model integrity, regulatory requirements, and operational resilience.</p>
+          <p>This comprehensive guide addresses the critical security considerations that organizations must evaluate when implementing AI technologies. Through practical frameworks, risk assessment methodologies, and actionable checklists, security leaders can establish robust governance structures that enable innovation while maintaining security posture and regulatory compliance.</p>
+        </section>
+
+        <!-- Section 1 -->
+        <h2 id="ai-imperative">1. The AI Security Imperative: Beyond the Hype</h2>
+
+        <p>AI is not just another piece of software. It is a dynamic system comprising data, algorithms, and computational infrastructure, each layer introducing unique vulnerabilities. A traditional application security model is insufficient. The risks are multifaceted:</p>
+
+        <ul>
+          <li><strong>Data Poisoning:</strong> Malicious manipulation of training data to corrupt the AI model&rsquo;s behaviour.</li>
+          <li><strong>Model Inversion &amp; Extraction:</strong> Attacks designed to steal proprietary model logic or infer sensitive information from its outputs.</li>
+          <li><strong>Adversarial Attacks:</strong> Crafting subtle inputs that cause the model to make catastrophic errors.</li>
+          <li><strong>Data Privacy &amp; Sovereignty:</strong> AI models often process vast amounts of PII, PHI, and intellectual property, triggering GDPR, HIPAA, and other regulatory concerns.</li>
+          <li><strong>Operational Dependency:</strong> The failure of a critical AI-driven process can halt business operations.</li>
+        </ul>
+
+        <figure class="visual">
+          <img width="1024" height="498" src="../assets/blog/compliance-and-risk-management-fig1.jpg" alt="Figure 1: The AI security threat surface across data, algorithms, and infrastructure" loading="lazy">
+          <figcaption>Figure 1: Key AI security risk vectors across data, model logic, and operational infrastructure.</figcaption>
+        </figure>
+
+        <!-- Section 2 -->
+        <h2 id="role-perspective">2. A Role-Based Perspective on AI Risk</h2>
+
+        <p>Each security and technology leader carries a distinct mandate when onboarding and governing AI systems:</p>
+
+        <div class="role-grid" aria-label="Role-based AI risk responsibilities">
+          <div class="role-card">
+            <span class="role-label">CISO</span>
+            <p>Faces an expansion of the enterprise attack surface across models, APIs, and training pipelines.</p>
+          </div>
+          <div class="role-card">
+            <span class="role-label">CIRO (Chief Information Risk Officer)</span>
+            <p>Manages a new and complex risk category that must be quantified and governed consistently.</p>
+          </div>
+          <div class="role-card">
+            <span class="role-label">Security Director / Manager</span>
+            <p>Must build new skill sets and operational controls tailored to dynamic AI systems.</p>
+          </div>
+          <div class="role-card">
+            <span class="role-label">CIO &amp; SMB Owner</span>
+            <p>Treats AI as a strategic investment that must be secured to protect the organization&rsquo;s future.</p>
+          </div>
+        </div>
+
+        <figure class="visual">
+          <img width="1440" height="475" src="../assets/blog/compliance-and-risk-management-fig2.jpg" alt="Figure 2: Role-based perspective on AI security and risk ownership" loading="lazy">
+          <figcaption>Figure 2: How AI risk responsibilities align across executive, risk, and security leadership roles.</figcaption>
+        </figure>
+
+        <!-- Section 3 -->
+        <h2 id="foundational-pillars">3. Foundational Pillars for Secure AI Onboarding</h2>
+
+        <p>Before procuring any AI product, establish these four pillars:</p>
+
+        <div class="pillar-grid" aria-label="Four foundational pillars for secure AI onboarding">
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <h4>1. Governance &amp; Accountability</h4>
+            <p>Define clear ownership for security, outputs, and ongoing monitoring. Establish an AI Governance Committee with Security, Legal, Compliance, and Business Units.</p>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+            <h4>2. AI-Aware Risk Assessment</h4>
+            <p>Integrate AI-specific risks into your enterprise risk management (ERM) process using frameworks like the <strong>NIST AI Risk Management Framework (AI RMF)</strong>.</p>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <h4>3. Secure-by-Design Principles</h4>
+            <p>Mandate that security is a non-negotiable requirement in the AI procurement and development lifecycle, not an afterthought.</p>
+          </div>
+          <div class="pillar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            </svg>
+            <h4>4. Continuous Monitoring &amp; Auditing</h4>
+            <p>AI models can &ldquo;drift&rdquo; and lose accuracy or security over time. Implement logging, monitoring, and regular audits of model behaviour and data inputs.</p>
+          </div>
+        </div>
+
+        <figure class="visual">
+          <img width="1440" height="673" src="../assets/blog/compliance-and-risk-management-fig3.jpg" alt="Figure 3: Foundational pillars for secure AI onboarding" loading="lazy">
+          <figcaption>Figure 3: Integrating governance, risk assessment, secure-by-design controls, and continuous monitoring before AI procurement.</figcaption>
+        </figure>
+
+        <!-- Section 4 -->
+        <h2 id="fair-methodology">4. Pre-Implementation Risk Assessment: The FAIR Methodology Applied to AI</h2>
+
+        <p>A qualitative &ldquo;High/Medium/Low&rdquo; risk rating is inadequate. We recommend a more quantitative approach using the <strong>Factor Analysis of Information Risk (FAIR)</strong> model to contextualize AI risk.</p>
+
+        <p><strong>Scenario:</strong> Assessing the risk of a new Customer Service Chatbot that processes personal customer data.</p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <div class="step-body">
+              <h3>Identify Loss Event</h3>
+              <p>Unauthorized access to and exfiltration of customer PII via a vulnerability in the chatbot&rsquo;s model API.</p>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">02</div>
+            <div class="step-body">
+              <h3>Estimate Probable Frequency</h3>
+              <ul>
+                <li><em>Threat Event Frequency (TEF):</em> How often are AI APIs targeted? (Consider threat intelligence feeds).</li>
+                <li><em>Contact Frequency:</em> How many interactions does the chatbot handle daily? (High).</li>
+                <li><em>Probability of Action:</em> What is the likelihood a threat actor will attempt to exploit this? (Medium-High, given the value of PII).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">03</div>
+            <div class="step-body">
+              <h3>Estimate Probable Magnitude of Loss</h3>
+              <ul>
+                <li><em>Primary Loss:</em> Regulatory fines (e.g., GDPR at 4% of global turnover), customer notification costs, and forensic investigation fees.</li>
+                <li><em>Secondary Loss:</em> Reputational damage leading to loss of customers, decrease in stock price (for public companies).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">04</div>
+            <div class="step-body">
+              <h3>Derive Risk</h3>
+              <p>By quantifying the frequency and magnitude, you can calculate a financial range for the risk (e.g., <strong>$500k&ndash;$2M annually</strong>). This allows the CIRO and CISO to present a business-case-driven argument for security controls.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5 -->
+        <h2 id="case-study">5. Case Study: Secure AI Implementation at &ldquo;FinServe Corp&rdquo;</h2>
+
+        <div class="case-card" aria-label="FinServe Corp AI security case study">
+          <div class="case-head">
+            <span class="case-tag">Background</span>
+            <p>FinServe Corp, a mid-sized financial services firm, sought to implement an AI-driven fraud detection system.</p>
+          </div>
+
+          <div class="case-row">
+            <div>
+              <span class="case-row-label">Challenge 1 &middot; Data</span>
+              <p>The model required training on highly sensitive transaction data.</p>
+            </div>
+            <div>
+              <span class="case-row-label">Action</span>
+              <p>The security team, in collaboration with the Data Privacy Officer, implemented <strong>differential privacy</strong> and <strong>synthetic data generation</strong> for the initial training phases, minimizing exposure of real customer data.</p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <div>
+              <span class="case-row-label">Challenge 2 &middot; Model</span>
+              <p>The vendor&rsquo;s model was a &ldquo;black box,&rdquo; creating transparency and compliance issues.</p>
+            </div>
+            <div>
+              <span class="case-row-label">Action</span>
+              <p>The CIRO mandated a <strong>Model Card</strong> and <strong>Explainable AI (XAI)</strong> requirements in the contract. The vendor provided documentation on the model&rsquo;s limitations, fairness metrics, and tools to explain individual decisions to regulators.</p>
+            </div>
+          </div>
+
+          <div class="case-row">
+            <div>
+              <span class="case-row-label">Challenge 3 &middot; Operational</span>
+              <p>How to detect model drift or adversarial attacks in real-time?</p>
+            </div>
+            <div>
+              <span class="case-row-label">Action</span>
+              <p>The Security Directors integrated the AI system into their SIEM, creating alerts for anomalous patterns in the model&rsquo;s input data (potential poisoning) and output decisions (potential drift or attack).</p>
+            </div>
+          </div>
+
+          <div class="case-stats">
+            <div class="case-stat">
+              <div class="n">40%</div>
+              <div class="l">Reduction in fraud detection false positives</div>
+            </div>
+            <div class="case-stat">
+              <div class="n">6 mo</div>
+              <div class="l">Pilot duration with SIEM monitoring</div>
+            </div>
+            <div class="case-stat">
+              <div class="n">0</div>
+              <div class="l">Security or compliance incidents</div>
+            </div>
+          </div>
+
+          <div class="case-outcome">
+            <p><strong>Outcome:</strong> After a 6-month pilot, the AI system reduced false positives in fraud detection by 40% without a single security or compliance incident. The pre-defined governance structure allowed for quick escalation and resolution of a potential data anomaly flagged by the monitoring system.</p>
+          </div>
+        </div>
+
+        <!-- Section 6 -->
+        <h2 id="dos-and-donts">6. AI Security Compliance: Do&rsquo;s &amp; Don&rsquo;ts</h2>
+
+        <div class="compare-grid" aria-label="AI security compliance do's and don'ts">
+          <div class="compare-card">
+            <h3>6.1 Do&rsquo;s</h3>
+            <ul class="icon-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Conduct AI security assessments before deployment.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Ensure AI compliance with industry and regulatory standards.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Implement security monitoring for AI threats and anomalies.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Use AI explainability tools to validate model decisions.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Secure AI APIs and restrict unauthorized access.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="compare-card is-dont">
+            <h3>6.2 Don&rsquo;ts</h3>
+            <ul class="icon-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Do not deploy AI without proper risk assessment.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Do not use black-box AI models without transparency.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Do not rely on a single security layer for AI protection.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Do not overlook adversarial threats in AI models.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Do not store sensitive AI training data without encryption.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Section 7 -->
+        <h2 id="checklist">7. AI Security Onboarding Checklist</h2>
+
+        <div class="callout is-teal">
+          <span class="tag">Interactive Resource</span>
+          <p>Use FRIDRICK CYBER TECH&rsquo;s structured AI Security Onboarding Checklist to evaluate vendor controls, data governance, model transparency, and operational monitoring before deploying AI into production.</p>
+          <a class="bw-btn" href="https://fridrickcybertech.github.io/AIsecuritychecklist.html" target="_blank" rel="noopener noreferrer">View AI Security Checklist &rarr;</a>
+        </div>
+
+        <!-- Subtle Topics Row -->
+        <div class="bw-topics" aria-label="Topics">
+          <span class="bw-topics-label">Topics</span>
+          <span class="topic">AI Security</span>
+          <span class="topic">GenAI Security</span>
+          <span class="topic">Data Security</span>
+          <span class="topic">GDPR</span>
+          <span class="topic">Compliance</span>
+          <span class="topic">Information Security</span>
+          <span class="topic">CISO</span>
+        </div>
+
+        <!-- Section 8: Closing Navy CTA Panel -->
+        <div id="next-steps" class="cta-box">
+          <span class="cta-kicker">8. Next Steps</span>
+          <h3>Secure Your AI Systems Today</h3>
+          <p>AI security is complex, and ensuring compliance while mitigating threats requires expertise. If you&rsquo;re planning to onboard an AI product or need a cybersecurity expert to assess and secure your AI infrastructure, our team can help.</p>
+          <ul>
+            <li><strong>Understand your AI security risks</strong></li>
+            <li><strong>Get a tailored compliance strategy</strong></li>
+            <li><strong>Ensure AI security best practices are in place</strong></li>
+          </ul>
+          <a class="cta-btn" href="../contact.html">Book a Free Consultation &rarr;</a>
+          <p class="cta-sub">Let&rsquo;s ensure your AI-powered business remains secure, compliant, and resilient.</p>
+        </div>
+
+      
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="bw-faq">
+<details>
+<summary>What is AI security compliance?</summary>
+<div class="faq-body">AI security compliance means meeting the legal, regulatory, contractual and internal requirements that apply to securing AI systems and the data they use. It covers governance, risk assessment, data protection, vendor management and evidence that controls work in practice.</div>
+</details>
+<details>
+<summary>What is the NIST AI Risk Management Framework?</summary>
+<div class="faq-body">It is a voluntary framework from the US National Institute of Standards and Technology to help organisations manage AI risk. It is organised around four functions: Govern, Map, Measure and Manage, and can be adapted to different sizes and sectors.</div>
+</details>
+<details>
+<summary>How should you assess risk when onboarding an AI product?</summary>
+<div class="faq-body">Review what data the product receives, where it is processed and stored, whether your data trains the vendor&#39;s models, how access is controlled, what is logged and how incidents are handled. Then record the residual risk, an owner and conditions for approval.</div>
+</details>
+<details>
+<summary>What is data poisoning in AI systems?</summary>
+<div class="faq-body">Data poisoning is an attack in which someone corrupts training or fine-tuning data so a model behaves incorrectly or carries hidden weaknesses. Controls include data provenance checks, access control on datasets, validation and monitoring of model behaviour.</div>
+</details>
+<details>
+<summary>What is a model inversion attack?</summary>
+<div class="faq-body">Model inversion tries to infer sensitive information about training data by studying a model&#39;s outputs. It matters when models are trained on personal or confidential data, and mitigations include limiting output detail, access controls and privacy-preserving training techniques.</div>
+</details>
+<details>
+<summary>Why does explainable AI matter for compliance?</summary>
+<div class="faq-body">Regulators, auditors and customers may ask how an automated decision was reached. Explainability supports audit trails, fairness reviews and incident analysis, and it helps teams show that AI outputs are monitored rather than accepted blindly.</div>
+</details>
+<details>
+<summary>How can FAIR be used to assess AI risk?</summary>
+<div class="faq-body">FAIR breaks risk into how often a loss event may occur and how large the loss may be. Applying it to AI scenarios, such as data leakage through a model, produces ranges in money that leaders can compare with the cost of controls.</div>
+</details>
+<details>
+<summary>Who should own AI governance in an organisation?</summary>
+<div class="faq-body">Ownership should be cross-functional, with an accountable executive and input from security, legal, privacy, data and product teams. A single accountable owner prevents gaps, while the wider group keeps decisions informed and consistent.</div>
+</details>
+<details>
+<summary>What should an AI vendor contract cover?</summary>
+<div class="faq-body">Look for clear terms on data use and retention, whether customer data trains models, security obligations, breach notification, subprocessors, audit rights and exit arrangements. These clauses turn assurances in a sales deck into obligations you can enforce.</div>
+</details>
+<details>
+<summary>What belongs in an AI security checklist?</summary>
+<div class="faq-body">A practical checklist covers an inventory of AI systems, data classification, access control, input and output safeguards, logging, vendor reviews, testing, human oversight and an incident plan. Review it whenever a new AI tool or use case is introduced.</div>
+</details>
+</div>
+
+<h3>Related reading</h3>
+<ul>
+<li><a href="../en/secure-code-practice.html">AI SaaS Security: Why Early Warning Beats Incident Response</a></li>
+<li><a href="../en/compliance-passed-breach-happened-risk-ownership.html">Compliance Passed. Breach Happened. Now Who Owns the Risk?</a></li>
+<li><a href="../crq.html">Cyber risk quantification and trust intelligence</a></li>
+<li><a href="../security-readiness.html">Security readiness</a></li>
+<li><a href="../resources.html">Cyber risk resources and deliverable samples</a></li>
+</ul>
+</article>
+    </div>
+
+  </div>
+</div>
+
+
+    </div>
+    <section class="ni-wrap ni-rel ni-rel--full" id="niRel" aria-labelledby="niRelH"><h2 class="ni-label" id="niRelH">Recent posts</h2><div class="ni-grid"></div><p style="margin-top:20px"><a href="../news-insights.html" style="color:#0f6f6f;font-weight:600">View all articles</a></p></section>
+  </main>
+
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a aria-label="FRIDRICK CYBER TECH home" class="brand footer-logo" href="../index.html"><img class="brand-shield"
+              src="../assets/image-2.png" width="104" height="128" alt=""><span class="brand-lockup"><strong>FRIDRICK CYBER
+                TECH</strong><small>Ready for enterprise trust.</small></span></a>
+          <p>Expert-led cyber-risk advisory for high-trust businesses preparing for security reviews, buyer due
+            diligence and leadership scrutiny.</p>
+          <div class="footer-contact">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" />
+              </svg><a href="tel:+917795223172" aria-label="Call FRIDRICK CYBER TECH on +91 7795223172">+91 7795223172</a></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h18v12H3z" />
+                <path d="M3 7l9 7 9-7" />
+              </svg><a href="mailto:contact@fridrickcybertech.com" aria-label="Email FRIDRICK CYBER TECH">contact@fridrickcybertech.com</a></span>
+          </div>
+          <div class="footer-social"><a href="https://in.linkedin.com/company/fridrickcybertech" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5a2.5 2.5 0 0 1 5 0V16" />
+              </svg></a><a href="https://x.com/FridrickCyber" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg></a><a href="https://www.youtube.com/@FRIDRICKCYBERTECH" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="M10.5 9.5v5l4-2.5z" />
+              </svg></a><a href="https://www.instagram.com/fridrickcybertech/" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17 7h.01" />
+              </svg></a></div>
+        </div>
+        <div class="footer-col">
+          <h2>Advisory</h2><a href="../caos.html">CAOS&#8482; Platform</a><a href="../revenue-trust-sprint.html">Revenue Trust
+            Sprint&#8482;</a><a href="../decision-defense.html">Decision Defense Advisory&#8482;</a><a href="../crq.html">CRQ
+            &amp; Trust Intelligence&#8482;</a><a href="../calculator.html">Exposure Calculator</a><a
+            href="../security-readiness.html">Security Readiness</a><a href="../about.html#trust">T.R.U.S.T. Methodology</a>
+        </div>
+        <div class="footer-col">
+          <h2>Industries</h2><a href="../industries/saas.html">B2B SaaS &amp; Tech</a><a
+            href="../industries/fintech.html">Fintech &amp; Payments</a><a
+            href="../industries/healthcare.html">Healthcare</a><a href="../industries/ai.html">AI &amp; Data Platforms</a><a
+            href="../industries/manufacturing.html">Manufacturing</a>
+        </div>
+        <div class="footer-col">
+          <h2>Situations</h2><a href="../enterprise-deal-readiness.html">Enterprise deal readiness</a><a
+            href="../investor-board-diligence.html">Investor &amp; board diligence</a><a
+            href="../startups.html">Startups &amp; scale-ups</a><a href="../smb.html">SMBs</a><a
+            href="../comparison.html">Why FCT</a>
+        </div>
+        <div class="footer-col">
+          <h2>Resources</h2><a href="../resources.html">All resources</a><a href="../case-studies.html">Case studies</a><a
+            href="../executive-briefings.html">Ebooks</a><a href="../podcast.html">Podcast</a><a
+            href="../webinars.html">Webinars</a><a href="../advisory-faq.html">Advisory FAQs</a><a href="../news-insights.html">News &amp; Insights</a>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2><a href="../about.html">About FCT</a><a href="../pricing.html">Pricing</a><a href="../trust-center.html">Trust Center</a><a href="../leadership.html">Leadership &amp; Team</a><a
+            href="../awards.html">Awards</a><a href="../careers.html">Careers</a><a href="../partners.html">Partners</a><a href="../contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&#169; <span id="footerYear">2026</span> FRIDRICK CYBER TECH. All rights reserved. Business-led cyber-risk
+          advisory.</span>
+        <span class="legal-links"><a href="../legal/privacy-policy.html">Privacy policy</a><a
+            href="../legal/terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <div class="fx-sticky" id="fxSticky"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg></a></div>
+  
+
+  
+  
+
+  
+
+  
+
+
+
+<script defer src="../assets/site.js?v=20261224"></script><script defer src="../assets/section-navigation.js?v=20261224"></script><script defer src="../assets/fct-motion.js?v=20261224"></script>
+<script defer src="../assets/news-data.js?v=202612281111"></script><script defer src="../assets/news.js?v=73ccca41"></script></body></html>

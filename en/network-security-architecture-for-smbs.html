@@ -1,0 +1,1150 @@
+<!doctype html>
+<html lang="en-IN"><head>
+  <!-- fct-security -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https://i.ytimg.com https://fridrickcybertech.com; connect-src 'self' https:; form-action 'self' https:; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; media-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script defer src="../assets/fct-security.js?v=20261224"></script>
+  <script defer src="../assets/fct-dial.js?v=20261224"></script>
+  <!-- end-fct-security -->
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="#101820" name="theme-color">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/image-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght..72,300;6..72,400;6..72,500&family=Noto+Sans:wght;400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/tokens.css?v=20261224"/>
+<link rel="stylesheet" href="../assets/site.min.css?v=20261224"><!-- fct-head -->
+  <title>SMB Network Security Architecture: A Practical Guide | FCT</title>
+  <meta name="description" content="SMB network security architecture on a realistic budget: defence in depth, segmentation, next-generation firewalls, EDR and a six-week rollout plan.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="author" content="FRIDRICK CYBER TECH">
+  <meta name="application-name" content="FRIDRICK CYBER TECH">
+  <link rel="canonical" href="https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html">
+  <link rel="alternate" hreflang="en-IN" href="https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html">
+  <link rel="alternate" hreflang="x-default" href="https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html">
+  <link rel="manifest" href="../site.webmanifest">
+  <noscript><style>main .reveal,main .caos-section{opacity:1;transform:none}form{display:none}</style></noscript>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FRIDRICK CYBER TECH">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="SMB Network Security Architecture: A Practical Guide | FCT">
+  <meta property="og:description" content="SMB network security architecture on a realistic budget: defence in depth, segmentation, next-generation firewalls, EDR and a six-week rollout plan.">
+  <meta property="og:url" content="https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html">
+  <meta property="og:image" content="https://fridrickcybertech.com/assets/blog/network-security-architecture-for-smbs-hero.jpg">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="756">
+  <meta property="og:image:alt" content="Building a Fortress: The Ultimate Network Security Architecture for SMBs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SMB Network Security Architecture: A Practical Guide | FCT">
+  <meta name="twitter:description" content="SMB network security architecture on a realistic budget: defence in depth, segmentation, next-generation firewalls, EDR and a six-week rollout plan.">
+  <meta name="twitter:image" content="https://fridrickcybertech.com/assets/blog/network-security-architecture-for-smbs-hero.jpg">
+<link rel="stylesheet" href="../assets/fct-motion.css?v=20261224"/>
+  <!-- end-fct-head -->
+  <link rel="stylesheet" href="../assets/fct-theme.css?v=20261224">
+<link rel="stylesheet" href="../assets/news.css?v=e7657c39">
+<meta name="keywords" content="SMB network security architecture, defence in depth, next-generation firewall, NGFW, network segmentation, VLAN segmentation, secure wireless, EDR, network security for small business, firewall for SMB, zero trust for SMB, network security rollout plan, SMB network security checklist">
+<meta property="article:published_time" content="2026-02-10T10:00:00+05:30">
+<meta property="article:modified_time" content="2026-02-10T10:00:00+05:30">
+<meta property="article:section" content="SMB Security">
+<meta property="article:tag" content="SMB network security architecture">
+<meta property="article:tag" content="defence in depth">
+<meta property="article:tag" content="next-generation firewall">
+<meta property="article:tag" content="NGFW">
+<meta property="article:tag" content="network segmentation">
+<meta property="article:tag" content="VLAN segmentation">
+<meta property="article:tag" content="secure wireless">
+<meta property="article:tag" content="EDR">
+<meta name="twitter:label1" content="Reading time"><meta name="twitter:data1" content="6 min read">
+<meta name="twitter:image:alt" content="Building a Fortress: The Ultimate Network Security Architecture for SMBs">
+<link rel="alternate" type="application/rss+xml" title="FRIDRICK CYBER TECH News &amp; Insights" href="https://fridrickcybertech.com/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://fridrickcybertech.com/#org","name":"FRIDRICK CYBER TECH","url":"https://fridrickcybertech.com/","logo":{"@type":"ImageObject","url":"https://fridrickcybertech.com/assets/image-1.png"}},{"@type":"WebSite","@id":"https://fridrickcybertech.com/#website","url":"https://fridrickcybertech.com/","name":"FRIDRICK CYBER TECH","inLanguage":"en-IN","publisher":{"@id":"https://fridrickcybertech.com/#org"}},{"@type":"WebPage","@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#webpage","url":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html","name":"SMB Network Security Architecture: A Practical Guide | FCT","description":"SMB network security architecture on a realistic budget: defence in depth, segmentation, next-generation firewalls, EDR and a six-week rollout plan.","inLanguage":"en-IN","isPartOf":{"@id":"https://fridrickcybertech.com/#website"},"about":{"@id":"https://fridrickcybertech.com/#org"},"breadcrumb":{"@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#breadcrumb"},"datePublished":"2026-02-10T10:00:00+05:30","dateModified":"2026-02-10T10:00:00+05:30","primaryImageOfPage":{"@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#primaryimage"}},{"@type":"ImageObject","@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#primaryimage","url":"https://fridrickcybertech.com/assets/blog/network-security-architecture-for-smbs-hero.jpg","contentUrl":"https://fridrickcybertech.com/assets/blog/network-security-architecture-for-smbs-hero.jpg","width":1440,"height":756,"caption":"Building a Fortress: The Ultimate Network Security Architecture for SMBs"},{"@type":"BlogPosting","@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#article","headline":"Building a Fortress: The Ultimate Network Security Architecture for SMBs","name":"Building a Fortress: The Ultimate Network Security Architecture for SMBs","description":"SMB network security architecture on a realistic budget: defence in depth, segmentation, next-generation firewalls, EDR and a six-week rollout plan.","url":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#webpage"},"datePublished":"2026-02-10T10:00:00+05:30","dateModified":"2026-02-10T10:00:00+05:30","inLanguage":"en-IN","isAccessibleForFree":true,"articleSection":["SMB Security","Key Takeaways","Why SMBs Are Prime Targets — And What to Do About It","The Foundation: Defense in Depth","The Recommended SMB Security Architecture","Practical Implementation: A Phased Approach","The Business Impact: More Than Just Security","Real-World Architecture Example","Getting Started: Your Action Plan","When to Seek Professional Help","Frequently Asked Questions"],"wordCount":1189,"timeRequired":"PT6M","author":{"@id":"https://fridrickcybertech.com/#org"},"publisher":{"@id":"https://fridrickcybertech.com/#org"},"copyrightHolder":{"@id":"https://fridrickcybertech.com/#org"},"copyrightYear":2026,"isPartOf":{"@type":"Blog","@id":"https://fridrickcybertech.com/news-insights.html#blog","name":"FRIDRICK CYBER TECH News \u0026 Insights","url":"https://fridrickcybertech.com/news-insights.html","publisher":{"@id":"https://fridrickcybertech.com/#org"}},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".bw-standfirst",".bw-takeaways"]},"potentialAction":{"@type":"ReadAction","target":["https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html"]},"keywords":"SMB network security architecture, defence in depth, next-generation firewall, NGFW, network segmentation, VLAN segmentation, secure wireless, EDR, network security for small business, firewall for SMB, zero trust for SMB, network security rollout plan, SMB network security checklist","about":[{"@type":"Thing","name":"SMB network security architecture"},{"@type":"Thing","name":"defence in depth"},{"@type":"Thing","name":"next-generation firewall"},{"@type":"Thing","name":"NGFW"}],"image":{"@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#primaryimage"},"thumbnailUrl":"https://fridrickcybertech.com/assets/blog/network-security-architecture-for-smbs-hero.jpg"},{"@type":"BreadcrumbList","@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fridrickcybertech.com/"},{"@type":"ListItem","position":2,"name":"News \u0026 Insights","item":"https://fridrickcybertech.com/news-insights.html"},{"@type":"ListItem","position":3,"name":"Building a Fortress: The Ultimate Network Security Architecture for SMBs","item":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html"}]},{"@type":"FAQPage","@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#faq","mainEntityOfPage":{"@id":"https://fridrickcybertech.com/en/network-security-architecture-for-smbs.html#webpage"},"inLanguage":"en-IN","mainEntity":[{"@type":"Question","name":"What is defence in depth?","acceptedAnswer":{"@type":"Answer","text":"Defence in depth uses several layers of controls, such as firewalls, segmentation, endpoint protection, access control and monitoring, so that the failure of one layer does not expose everything. Each layer should assume that another could fail."}},{"@type":"Question","name":"What is network segmentation?","acceptedAnswer":{"@type":"Answer","text":"Segmentation divides a network into zones with controlled traffic between them, for example separating guest Wi-Fi, office devices and servers. It limits how far an attacker can move after compromising one device."}},{"@type":"Question","name":"What is a next-generation firewall?","acceptedAnswer":{"@type":"Answer","text":"A next-generation firewall adds features such as application awareness, intrusion prevention, content filtering and integration with threat intelligence to traditional port and protocol filtering. It gives finer control over what traffic is allowed."}},{"@type":"Question","name":"Do small businesses need endpoint detection and response?","acceptedAnswer":{"@type":"Answer","text":"Many do. Endpoint detection and response monitors devices for suspicious behaviour and supports investigation and containment, which basic antivirus may not provide. The need grows with the sensitivity of the data and the size of the team."}},{"@type":"Question","name":"What is a VLAN?","acceptedAnswer":{"@type":"Answer","text":"A virtual LAN is a logical separation of devices on the same physical switch infrastructure. VLANs are a common way to implement segmentation without buying separate hardware for every zone."}},{"@type":"Question","name":"How should an SMB secure its wireless network?","acceptedAnswer":{"@type":"Answer","text":"Use modern encryption such as WPA3 where supported, strong unique credentials, a separate guest network, up-to-date access point firmware and the disabling of unnecessary features such as WPS. Enterprise authentication is preferable where practical."}},{"@type":"Question","name":"Is a VPN enough for secure remote access?","acceptedAnswer":{"@type":"Answer","text":"A VPN protects traffic in transit, but it does not on its own control who connects or what they can reach. Combine it with multi-factor authentication, least-privilege access and device checks."}},{"@type":"Question","name":"What is zero trust in simple terms?","acceptedAnswer":{"@type":"Answer","text":"Zero trust means no user or device is trusted by default, even inside the network. Every request is verified using identity, device state and context, and access is limited to what is needed."}},{"@type":"Question","name":"How often should firewall rules be reviewed?","acceptedAnswer":{"@type":"Answer","text":"Review them at least annually, and after major changes, removing rules that are unused, overly broad or undocumented. Rule sets tend to grow over time, which increases risk and makes troubleshooting harder."}},{"@type":"Question","name":"When should an SMB bring in professional help for network security?","acceptedAnswer":{"@type":"Answer","text":"Consider it when you handle regulated or sensitive data, lack in-house expertise, plan significant network changes, have had an incident or need to satisfy customer security reviews."}}]}]}</script><style>.fct-post .blog-wrapper{
+    --ink: #0b1a2e;
+    --body: #22303f;
+    --muted: #6b7c8f;
+    --line: #e6ebf1;
+    --line-2: #cdd7e2;
+    --surface: #f7f9fb;
+    --teal: #50d7bb;
+    --teal-deep: #0e7c66;
+    --red: #b34239;
+    --blue: #1a5a8c;
+    --amber: #a8640b;
+    --serif: 'Newsreader', 'Times New Roman', serif;
+    --sans: 'Noto Sans', sans-serif;
+
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+    background: #ffffff;
+    color: var(--body);
+    
+    font-size: 17px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }.fct-post .blog-wrapper *,.fct-post .blog-wrapper *::before,.fct-post .blog-wrapper *::after{
+    box-sizing: border-box;
+  }.fct-post .blog-wrapper p{
+    margin: 0 0 1.35rem;
+  }.fct-post .blog-wrapper a{
+    color: var(--teal-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }.fct-post .blog-wrapper a:hover{
+    color: var(--ink);
+  }.fct-post .blog-wrapper strong{
+    font-weight: 600;
+    color: var(--ink);
+  }.fct-post .blog-wrapper h1,.fct-post .blog-wrapper h2,.fct-post .blog-wrapper h3{
+    
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }.fct-post .bw-hero{
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-kicker{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-kicker::before{
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    background: var(--teal);
+  }.fct-post .blog-wrapper h1{
+    font-size: clamp(2.15rem, 1.15rem + 3.4vw, 3.85rem);
+    line-height: 1.07;
+    margin: 0 0 26px;
+    max-width: 1020px;
+  }.fct-post .bw-standfirst{
+    font-size: clamp(1.06rem, 0.98rem + 0.4vw, 1.3rem);
+    line-height: 1.55;
+    color: #43556a;
+    max-width: 740px;
+    margin: 0 0 34px;
+  }.fct-post .bw-meta{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    color: var(--muted);
+  }.fct-post .bw-meta .sep{
+    width: 4px;
+    height: 4px;
+    flex: 0 0 4px;
+    border-radius: 50%;
+    background: var(--line-2);
+  }.fct-post .bw-layout{
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 72px;
+    padding: 56px 0 0;
+    align-items: start;
+  }.fct-post .bw-aside{
+    position: sticky;
+    top: 24px;
+  }.fct-post .bw-aside-title{
+    margin: 0 0 6px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--ink);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-aside a{
+    display: grid;
+    grid-template-columns: 10px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #4a5c71;
+    text-decoration: none;
+    transition: color 0.18s ease;
+  }.fct-post .bw-aside a::before{
+    content: "";
+    width: 7px;
+    height: 7px;
+    margin-top: 5px;
+    border: 1px solid var(--teal-deep);
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }.fct-post .bw-aside a:hover{
+    color: var(--ink);
+  }.fct-post .bw-aside a:hover::before{
+    background: var(--teal);
+    border-color: var(--teal);
+  }.fct-post .bw-main{
+    min-width: 0;
+    width: 100%;
+    max-width: 760px;
+  }.fct-post .bw-main h2{
+    font-size: clamp(1.7rem, 1.25rem + 1.5vw, 2.45rem);
+    line-height: 1.12;
+    margin: 64px 0 20px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }.fct-post .bw-main > h2:first-of-type,.fct-post .bw-main article > h2:first-of-type{
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }.fct-post .bw-main h3{
+    font-size: clamp(1.2rem, 1.08rem + 0.4vw, 1.45rem);
+    line-height: 1.25;
+    margin: 28px 0 10px;
+    font-weight: 500;
+  }.fct-post .bw-main ul{
+    list-style: none;
+    margin: 0 0 1.4rem;
+    padding-left: 0;
+  }.fct-post .bw-main ul > li{
+    position: relative;
+    padding-left: 22px;
+    margin: 0 0 0.5rem;
+    font-size: 16.5px;
+    line-height: 1.65;
+  }.fct-post .bw-main ul > li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+  }.fct-post .bw-main .bw-takeaways{
+    margin: 0 0 36px;
+    padding: 24px 0 18px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .bw-takeaways h2{
+    margin: 0 0 16px;
+    padding: 0;
+    border: 0;
+    
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-takeaways li{
+    font-size: 15.5px;
+  }.fct-post .bw-main .risk-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 24px 0 28px;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .risk-item{
+    padding: 20px 22px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+  }.fct-post .bw-main .risk-item:nth-child(2n){
+    border-right: 0;
+  }.fct-post .bw-main .risk-item:nth-last-child(-n+2){
+    border-bottom: 0;
+  }.fct-post .bw-main .risk-item strong{
+    display: block;
+    margin-bottom: 4px;
+    font-size: 15.5px;
+    color: var(--ink);
+  }.fct-post .bw-main .risk-item span{
+    display: block;
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: #43556a;
+  }.fct-post .bw-main .steps{
+    display: grid;
+    margin: 22px 0 32px;
+    border-top: 1px solid var(--line);
+  }.fct-post .bw-main .step{
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 16px;
+    align-items: start;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }.fct-post .bw-main .step .num{
+    
+    font-size: 2rem;
+    line-height: 1.05;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .step-body{
+    min-width: 0;
+  }.fct-post .bw-main .step h3{
+    margin: 0 0 10px;
+    font-size: clamp(1.18rem, 1.08rem + 0.35vw, 1.4rem);
+  }.fct-post .bw-main .step ul{
+    margin: 0;
+  }.fct-post .bw-main .step ul > li{
+    font-size: 15.5px;
+    margin-bottom: 0.45rem;
+  }.fct-post .bw-main .step p{
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.6;
+  }.fct-post .bw-main .phase-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin: 26px 0 28px;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .phase-card{
+    padding: 24px 22px;
+    border-left: 1px solid var(--line);
+    border-top: 3px solid var(--ink);
+    background: var(--surface);
+  }.fct-post .bw-main .phase-card:first-child{
+    border-left: 0;
+    border-top-color: var(--teal-deep);
+  }.fct-post .bw-main .phase-card:nth-child(2){
+    border-top-color: var(--blue);
+  }.fct-post .bw-main .phase-card:nth-child(3){
+    border-top-color: var(--ink);
+  }.fct-post .bw-main .phase-tag{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+  }.fct-post .bw-main .phase-card:nth-child(2) .phase-tag{ color: var(--blue); }.fct-post .bw-main .phase-card:nth-child(3) .phase-tag{ color: var(--ink); }.fct-post .bw-main .phase-card h3{
+    margin: 0 0 14px;
+    font-size: 1.25rem;
+    line-height: 1.22;
+  }.fct-post .bw-main .phase-card ul{
+    margin: 0;
+  }.fct-post .bw-main .phase-card ul > li{
+    font-size: 14.5px;
+    line-height: 1.5;
+    padding-left: 18px;
+    margin-bottom: 0.55rem;
+  }.fct-post .bw-main .phase-card ul > li::before{
+    width: 5px;
+    height: 5px;
+    top: 0.58em;
+  }.fct-post .bw-main .callout{
+    margin: 26px 0 28px;
+    padding: 24px 26px 22px;
+    background: var(--surface);
+    border-top: 2px solid var(--ink);
+  }.fct-post .bw-main .callout.is-teal{ border-top-color: var(--teal-deep); }.fct-post .bw-main .callout.is-blue{ border-top-color: var(--blue); }.fct-post .bw-main .callout .tag{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }.fct-post .bw-main .callout.is-teal .tag{ color: var(--teal-deep); }.fct-post .bw-main .callout.is-blue .tag{ color: var(--blue); }.fct-post .bw-main .callout p{
+    font-size: 15.5px;
+    line-height: 1.65;
+  }.fct-post .bw-main .callout p:last-child,.fct-post .bw-main .callout ul:last-child{
+    margin-bottom: 0;
+  }.fct-post .bw-main .visual{
+    margin: 30px 0 32px;
+  }.fct-post .bw-main .visual img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--line);
+  }.fct-post .bw-main .visual figcaption{
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--muted);
+  }.fct-post .bw-main .pull-quote{
+    margin: 36px 0;
+    padding: 26px 0;
+    border-top: 1px solid var(--line-2);
+    border-bottom: 1px solid var(--line-2);
+    
+    font-size: clamp(1.32rem, 1.08rem + 0.9vw, 1.75rem);
+    line-height: 1.34;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }.fct-post .bw-main .pull-quote p{
+    margin: 0;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+  }.fct-post .bw-main .author-note{
+    margin: 34px 0 0;
+    padding: 20px 24px;
+    background: var(--surface);
+    border-left: 3px solid var(--teal-deep);
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #43556a;
+  }.fct-post .bw-main .author-note strong{
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }.fct-post .bw-main .author-note p{
+    margin: 0;
+  }.fct-post .bw-main .bw-topics{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin: 34px 0 0;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-topics-label{
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-right: 4px;
+    color: var(--muted);
+  }.fct-post .bw-main .bw-topics span.topic{
+    padding: 4px 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: #4a5c71;
+    line-height: 1.3;
+  }.fct-post .bw-main .cta-box{
+    margin: 56px 0 0;
+    padding: 44px 44px 40px;
+    background: var(--ink);
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box h3{
+    margin: 0 0 14px;
+    
+    font-size: clamp(1.6rem, 1.3rem + 0.8vw, 2.1rem);
+    line-height: 1.15;
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box p{
+    margin: 0 0 20px;
+    max-width: 560px;
+    font-size: 16px;
+    color: #b9c8d6;
+  }.fct-post .bw-main .cta-box p strong{
+    color: #ffffff;
+  }.fct-post .bw-main .cta-box .cta-sub{
+    font-size: 14px;
+    font-style: italic;
+    color: #9bb0c4;
+    margin: 16px 0 0;
+  }.fct-post .bw-main .cta-box .cta-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 6px;
+    padding: 14px 26px;
+    background: var(--teal);
+    color: #04231d !important;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.18s ease;
+  }.fct-post .bw-main .cta-box .cta-btn:hover{
+    background: #7ee6d0;
+  }@media (max-width: 980px){.fct-post .blog-wrapper{
+      padding: 0 20px 72px;
+    }.fct-post .bw-layout{
+      grid-template-columns: 1fr;
+      gap: 40px;
+      padding-top: 40px;
+    }.fct-post .bw-aside{
+      position: static;
+    }.fct-post .bw-main{
+      max-width: none;
+    }.fct-post .bw-main .phase-grid{
+      grid-template-columns: 1fr;
+    }.fct-post .bw-main .phase-card{
+      border-left: 0;
+      border-top: 3px solid var(--ink);
+    }.fct-post .bw-main .phase-card + .phase-card{
+      border-top-width: 3px;
+    }}@media (max-width: 640px){.fct-post .bw-hero{
+      padding: 40px 0 30px;
+    }.fct-post .blog-wrapper h1{
+      font-size: clamp(1.85rem, 1.3rem + 2.4vw, 2.45rem);
+      margin-bottom: 20px;
+    }.fct-post .bw-standfirst{
+      font-size: 1rem;
+      margin-bottom: 26px;
+    }.fct-post .bw-meta{
+      font-size: 12px;
+      gap: 8px 14px;
+    }.fct-post .bw-main h2{
+      margin-top: 48px;
+      padding-top: 20px;
+    }.fct-post .bw-main > h2:first-of-type,.fct-post .bw-main article > h2:first-of-type{
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }.fct-post .bw-main .risk-grid{
+      grid-template-columns: 1fr;
+    }.fct-post .bw-main .risk-item{
+      border-right: 0;
+      border-bottom: 1px solid var(--line) !important;
+    }.fct-post .bw-main .risk-item:last-child{
+      border-bottom: 0 !important;
+    }.fct-post .bw-main .step{
+      grid-template-columns: 48px 1fr;
+      gap: 12px;
+      padding: 20px 0;
+    }.fct-post .bw-main .step .num{
+      font-size: 1.6rem;
+    }.fct-post .bw-main .cta-box{
+      padding: 32px 24px 30px;
+    }}</style>
+</head>
+
+<body class="ni-page" data-slug="network-security-architecture-for-smbs">
+  <div class="fx-bg" aria-hidden="true"></div>
+  <div aria-hidden="true" class="scroll-progress"><span></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- ============================================================
+     HEADER
+     ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="../index.html" aria-label="FRIDRICK CYBER TECH home"><img
+          class="brand-shield" width="104" height="128" alt=""
+          src="../assets/image-2.png"><span class="brand-lockup"><strong>FRIDRICK CYBER TECH</strong><small>Ready for
+            enterprise trust.</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">What we do <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-4">
+              <section class="mm-col"><span class="mm-heading">Platform</span><a class="mm-item" href="../caos.html"><span
+                    class="mm-text-wrap"><span class="mm-title">CAOS&#8482; Platform <span
+                        class="tag">OS</span></span><span class="mm-desc">Cyber Risk Advisory Operating System for
+                      context, scenarios and decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Advisory engagements</span><a class="mm-item"
+                  href="../revenue-trust-sprint.html"><span class="mm-text-wrap"><span class="mm-title">Revenue Trust
+                      Sprint&#8482; <span class="tag">ENTRY</span></span><span class="mm-desc">Unblock enterprise
+                      security reviews and buyer due diligence with focused readiness work.</span></span></a><a
+                  class="mm-item" href="../decision-defense.html"><span class="mm-text-wrap"><span
+                      class="mm-title">Decision Defense Advisory&#8482;</span><span class="mm-desc">Ongoing executive
+                      risk governance, reporting and prioritisation.</span></span></a><a class="mm-item"
+                  href="../crq.html"><span class="mm-text-wrap"><span class="mm-title">CRQ &amp; Trust
+                      Intelligence&#8482;</span><span class="mm-desc">Scenario-based financial loss ranges with stated
+                      assumptions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Risk intelligence</span><a class="mm-item" href="../calculator.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Cyber Exposure Calculator <span
+                        class="tag">FREE</span></span><span class="mm-desc">An indicative financial exposure diagnostic
+                      for leadership teams.</span></span></a><a class="mm-item" href="../security-readiness.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Security Readiness</span><span class="mm-desc">Find
+                      support for buyer reviews, investor diligence and board scrutiny.</span></span></a><a class="mm-item" href="../about.html#trust"><span class="mm-text-wrap"><span class="mm-title">T.R.U.S.T. Methodology</span><span class="mm-desc">The five values that shape how we scope, evidence and report.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Start here</span>
+                <div class="mm-feature"><span class="mm-title">Facing a security review?</span>
+                  <p>Tell us what the buyer is asking for and when it is due. We reply within one business day.</p><a
+                    class="fx-btn fx-btn--p" style="min-height:46px;padding:0 20px;font-size:15px"
+                    href="../contact.html">Discuss your review <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg></a>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Who we help <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">By industry</span><a class="mm-item"
+                  href="../industries/saas.html"><span class="mm-text-wrap"><span class="mm-title">B2B SaaS &amp;
+                      Technology <span class="tag">PRIMARY</span></span><span class="mm-desc">Win enterprise procurement
+                      and vendor due diligence reviews.</span></span></a><a class="mm-item"
+                  href="../industries/fintech.html"><span class="mm-text-wrap"><span class="mm-title">Fintech &amp;
+                      Payments</span><span class="mm-desc">Partner bank assurance and financial-grade trust
+                      readiness.</span></span></a><a class="mm-item" href="../industries/healthcare.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Healthcare &amp; Healthtech</span><span
+                      class="mm-desc">Sensitive patient data, privacy and service continuity.</span></span></a><a
+                  class="mm-item" href="../industries/ai.html"><span class="mm-text-wrap"><span class="mm-title">AI &amp;
+                      Data Platforms</span><span class="mm-desc">Address LLM, RAG and data-privacy diligence from
+                      enterprise buyers.</span></span></a><a class="mm-item" href="../industries/manufacturing.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Manufacturing &amp; Industrial</span><span
+                      class="mm-desc">Operational continuity, IP protection and supply-chain trust.</span></span></a>
+              </section>
+              <section class="mm-col"><span class="mm-heading">By situation</span><a class="mm-item"
+                  href="../enterprise-deal-readiness.html"><span class="mm-text-wrap"><span class="mm-title">Enterprise
+                      deal readiness</span><span class="mm-desc">Prepare for detailed buyer security questionnaires and
+                      evidence reviews.</span></span></a><a class="mm-item" href="../investor-board-diligence.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Investor &amp; board diligence</span><span
+                      class="mm-desc">Bring clear cyber-risk context into fundraising and board
+                      decisions.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">By company stage</span><a class="mm-item"
+                  href="../startups.html"><span class="mm-text-wrap"><span class="mm-title">Startups &amp;
+                      scale-ups</span><span class="mm-desc">First enterprise buyer, first formal
+                      review.</span></span></a><a class="mm-item" href="../smb.html"><span class="mm-text-wrap"><span
+                      class="mm-title">SMBs</span><span class="mm-desc">Practical trust
+                      readiness without enterprise overhead.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../comparison.html">Why FCT</a></div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">Resources <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-3">
+              <section class="mm-col"><span class="mm-heading">Library</span><a class="mm-item"
+                  href="../resources.html"><span class="mm-text-wrap"><span class="mm-title">Resources</span><span
+                      class="mm-desc">Collection page linking to each format.</span></span></a><a class="mm-item"
+                  href="../case-studies.html"><span class="mm-text-wrap"><span class="mm-title">Case studies</span><span
+                      class="mm-desc">Client proof and engagement structures.</span></span></a><a class="mm-item"
+                  href="../executive-briefings.html"><span class="mm-text-wrap"><span class="mm-title">Ebooks <span
+                        class="tag">DOWNLOAD</span></span><span class="mm-desc">Guides, the Enterprise Trust Checklist
+                      and Board Reporting Templates.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Media</span><a class="mm-item" href="../podcast.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Podcasts <span class="tag">LISTEN</span></span><span
+                      class="mm-desc">Executive conversations where cyber risk meets business
+                      decisions.</span></span></a><a class="mm-item" href="../webinars.html"><span
+                    class="mm-text-wrap"><span class="mm-title">Webinars</span><span class="mm-desc">Live sessions with
+                      FCT advisors and guests.</span></span></a><a class="mm-item" href="../news-insights.html"><span class="mm-text-wrap"><span class="mm-title">News &amp; Insights</span><span class="mm-desc">Latest articles and most-read perspectives on cyber risk.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Guidance</span><a class="mm-item"
+                  href="../advisory-faq.html"><span class="mm-text-wrap"><span class="mm-title">Advisory FAQs</span><span
+                      class="mm-desc">Common questions on scope, evidence and engagement mechanics.</span></span></a><a
+                  class="mm-item" href="../proof.html"><span class="mm-text-wrap"><span class="mm-title">Evidence &amp;
+                      Method</span><span class="mm-desc">How FCT makes assumptions traceable.</span></span></a>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item has-dropdown"><button class="nav-trigger" type="button" aria-expanded="false"
+            aria-haspopup="true">About Us <svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+              stroke-width="2" aria-hidden="true">
+              <path d="m5 8 5 5 5-5"></path>
+            </svg></button>
+          <div class="mega-panel">
+            <div class="mega-columns mega-columns-2">
+              <section class="mm-col"><span class="mm-heading">The firm</span><a class="mm-item" href="../about.html"><span
+                    class="mm-text-wrap"><span class="mm-title">About the firm</span><span class="mm-desc">Vision,
+                      mission, journey and T.R.U.S.T. values.</span></span></a><a class="mm-item"
+                  href="../leadership.html"><span class="mm-text-wrap"><span class="mm-title">Leadership &amp; Team</span><span
+                      class="mm-desc">The people and roles accountable for delivery.</span></span></a><a class="mm-item" href="../partners.html"><span class="mm-text-wrap"><span class="mm-title">Partner Programme</span><span class="mm-desc">Channel, MSSP/MSP and IT service partner programme.</span></span></a></section>
+              <section class="mm-col"><span class="mm-heading">Recognition and careers</span><a class="mm-item"
+                  href="../awards.html"><span class="mm-text-wrap"><span class="mm-title">Awards and
+                      recognition</span><span class="mm-desc">Recognition and standards we hold.</span></span></a><a
+                  class="mm-item" href="../careers.html"><span class="mm-text-wrap"><span class="mm-title">Careers <span
+                        class="tag">HIRING</span></span><span class="mm-desc">Join a team focused on business-led
+                      cyber-risk decisions.</span></span></a></section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item"><a class="nav-trigger nav-direct" href="../pricing.html">Pricing</a></div>
+        <div class="nav-item nav-mobile-cta"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg></a></div>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" href="../contact.html">Talk to an Advisor</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false"
+          aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="fct-post">
+
+
+<div class="blog-wrapper">
+
+  <!-- ─── HERO ─── -->
+  <header class="bw-hero">
+    <div class="bw-kicker">Network Security</div>
+
+    <h1>Building a Fortress: The Ultimate Network Security Architecture for SMBs</h1>
+
+    <p class="bw-standfirst">How to protect your business without enterprise-level budgets.</p>
+
+    <div class="bw-meta">
+      <span>By FRIDRICK CYBER TECH</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>6 min read</span>
+      <span class="sep" aria-hidden="true"></span>
+      <span>Target: SMB Owners, IT Leaders</span>
+    </div>
+  </header>
+
+  <figure class="blog-image" style="margin: 36px 0 56px; width: 100%;">
+    <img width="1440" height="756" src="../assets/blog/network-security-architecture-for-smbs-hero.jpg" alt="Building a Fortress: The Ultimate Network Security Architecture for SMBs" loading="eager" style="display: block; width: 100%; height: auto;">
+  </figure>
+
+  <div class="bw-layout">
+
+    <!-- ─── ANCHOR NAVIGATION ─── -->
+    <aside class="bw-aside" aria-label="On this page">
+      <div class="bw-aside-title">On this page</div>
+      <nav>
+        <a href="#why-smbs">Why SMBs are prime targets</a>
+        <a href="#defense-in-depth">Defense in depth</a>
+        <a href="#core-components">Core components</a>
+        <a href="#phased-approach">Phased implementation</a>
+        <a href="#business-impact">Business impact</a>
+        <a href="#real-world-example">Real-world architecture</a>
+        <a href="#action-plan">Your action plan</a>
+        <a href="#professional-help">When to seek help</a>
+      <a href="#faq">Frequently Asked Questions</a>
+</nav>
+    </aside>
+
+    <!-- ─── MAIN EDITORIAL BODY ─── -->
+    <div class="bw-main">
+      <article>
+
+        <!-- Key Takeaways -->
+        <section class="bw-takeaways" aria-label="Key takeaways">
+          <h2>Key Takeaways</h2>
+          <ul>
+            <li>SMBs are targeted precisely because attackers expect weaker defenses—not ignored because they are small.</li>
+            <li>Defense in depth relies on multiple layered controls rather than a single security tool.</li>
+            <li>Four core building blocks cover most SMB needs: NGFW, network segmentation, secure wireless, and endpoint protection.</li>
+            <li>A 6-week phased rollout—paired with open-source or community tools where appropriate—delivers enterprise-grade protection at SMB costs.</li>
+          </ul>
+        </section>
+
+        <!-- Section 1 -->
+        <h2 id="why-smbs">Why SMBs Are Prime Targets &mdash; And What to Do About It</h2>
+
+        <p>Many small and medium business owners operate under a dangerous misconception: &ldquo;We&rsquo;re too small for hackers to care about.&rdquo; The reality is quite the opposite. SMBs are <strong>targeted precisely because</strong> they often lack robust security defenses, making them easy entry points for attacks that can lead to:</p>
+
+        <div class="risk-grid" aria-label="Risks facing SMBs">
+          <div class="risk-item">
+            <strong>Data theft</strong>
+            <span>Customer records and intellectual property exposed or stolen.</span>
+          </div>
+          <div class="risk-item">
+            <strong>Ransomware attacks</strong>
+            <span>Disruptive encryption that can shut down daily operations.</span>
+          </div>
+          <div class="risk-item">
+            <strong>Financial fraud</strong>
+            <span>Unauthorized transactions and losses through compromised systems.</span>
+          </div>
+          <div class="risk-item">
+            <strong>Reputation damage</strong>
+            <span>Eroded credibility that can destroy long-term customer trust.</span>
+          </div>
+        </div>
+
+        <p>The solution? Implementing a <strong>strategic network security architecture</strong> that provides enterprise-grade protection at SMB-friendly costs.</p>
+
+        <!-- Section 2 -->
+        <h2 id="defense-in-depth">The Foundation: Defense in Depth</h2>
+
+        <p>Effective security doesn&rsquo;t rely on a single tool but on <strong>multiple layered defenses</strong>. Here&rsquo;s what that looks like for your business:</p>
+
+        <figure class="visual">
+          <img width="1024" height="857" src="../assets/blog/network-security-architecture-for-smbs-fig1.jpg" alt="Defense in Depth layered network security architecture diagram" loading="lazy">
+          <figcaption>Defense in depth: overlapping security layers protecting SMB networks, users, and critical data.</figcaption>
+        </figure>
+
+        <!-- Section 3 -->
+        <h2 id="core-components">The Recommended SMB Security Architecture</h2>
+
+        <h3>Core Components You Absolutely Need</h3>
+
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <div class="step-body">
+              <h3>Next-Generation Firewall (NGFW)</h3>
+              <ul>
+                <li><em>What it is:</em> Your digital gatekeeper</li>
+                <li><em>Key features needed:</em> Intrusion Prevention, Web Filtering, Application Control, Anti-Malware</li>
+                <li><em>Recommended brands:</em> FortiGate, Palo Alto PA-Series, Sophos XG</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">02</div>
+            <div class="step-body">
+              <h3>Network Segmentation</h3>
+              <ul>
+                <li><em>The concept:</em> Dividing your network into secure zones</li>
+                <li><em>Why it matters:</em> Contains breaches &mdash; if hackers compromise your guest WiFi, they can&rsquo;t reach your financial data</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">03</div>
+            <div class="step-body">
+              <h3>Secure Wireless Architecture</h3>
+              <ul>
+                <li>Corporate WiFi (with strong authentication)</li>
+                <li>Guest WiFi (completely isolated)</li>
+                <li>IoT device network (restricted access)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="num">04</div>
+            <div class="step-body">
+              <h3>Endpoint Protection</h3>
+              <ul>
+                <li>EDR (Endpoint Detection and Response) on all computers</li>
+                <li>Mobile device management for company phones/laptops</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 4 -->
+        <h2 id="phased-approach">Practical Implementation: A Phased Approach</h2>
+
+        <div class="phase-grid" aria-label="Six-week phased implementation roadmap">
+          <div class="phase-card">
+            <span class="phase-tag">Weeks 1&ndash;2</span>
+            <h3>Phase 1: The Foundation</h3>
+            <ul>
+              <li>Deploy and configure NGFW</li>
+              <li>Set up basic internet access rules</li>
+              <li>Change all default passwords</li>
+              <li>Enable essential threat prevention</li>
+            </ul>
+          </div>
+
+          <div class="phase-card">
+            <span class="phase-tag">Weeks 3&ndash;4</span>
+            <h3>Phase 2: Segmentation</h3>
+            <ul>
+              <li>Create separate VLANs for different purposes</li>
+              <li>Isolate guest and IoT networks</li>
+              <li>Implement basic access controls between segments</li>
+            </ul>
+          </div>
+
+          <div class="phase-card">
+            <span class="phase-tag">Weeks 5&ndash;6</span>
+            <h3>Phase 3: Advanced Protection</h3>
+            <ul>
+              <li>Enable web content filtering</li>
+              <li>Configure application controls</li>
+              <li>Set up secure remote access VPN</li>
+              <li>Deploy endpoint protection</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout is-teal">
+          <span class="tag">Note on Open Source &amp; Community Editions</span>
+          <p>Solutions like <strong>pfSense</strong>, <strong>OpenVPN</strong>, <strong>ClamAV</strong>, and <strong>Pi-hole</strong> provide robust security features without licensing costs. Similarly, community editions like <strong>Sophos UTM</strong> offer enterprise-grade capabilities at no cost for smaller deployments. These tools are maintained by active communities and can be incredibly effective when properly configured and maintained.</p>
+        </div>
+
+        <!-- Section 5 -->
+        <h2 id="business-impact">The Business Impact: More Than Just Security</h2>
+
+        <p>Implementing proper network security architecture delivers <strong>tangible business benefits</strong>:</p>
+
+        <ul>
+          <li><strong>Increased uptime</strong> and productivity</li>
+          <li><strong>Compliance</strong> with industry regulations</li>
+          <li><strong>Customer trust</strong> and reputation protection</li>
+          <li><strong>Insurance premium reductions</strong> (many insurers now require specific security measures)</li>
+          <li><strong>Competitive advantage</strong> when bidding for contracts</li>
+        </ul>
+
+        <!-- Section 6 -->
+        <h2 id="real-world-example">Real-World Architecture Example</h2>
+
+        <p>Here&rsquo;s what a properly secured SMB network looks like:</p>
+
+        <figure class="visual">
+          <img width="1440" height="725" src="../assets/blog/network-security-architecture-for-smbs-fig2.jpg" alt="Real-world SMB network security architecture example diagram" loading="lazy">
+          <figcaption>Reference topology illustrating a properly segmented and secured SMB network.</figcaption>
+        </figure>
+
+        <!-- Section 7 -->
+        <h2 id="action-plan">Getting Started: Your Action Plan</h2>
+
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <div class="step-body">
+              <p><strong>Assess your current posture</strong> &mdash; What protections do you already have?</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="num">02</div>
+            <div class="step-body">
+              <p><strong>Identify critical assets</strong> &mdash; What data and systems are most valuable?</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="num">03</div>
+            <div class="step-body">
+              <p><strong>Start with the firewall</strong> &mdash; This is your foundation.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="num">04</div>
+            <div class="step-body">
+              <p><strong>Implement segmentation</strong> &mdash; Divide and protect.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="num">05</div>
+            <div class="step-body">
+              <p><strong>Add advanced protections</strong> &mdash; Layer security services.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="num">06</div>
+            <div class="step-body">
+              <p><strong>Monitor and maintain</strong> &mdash; Security is ongoing.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 8 -->
+        <h2 id="professional-help">When to Seek Professional Help</h2>
+
+        <div class="callout is-blue">
+          <span class="tag">Consider engaging cybersecurity experts if</span>
+          <ul>
+            <li>You lack dedicated IT security staff</li>
+            <li>Compliance requirements are complex (HIPAA, PCI-DSS, etc.)</li>
+            <li>You&rsquo;ve experienced security incidents before</li>
+            <li>You&rsquo;re undergoing rapid growth or digital transformation</li>
+          </ul>
+        </div>
+
+        <!-- Author Bio -->
+        <div class="author-note">
+          <strong>About the Author</strong>
+          <p>This article was prepared by the security architects at FRIDRICK CYBER TECH, specializing in enterprise-grade security solutions for small and medium businesses. We believe every business deserves robust protection, regardless of size.</p>
+        </div>
+
+        <!-- Subtle Topics Row -->
+        <div class="bw-topics" aria-label="Topics">
+          <span class="bw-topics-label">Topics</span>
+          <span class="topic">Network Security</span>
+          <span class="topic">Defense in Depth</span>
+          <span class="topic">NGFW</span>
+          <span class="topic">Network Segmentation</span>
+          <span class="topic">Endpoint Protection</span>
+          <span class="topic">SMB Cybersecurity</span>
+        </div>
+
+        <!-- Closing Navy CTA Panel -->
+        
+<h2 id="faq">Frequently Asked Questions</h2>
+<div class="bw-faq">
+<details>
+<summary>What is defence in depth?</summary>
+<div class="faq-body">Defence in depth uses several layers of controls, such as firewalls, segmentation, endpoint protection, access control and monitoring, so that the failure of one layer does not expose everything. Each layer should assume that another could fail.</div>
+</details>
+<details>
+<summary>What is network segmentation?</summary>
+<div class="faq-body">Segmentation divides a network into zones with controlled traffic between them, for example separating guest Wi-Fi, office devices and servers. It limits how far an attacker can move after compromising one device.</div>
+</details>
+<details>
+<summary>What is a next-generation firewall?</summary>
+<div class="faq-body">A next-generation firewall adds features such as application awareness, intrusion prevention, content filtering and integration with threat intelligence to traditional port and protocol filtering. It gives finer control over what traffic is allowed.</div>
+</details>
+<details>
+<summary>Do small businesses need endpoint detection and response?</summary>
+<div class="faq-body">Many do. Endpoint detection and response monitors devices for suspicious behaviour and supports investigation and containment, which basic antivirus may not provide. The need grows with the sensitivity of the data and the size of the team.</div>
+</details>
+<details>
+<summary>What is a VLAN?</summary>
+<div class="faq-body">A virtual LAN is a logical separation of devices on the same physical switch infrastructure. VLANs are a common way to implement segmentation without buying separate hardware for every zone.</div>
+</details>
+<details>
+<summary>How should an SMB secure its wireless network?</summary>
+<div class="faq-body">Use modern encryption such as WPA3 where supported, strong unique credentials, a separate guest network, up-to-date access point firmware and the disabling of unnecessary features such as WPS. Enterprise authentication is preferable where practical.</div>
+</details>
+<details>
+<summary>Is a VPN enough for secure remote access?</summary>
+<div class="faq-body">A VPN protects traffic in transit, but it does not on its own control who connects or what they can reach. Combine it with multi-factor authentication, least-privilege access and device checks.</div>
+</details>
+<details>
+<summary>What is zero trust in simple terms?</summary>
+<div class="faq-body">Zero trust means no user or device is trusted by default, even inside the network. Every request is verified using identity, device state and context, and access is limited to what is needed.</div>
+</details>
+<details>
+<summary>How often should firewall rules be reviewed?</summary>
+<div class="faq-body">Review them at least annually, and after major changes, removing rules that are unused, overly broad or undocumented. Rule sets tend to grow over time, which increases risk and makes troubleshooting harder.</div>
+</details>
+<details>
+<summary>When should an SMB bring in professional help for network security?</summary>
+<div class="faq-body">Consider it when you handle regulated or sensitive data, lack in-house expertise, plan significant network changes, have had an incident or need to satisfy customer security reviews.</div>
+</details>
+</div>
+
+<h3>Related reading</h3>
+<ul>
+<li><a href="../en/modern-smb-businesses.html">Enhancing Cybersecurity: Essential Services for Modern SMB Businesses</a></li>
+<li><a href="../en/state-of-threat-intelligence-2025.html">State of Threat Intelligence 2025</a></li>
+<li><a href="../en/why-every-startup-needs-cybersecurity-from-day-one.html">Why Every Startup Needs Cybersecurity From Day One</a></li>
+<li><a href="../smb.html">Cyber risk advisory for SMBs</a></li>
+<li><a href="../security-readiness.html">Security readiness</a></li>
+<li><a href="../resources.html">Cyber risk resources and deliverable samples</a></li>
+</ul>
+<div class="cta-box">
+          <h3>Ready to Secure Your Business Foundation?</h3>
+          <p><strong>&ldquo;Don&rsquo;t wait for a breach to become your wake-up call. Let FRIDRICK CYBER TECH build your security fortress.&rdquo;</strong></p>
+          <a class="cta-btn" href="../contact.html">Book Your Free Architecture Consultation &rarr;</a>
+          <p class="cta-sub">Protect your business before attackers target it.</p>
+        </div>
+
+      </article>
+    </div>
+
+  </div>
+</div>
+
+
+    </div>
+    <section class="ni-wrap ni-rel ni-rel--full" id="niRel" aria-labelledby="niRelH"><h2 class="ni-label" id="niRelH">Recent posts</h2><div class="ni-grid"></div><p style="margin-top:20px"><a href="../news-insights.html" style="color:#0f6f6f;font-weight:600">View all articles</a></p></section>
+  </main>
+
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a aria-label="FRIDRICK CYBER TECH home" class="brand footer-logo" href="../index.html"><img class="brand-shield"
+              src="../assets/image-2.png" width="104" height="128" alt=""><span class="brand-lockup"><strong>FRIDRICK CYBER
+                TECH</strong><small>Ready for enterprise trust.</small></span></a>
+          <p>Expert-led cyber-risk advisory for high-trust businesses preparing for security reviews, buyer due
+            diligence and leadership scrutiny.</p>
+          <div class="footer-contact">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" />
+              </svg><a href="tel:+917795223172" aria-label="Call FRIDRICK CYBER TECH on +91 7795223172">+91 7795223172</a></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h18v12H3z" />
+                <path d="M3 7l9 7 9-7" />
+              </svg><a href="mailto:contact@fridrickcybertech.com" aria-label="Email FRIDRICK CYBER TECH">contact@fridrickcybertech.com</a></span>
+          </div>
+          <div class="footer-social"><a href="https://in.linkedin.com/company/fridrickcybertech" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5a2.5 2.5 0 0 1 5 0V16" />
+              </svg></a><a href="https://x.com/FridrickCyber" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l16 16M20 4L4 20" />
+              </svg></a><a href="https://www.youtube.com/@FRIDRICKCYBERTECH" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="12" rx="4" />
+                <path d="M10.5 9.5v5l4-2.5z" />
+              </svg></a><a href="https://www.instagram.com/fridrickcybertech/" target="_blank" rel="noopener noreferrer" aria-label="FRIDRICK CYBER TECH on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M17 7h.01" />
+              </svg></a></div>
+        </div>
+        <div class="footer-col">
+          <h2>Advisory</h2><a href="../caos.html">CAOS&#8482; Platform</a><a href="../revenue-trust-sprint.html">Revenue Trust
+            Sprint&#8482;</a><a href="../decision-defense.html">Decision Defense Advisory&#8482;</a><a href="../crq.html">CRQ
+            &amp; Trust Intelligence&#8482;</a><a href="../calculator.html">Exposure Calculator</a><a
+            href="../security-readiness.html">Security Readiness</a><a href="../about.html#trust">T.R.U.S.T. Methodology</a>
+        </div>
+        <div class="footer-col">
+          <h2>Industries</h2><a href="../industries/saas.html">B2B SaaS &amp; Tech</a><a
+            href="../industries/fintech.html">Fintech &amp; Payments</a><a
+            href="../industries/healthcare.html">Healthcare</a><a href="../industries/ai.html">AI &amp; Data Platforms</a><a
+            href="../industries/manufacturing.html">Manufacturing</a>
+        </div>
+        <div class="footer-col">
+          <h2>Situations</h2><a href="../enterprise-deal-readiness.html">Enterprise deal readiness</a><a
+            href="../investor-board-diligence.html">Investor &amp; board diligence</a><a
+            href="../startups.html">Startups &amp; scale-ups</a><a href="../smb.html">SMBs</a><a
+            href="../comparison.html">Why FCT</a>
+        </div>
+        <div class="footer-col">
+          <h2>Resources</h2><a href="../resources.html">All resources</a><a href="../case-studies.html">Case studies</a><a
+            href="../executive-briefings.html">Ebooks</a><a href="../podcast.html">Podcast</a><a
+            href="../webinars.html">Webinars</a><a href="../advisory-faq.html">Advisory FAQs</a><a href="../news-insights.html">News &amp; Insights</a>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2><a href="../about.html">About FCT</a><a href="../pricing.html">Pricing</a><a href="../trust-center.html">Trust Center</a><a href="../leadership.html">Leadership &amp; Team</a><a
+            href="../awards.html">Awards</a><a href="../careers.html">Careers</a><a href="../partners.html">Partners</a><a href="../contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&#169; <span id="footerYear">2026</span> FRIDRICK CYBER TECH. All rights reserved. Business-led cyber-risk
+          advisory.</span>
+        <span class="legal-links"><a href="../legal/privacy-policy.html">Privacy policy</a><a
+            href="../legal/terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+  <div class="fx-sticky" id="fxSticky"><a class="fx-btn fx-btn--p" href="../contact.html">Talk to an Advisor <svg
+        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </svg></a></div>
+  
+
+  
+  
+
+  
+
+  
+
+
+
+<script defer src="../assets/site.js?v=20261224"></script><script defer src="../assets/section-navigation.js?v=20261224"></script><script defer src="../assets/fct-motion.js?v=20261224"></script>
+<script defer src="../assets/news-data.js?v=202612281111"></script><script defer src="../assets/news.js?v=73ccca41"></script></body></html>
