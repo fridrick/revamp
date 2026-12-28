@@ -1186,7 +1186,8 @@ html body #leadership .ld-g .ld-c:hover{transform:translateY(-6px);border-color:
 html body #leadership .ld-g .ld-c:hover::before{transform:scaleX(1)}
 html body #leadership .ld-g .ld-ph{max-width:260px}
 html body #leadership .ld-g .ld-ph img{transition:filter .45s,transform .45s;box-shadow:0 0 0 4px #fff,0 0 0 5px #D6E0DC,0 22px 34px -16px rgba(16,24,32,.55)}
-html body #leadership .ld-g .ld-c:hover .ld-ph img{filter:grayscale(0) contrast(1.04);transform:scale(1.03)}
+html body #leadership .ld-g .ld-ph img{filter:none}
+html body #leadership .ld-g .ld-c:hover .ld-ph img{filter:none;transform:scale(1.03)}
 html body #leadership .ld-g .ld-b{padding:34px 0 0;gap:8px}
 html body #leadership .ld-g .ld-b h3{font:400 clamp(26px,2.4vw,32px)/1.15 var(--fx-d,'Newsreader',serif);letter-spacing:-.01em;color:#101820}
 html body #leadership .ld-g .ld-b h3.ld-todo{color:#6A7A86;font-size:clamp(22px,2vw,26px)}
