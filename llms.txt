@@ -44,7 +44,6 @@ Website: https://fridrickcybertech.com/
 - [Enterprise Deal Readiness](https://fridrickcybertech.com/enterprise-deal-readiness.html): Get ready for an enterprise buyer's security review: clear scope, owners, evidence and exceptions, plus a readiness checklist to keep your deal moving.
 - [Investor & Board Cyber Diligence](https://fridrickcybertech.com/investor-board-diligence.html): Prepare your cyber exposure for investor diligence and board decisions, with a board briefing template and a list of the questions investors ask.
 - [Executive Briefings & Downloads](https://fridrickcybertech.com/security-readiness.html): Worksheets and guidance for board briefings, investor diligence and translating technical findings into decisions leadership can act on.
-- [Cyber Risk Resources & Deliverable Samples](https://fridrickcybertech.com/resources.html): Checklists, templates and illustrative deliverables for security reviews, evidence readiness and board reporting. Practical tools from FCT.
 
 ### Who FCT helps
 - [Cyber Risk Advisory for Startups & Scale-ups](https://fridrickcybertech.com/startups.html): Facing your first enterprise security review? Get one owner, one evidence set and answers you can stand behind. Cyber risk advisory for startups and scale-ups.

@@ -31,7 +31,6 @@
     ['Decision Defense', 'decision-defense.html', 'decision'],
     ['Risk Quantification', 'crq.html', 'crq'],
     ['Exposure Calculator', 'calculator.html', 'calc'],
-    ['Resources', 'resources.html', 'res'],
     ['Contact', 'contact.html', 'contact']
   ];
   function svg(n, cls) { return '<svg class="' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[n] + '</svg>'; }

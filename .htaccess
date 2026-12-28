@@ -55,6 +55,9 @@ RewriteRule ^(?:insights/|blog/)?virtual-ciso-guide-startups-2026/?$ /en/virtual
 RewriteRule ^(?:insights/|blog/)?why-every-startup-needs-cybersecurity-from-day-one/?$ /en/why-every-startup-needs-cybersecurity-from-day-one.html [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?why-startups-fail-security-reviews/?$ /en/why-startups-fail-security-reviews.html [R=301,L,NC]
 
+# Removed page: /resources.html -> Ebooks and guides
+RewriteRule ^resources(?:\.html)?/?$ /executive-briefings.html [R=301,L,NC]
+
 # ---- Only safe HTTP methods (blocks TRACE/TRACK/PUT/DELETE/CONNECT etc.) ------------------
 RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|POST|OPTIONS)$ [NC]
 RewriteRule ^ - [F,L]
