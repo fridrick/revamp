@@ -1202,3 +1202,6 @@ html body #leadership .ld-g .ld-band::after{background:linear-gradient(90deg,#BF
 @media (max-width:900px){html body #leadership .ld-g .ld-c,html body #leadership .ld-g .ld-c.ld-f{width:calc((100% - 28px)/2)}}
 @media (max-width:620px){html body #leadership .ld-g .ld-c,html body #leadership .ld-g .ld-c.ld-f{width:100%}}
 @media (prefers-reduced-motion:reduce){html body #leadership .ld-g .ld-c,html body #leadership .ld-g .ld-c::before,html body #leadership .ld-g .ld-ph img{transition:none}html body #leadership .ld-g .ld-c:hover,html body #leadership .ld-g .ld-c:hover .ld-ph img{transform:none}}
+.aq-more{max-width:1040px;margin:26px auto 0;padding:0 4px}
+.aq-more a{color:#054A16;font-weight:700;font-size:15px;letter-spacing:.02em;border-bottom:2px solid #00D929;padding-bottom:2px;text-decoration:none}
+.aq-more a:hover{color:#101820}
