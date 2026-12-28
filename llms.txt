@@ -34,42 +34,42 @@ Website: https://fridrickcybertech.com/
 - [Home](https://fridrickcybertech.com/): FRIDRICK CYBER TECH (Fredrick Cyber Tech): clear enterprise security reviews, answer buyer questionnaires and turn cyber risk into board-ready decisions.
 
 ### Advisory services
-- [Revenue Trust Sprint™](https://fridrickcybertech.com/revenue-trust-sprint.html): Stuck in an enterprise security review? A 1–2 week advisory sprint to clear buyer questionnaires and keep your B2B deal moving. Revenue Trust Sprint by FCT.
-- [Decision Defense Program](https://fridrickcybertech.com/decision-defense.html): Ongoing executive cyber-risk advisory linking security, business risk and financial exposure, so leaders can make and defend decisions. Not a traditional vCISO.
-- [CRQ & Trust Intelligence™](https://fridrickcybertech.com/crq.html): Cyber risk quantification that turns exposure into a financial range with stated assumptions. FAIR-based, delivered in 2–4 weeks for boards and insurers.
-- [CAOS™ Cyber Risk Advisory Operating System](https://fridrickcybertech.com/caos.html): CAOS, FCT's Cyber Risk Advisory Operating System, organises business context, risk scenarios and decisions. It supports advisory, and does not replace your SOC.
+- [Revenue Trust Sprint™](https://fridrickcybertech.com/revenue-trust-sprint.html): Stuck in an enterprise security review? A 1–2 week advisory sprint to clear buyer questionnaires and keep your B2B deal moving.
+- [Decision Defense Program](https://fridrickcybertech.com/decision-defense.html): Ongoing executive cyber-risk advisory linking security, business risk and financial exposure so leaders can defend decisions. Not a traditional vCISO.
+- [CRQ & Trust Intelligence™](https://fridrickcybertech.com/crq.html): Cyber risk quantification that turns exposure into a financial range with stated assumptions. FAIR-based, delivered in 2–4 weeks for boards.
+- [CAOS™ Cyber Risk Advisory Operating System](https://fridrickcybertech.com/caos.html): CAOS is FCT's Cyber Risk Advisory Operating System. It organises business context, risk scenarios and decisions, and does not replace your SOC.
 - [Cyber Financial Exposure Calculator](https://fridrickcybertech.com/calculator.html): Estimate your indicative annual cyber loss in business terms in under five minutes. A free, FAIR-informed exposure range you can take to leadership.
 
 ### Readiness guides
-- [Enterprise Deal Readiness](https://fridrickcybertech.com/enterprise-deal-readiness.html): Get ready for an enterprise buyer's security review: clear scope, owners, evidence and exceptions, plus a readiness checklist to keep your deal moving.
+- [Enterprise Deal Readiness](https://fridrickcybertech.com/enterprise-deal-readiness.html): Get ready for an enterprise buyer's security review: clear scope, owners, evidence and exceptions, plus a checklist to keep your deal moving.
 - [Investor & Board Cyber Diligence](https://fridrickcybertech.com/investor-board-diligence.html): Prepare your cyber exposure for investor diligence and board decisions, with a board briefing template and a list of the questions investors ask.
 - [Executive Briefings & Downloads](https://fridrickcybertech.com/security-readiness.html): Worksheets and guidance for board briefings, investor diligence and translating technical findings into decisions leadership can act on.
 
 ### Who FCT helps
-- [Cyber Risk Advisory for Startups & Scale-ups](https://fridrickcybertech.com/startups.html): Facing your first enterprise security review? Get one owner, one evidence set and answers you can stand behind. Cyber risk advisory for startups and scale-ups.
+- [Cyber Risk Advisory for Startups & Scale-ups](https://fridrickcybertech.com/startups.html): Facing your first enterprise security review? Get one owner, one evidence set and answers you can stand behind. Cyber risk advisory for startups.
 - [Cyber Risk Advisory for SMBs](https://fridrickcybertech.com/smb.html): Cyber risk advisory for small and mid-sized businesses: practical security and trust readiness, scoped to the request in front of you.
-- [Cyber Risk Advisory for B2B SaaS & Technology](https://fridrickcybertech.com/industries/saas.html): Win enterprise deals with clearer security answers. Questionnaire support, evidence readiness and risk prioritisation for B2B SaaS and technology companies.
-- [Cyber Risk Advisory for Fintech & Payments](https://fridrickcybertech.com/industries/fintech.html): Cyber risk advisory for fintech and payments: assurance for partner banks and customers, mapping services, data and dependencies to risk scenarios and evidence.
-- [Cyber Risk Advisory for Healthcare & Healthtech](https://fridrickcybertech.com/industries/healthcare.html): Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware cyber risk advisory for healthcare and healthtech teams.
-- [Cyber Risk Advisory for AI & Data Platforms](https://fridrickcybertech.com/industries/ai.html): Answer enterprise diligence on LLMs, RAG and data privacy. Cyber risk advisory on data access, model and supplier dependencies and assurance for AI products.
+- [Cyber Risk Advisory for B2B SaaS & Technology](https://fridrickcybertech.com/industries/saas.html): Win enterprise deals with clearer security answers. Questionnaire support, evidence readiness and risk prioritisation for B2B SaaS companies.
+- [Cyber Risk Advisory for Fintech & Payments](https://fridrickcybertech.com/industries/fintech.html): Cyber risk advisory for fintech and payments: assurance for partner banks and customers, with services and dependencies tied to risk scenarios.
+- [Cyber Risk Advisory for Healthcare & Healthtech](https://fridrickcybertech.com/industries/healthcare.html): Understand cyber and privacy risk around sensitive health data and digital services. Evidence-aware cyber risk advisory for healthtech teams.
+- [Cyber Risk Advisory for AI & Data Platforms](https://fridrickcybertech.com/industries/ai.html): Answer enterprise diligence on LLMs, RAG and data privacy. Cyber risk advisory on data access, model and supplier dependencies for AI products.
 - [Cyber Risk Advisory for Manufacturing & Industrial](https://fridrickcybertech.com/industries/manufacturing.html): Protect operational continuity, IP and supply-chain trust. Business-led cyber risk advisory for manufacturers facing customer and supplier scrutiny.
 
 ### Evidence and comparison
 - [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer scrutiny into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.
 - [Evidence & Results](https://fridrickcybertech.com/proof.html): See client results in their own words, and the evidence standard FRIDRICK CYBER TECH uses to keep every claim traceable.
-- [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint, and find what fits.
+- [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint.
 - [Advisory FAQ](https://fridrickcybertech.com/advisory-faq.html): Straight answers on security reviews, procurement pressure and cyber risk decisions: pricing, timelines, SOC 2, CRQ and more. Find yours fast.
-- [Trust Center](https://fridrickcybertech.com/trust-center.html): How FCT handles confidential information, evidence and engagement security. Request current, approved details, and keep sensitive files out of public forms.
+- [Trust Center](https://fridrickcybertech.com/trust-center.html): How FCT handles confidential information, evidence and engagement security. Request approved details and keep sensitive files off public forms.
 
 ### Company
-- [About FRIDRICK CYBER TECH](https://fridrickcybertech.com/about.html): Meet FRIDRICK CYBER TECH: our vision, mission and T.R.U.S.T. values, and how our business-led cyber risk advisory helps leaders decide with confidence.
+- [About FRIDRICK CYBER TECH](https://fridrickcybertech.com/about.html): Meet FRIDRICK CYBER TECH: our vision, mission and T.R.U.S.T. values, and how business-led cyber risk advisory helps leaders decide confidently.
 - [Leadership & Team](https://fridrickcybertech.com/leadership.html): Meet the FCT leadership team, the senior certified advisory team and the CAOS team, and see who owns what across every engagement.
 - [FCT Delivery Team](https://fridrickcybertech.com/delivery-team.html): See how FCT delivers: the roles, review steps and accountability behind every advisory engagement, from scoping to the executive readout.
-- [Awards & Recognition](https://fridrickcybertech.com/awards.html): Startup Clarity Challenge Award 2026: recognition for FRIDRICK CYBER TECH's structured execution, problem clarity and a disciplined go-to-market method.
+- [Awards & Recognition](https://fridrickcybertech.com/awards.html): Startup Clarity Challenge Award 2026: recognition for FRIDRICK CYBER TECH's structured execution, problem clarity and disciplined go-to-market method.
 - [Careers at FRIDRICK CYBER TECH](https://fridrickcybertech.com/careers.html): Join FRIDRICK CYBER TECH and work on business-led cyber-risk decisions. See how we work, what we value and which advisory and delivery roles are open.
-- [Partner with FCT](https://fridrickcybertech.com/partners.html): Partner with FRIDRICK CYBER TECH: a programme for channel partners, MSSPs/MSPs, IT service providers, cyber insurance brokers and VC/PE platform teams.
-- [FRIDRICK Cyber Risk Series](https://fridrickcybertech.com/podcast.html): FRIDRICK Cyber Risk Series: executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs on risk and exposure.
-- [Contact FRIDRICK CYBER TECH](https://fridrickcybertech.com/contact.html): Talk to a FRIDRICK CYBER TECH advisor in confidence about a buyer security review, investor diligence or a cyber risk decision. Share the context and we reply.
+- [Partner with FCT](https://fridrickcybertech.com/partners.html): Partner with FRIDRICK CYBER TECH: a programme for channel partners, MSSPs/MSPs, IT service providers, cyber insurance brokers and VC/PE teams.
+- [FRIDRICK Cyber Risk Series](https://fridrickcybertech.com/podcast.html): FRIDRICK Cyber Risk Series: executive conversations where cyber risk meets business decisions. Watch episodes and get companion briefs.
+- [Contact FRIDRICK CYBER TECH](https://fridrickcybertech.com/contact.html): Talk to a FRIDRICK CYBER TECH advisor in confidence about a buyer security review, investor diligence or a cyber risk decision. We reply fast.
 
 
 
