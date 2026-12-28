@@ -1362,3 +1362,14 @@ html body .rz-hero .cr-vis.cr-vis--blob::before{display:block;content:"";positio
 html body .rz-hero .cr-vis.cr-vis--blob::after{display:block;content:"";position:absolute;z-index:-2;inset:14% 0 0 0;width:auto;height:auto;left:-3%;right:-1%;bottom:-3%;border-radius:46% 54% 60% 40% / 56% 44% 56% 44%;background:linear-gradient(160deg,#00D929,#07651F);opacity:.9;animation:none}
 html body .rz-hero .cr-vis.cr-vis--blob svg{position:relative;z-index:1}
 html body .aw-gal.aw-car .aw-ph.aw-full img{object-fit:contain;object-position:center;background:transparent}
+
+/* QA fixes: blog tables scroll inside their wrapper; About T.R.U.S.T. tabs fit narrow screens */
+html body .bw-main{min-width:0}
+html body .table-wrapper{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.2em 0}
+html body .table-wrapper table{min-width:520px}
+html body .ab-tr{grid-template-columns:repeat(5,minmax(0,1fr))}
+html body .ab-tt{min-width:0;overflow:hidden}
+@media(max-width:420px){html body .ab-tt{padding:14px 2px}html body .ab-tt span{font-size:9.5px;letter-spacing:0;overflow-wrap:anywhere}}
+/* Careers: keep hero caption clear of the overlapping feature cards */
+html body .rz-hero:has(+ .cr-ft){padding-bottom:104px}
+@media(max-width:900px){html body .cr-badge{font-size:10px;width:72px;height:72px}html body .cr-badge b{font-size:28px}}
