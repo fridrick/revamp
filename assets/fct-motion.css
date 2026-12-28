@@ -1553,3 +1553,24 @@ html body dialog.rz-dlg p,html body dialog.rz-dlg label,html body dialog.rz-dlg 
 html body dialog.rz-dlg label{color:#101820}
 html body .eb-dl{padding-top:16px}
 html body .eb-body{gap:10px}
+
+/* Case studies hero: scenario tabs in a tidy grid (no cramped or clipped labels) */
+html body .cs2-hero-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 6px}
+html body .cs2-hero-tabs button{flex:none;min-height:46px;padding:8px 10px;font:600 13.5px/1.25 var(--fx-b);text-align:center;white-space:normal;overflow-wrap:anywhere;border-radius:6px}
+@media(max-width:420px){html body .cs2-hero-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Mobile: keep the hero card ornaments from covering the card text */
+@media (max-width: 600px) {
+  html body .rz-hero .rz-card:not(.ct-card):not(.hv)::before,
+  html body .rz-hero .pg-vis::before,
+  html body .rz-hero .tc-vis::before,
+  html body .rz-hero .cr-vis::before { width: 54px; height: 54px; right: -6px; bottom: -34px; }
+  html body .rz-hero .rz-card:not(.ct-card)::after,
+  html body .rz-hero .pg-vis::after,
+  html body .rz-hero .tc-vis::after,
+  html body .rz-hero .cr-vis::after { left: 16px; bottom: -32px; }
+  html body .rz-hero .rz-card:not(.ct-card),
+  html body .rz-hero .pg-vis,
+  html body .rz-hero .tc-vis,
+  html body .rz-hero .cr-vis { margin-bottom: 52px; }
+}
