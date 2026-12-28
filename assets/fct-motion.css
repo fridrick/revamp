@@ -1223,6 +1223,8 @@ html body #leadership .ld-g .ld-badge img{position:static;width:24px;height:auto
 html body #leadership .ld-g .ld-b{padding-top:40px}
 @media (prefers-reduced-motion:reduce){html body #leadership .ld-g .ld-ph img,html body #leadership .ld-g .ld-ph::after{transition:none}html body #leadership .ld-g .ld-c:hover .ld-ph img,html body #leadership .ld-g .ld-c:hover .ld-ph::after{transform:rotateY(9deg) rotateX(2deg)}}
 
+/* Leadership: floating chips removed */
+html body #leadership .ld-g .ld-chip{display:none!important}
 /* About: founder portrait in layered-shape frame */
 html body .ab-fp{position:relative;width:100%;max-width:420px;aspect-ratio:1/1.08;padding:8% 0 0 8%;border-radius:28px;background:linear-gradient(160deg,#0B1F3F,#0A2E5C 60%,#0C3C7A);overflow:hidden;box-shadow:0 30px 60px -34px rgba(0,0,0,.8)}
 html body .ab-fp .ab-fs{position:absolute;display:block}
@@ -1233,3 +1235,11 @@ html body .ab-fp img.ab-ph{position:relative;z-index:2;width:84%;height:84%;obje
 html body .ab-fp .ab-fb{position:absolute;z-index:3;left:5%;bottom:5%;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 22px -8px rgba(0,0,0,.6)}
 html body .ab-fp .ab-fb img{width:26px;height:auto}
 @media(max-width:1000px){html body .ab-fp{margin:0 auto}}
+/* Leadership: align advisor cards (name and role lines) */
+html body #leadership .ld-g .ld-band ~ .ld-c .ld-b h3{min-height:2.3em}
+html body #leadership .ld-g .ld-band ~ .ld-c .ld-b .ld-r{min-height:2.7em;align-items:flex-start}
+@media(max-width:900px){html body #leadership .ld-g .ld-band ~ .ld-c .ld-b h3,html body #leadership .ld-g .ld-band ~ .ld-c .ld-b .ld-r{min-height:0}}
+/* About: founder portrait, clean premium frame (overrides layered-shape version) */
+html body .ab-fp{aspect-ratio:auto;padding:10px;max-width:400px;border-radius:26px;background:linear-gradient(150deg,rgba(0,217,41,.85),rgba(0,217,41,.12) 45%,rgba(120,170,200,.4));overflow:visible;box-shadow:0 34px 70px -30px rgba(0,217,41,.45),0 24px 50px -28px rgba(0,0,0,.8)}
+html body .ab-fp img.ab-ph{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:18px;border:0;box-shadow:none;background:#0B1F3F}
+html body .ab-fp .ab-fs,html body .ab-fp .ab-fb{display:none}
