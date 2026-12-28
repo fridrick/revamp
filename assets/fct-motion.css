@@ -1574,4 +1574,3 @@ html body .cs2-hero-tabs button{flex:none;min-height:46px;padding:8px 10px;font:
   html body .rz-hero .tc-vis,
   html body .rz-hero .cr-vis { margin-bottom: 52px; }
 }
-@media(min-width:1001px){html body .dd-facts{grid-template-columns:repeat(3,1fr)}}
