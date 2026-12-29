@@ -3205,3 +3205,63 @@ html body .ex-r .ex-t{color:#fff!important}
 html body .ex-btm--l{justify-content:flex-start}
 html body .ex-btn--d{background:linear-gradient(#2B2B2B,#0F0F0F);color:#fff;box-shadow:0 10px 22px -10px rgba(0,0,0,.6)}
 html body .ex-btn--d:hover{background:#1c1c1c}
+
+/* ===== Decision Defense: "How it differs" as a Venn comparison (dark rows | VS circles | green rows) ===== */
+html body .dd-vn{max-width:1100px;margin:clamp(24px,4vw,40px) auto 0;display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,30%,340px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:clamp(36px,5vw,64px);row-gap:18px;align-items:stretch}
+html body .dd-vh{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:600 17px/1.2 var(--fx-b,system-ui);color:#101820}
+html body .dd-vh span{padding:4px 11px;border-radius:999px;font:700 11px var(--fx-b,system-ui);letter-spacing:.14em;text-transform:uppercase;background:#E8EEF3;color:#475569}
+html body .dd-vh--b{grid-column:3;grid-row:1}
+html body .dd-vh--b span{background:#00D639;color:#04230F}
+html body .dd-vh--a{grid-column:1;grid-row:1}
+html body .dd-vc{margin:0;padding:0;list-style:none;display:grid;grid-auto-rows:1fr;gap:16px;position:relative;grid-row:2}
+html body .dd-vc--a{grid-column:1}
+html body .dd-vc--b{grid-column:3}
+html body .dd-vc li{position:relative;display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:12px;min-height:76px;box-shadow:0 18px 30px -22px rgba(16,24,32,.6)}
+html body .dd-vc--a li{background:#353F48;color:#fff;justify-content:space-between}
+html body .dd-vc--b li{background:#00D639;color:#04230F;flex-direction:row-reverse;justify-content:space-between}
+html body .dd-vc .vt{display:grid;gap:3px;min-width:0}
+html body .dd-vc .vt b{font:600 16px/1.25 var(--fx-b,system-ui)}
+html body .dd-vc .vt em{font:400 14px/1.4 var(--fx-b,system-ui);font-style:normal;opacity:.85}
+html body .dd-vc .ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#353F48}
+html body .dd-vc--b .ic{background:#04230F;color:#7DF29A}
+html body .dd-vc .ic svg{width:18px;height:18px}
+/* connector brackets */
+html body .dd-vc li::after{content:"";position:absolute;top:50%;width:clamp(18px,2.6vw,32px);height:1px;background:#B9C2CB}
+html body .dd-vc--a li::after{left:100%}
+html body .dd-vc--b li::after{right:100%}
+html body .dd-vc::before{content:"";position:absolute;top:calc(12.5% + 0px);bottom:calc(12.5% + 0px);width:1px;background:#B9C2CB}
+html body .dd-vc--a::before{left:calc(100% + clamp(18px,2.6vw,32px))}
+html body .dd-vc--b::before{right:calc(100% + clamp(18px,2.6vw,32px))}
+/* venn */
+html body .dd-vm{grid-column:2;grid-row:1/3;position:relative;align-self:center;width:100%;aspect-ratio:1.5/1;min-height:0}
+html body .dd-vm .c1,html body .dd-vm .c2{position:absolute;top:0;width:66%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}
+html body .dd-vm .c1{left:0;background:rgba(84,94,106,.86);padding-right:30%}
+html body .dd-vm .c2{right:0;background:rgba(0,214,57,.72);padding-left:30%;mix-blend-mode:multiply}
+html body .dd-vm i{font:700 clamp(12px,1.25vw,15px)/1.2 var(--fx-b,system-ui);font-style:normal;text-transform:uppercase;letter-spacing:.06em;text-align:center;color:#fff}
+html body .dd-vm .c2 i{color:#04230F}
+html body .dd-vm b{position:absolute;left:50%;top:33%;transform:translate(-50%,0);font:800 clamp(22px,2.6vw,32px) var(--fx-b,system-ui);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+@media (max-width:900px){
+html body .dd-vn{grid-template-columns:minmax(0,1fr);row-gap:14px}
+html body .dd-vm{grid-column:1;grid-row:1;max-width:340px;margin:0 auto 8px}
+html body .dd-vh--a{grid-column:1;grid-row:2;margin-top:6px}
+html body .dd-vc--a{grid-column:1;grid-row:3}
+html body .dd-vh--b{grid-column:1;grid-row:4;margin-top:14px}
+html body .dd-vc--b{grid-column:1;grid-row:5}
+html body .dd-vc li::after,html body .dd-vc::before{display:none}
+html body .dd-vc li{min-height:0;padding:14px 16px}
+}
+html body .dd-vc--b li{justify-content:flex-start;gap:14px}
+html body .dd-vc--b .vt{text-align:left}
+
+/* Small phones: grid columns may shrink below their content (stops 360px overflow) */
+@media (max-width:640px){
+html body .eb-sub,html body .ns-wrap,html body .pd-mag{grid-template-columns:minmax(0,1fr)}
+html body .eb-sub>*,html body .ns-wrap>*,html body .pd-mag>*{min-width:0}
+html body .eb-form,html body .ns-form{max-width:100%}
+html body .eb-form input,html body .ns-form input{min-width:0;max-width:100%}
+}
+/* Home hero: widen on large monitors like the other heroes */
+@media (min-width:1700px){html body section.hz .fx-wrap.hz-grid{max-width:none;width:min(1520px,calc(100% - 200px))}}
+@media (min-width:2200px){html body section.hz .fx-wrap.hz-grid{width:min(1800px,calc(100% - 320px))}}
+/* Industry hero headings scale up on large monitors like the other pages */
+@media (min-width:1700px){html body .rz-hero .rz-title.ix-title{font-size:clamp(46px,2.5vw,66px);max-width:22ch}}
