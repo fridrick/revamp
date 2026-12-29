@@ -2512,3 +2512,45 @@ html body section.hz .hz-sub{font-size:17px;max-width:none}
 @media (min-width:1001px){
 html body section.hz .ib{--e:min(64px,4vw);width:calc(100% + 28px + var(--e));margin-left:-28px;margin-right:calc(-1 * var(--e));justify-self:start}
 }
+
+/* ---- Desktop mega menu: compact floating glass card (not full width), soft green glow ---- */
+@media (min-width:1101px){
+  html body header#siteHeader .nav-item > .mega-panel{
+    position:absolute!important;top:calc(100% + 10px)!important;left:50%!important;right:auto!important;translate:-50% 0;
+    width:max-content!important;max-width:min(1120px,calc(100vw - 48px))!important;
+    border:1px solid rgba(125,255,166,.26)!important;border-radius:26px!important;
+    background:
+      radial-gradient(520px 260px at 0 0,rgba(0,217,41,.18),transparent 70%),
+      radial-gradient(420px 240px at 100% 100%,rgba(0,217,41,.10),transparent 70%),
+      linear-gradient(150deg,rgba(28,40,36,.8),rgba(12,18,22,.72))!important;
+    -webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6);
+    box-shadow:0 1px 0 rgba(255,255,255,.14) inset,0 0 0 1px rgba(255,255,255,.04) inset,0 44px 90px -30px rgba(0,0,0,.85),0 0 80px -20px rgba(0,217,41,.38)!important;
+  }
+  html body header#siteHeader .mega-panel .mega-columns{display:grid;gap:4px;margin:0;max-width:none;padding:20px 20px 22px;max-height:calc(100vh - 150px);overflow-y:auto;grid-template-columns:repeat(var(--cols,3),minmax(230px,270px));scrollbar-width:thin;scrollbar-color:rgba(125,255,166,.4) transparent}
+  html body header#siteHeader .mega-panel .mm-col{position:relative;padding:4px 10px;gap:2px}
+  html body header#siteHeader .mega-panel .mm-col + .mm-col::before{content:"";position:absolute;left:-2px;top:10px;bottom:10px;width:1px;background:linear-gradient(180deg,transparent,rgba(125,255,166,.28),transparent)}
+  html body header#siteHeader .mega-panel .mm-heading{margin:0 0 6px;padding:2px 12px 8px;border-bottom:0;color:#7DFFA6;font-size:10.5px;letter-spacing:.18em}
+  html body header#siteHeader .mega-panel .mm-item{margin:0!important;padding:11px 12px!important;border:1px solid transparent;border-radius:14px!important;transition:background .2s,border-color .2s,transform .2s,box-shadow .2s}
+  html body header#siteHeader .mega-panel .mm-item:hover,html body header#siteHeader .mega-panel .mm-item:focus-visible{background:rgba(255,255,255,.075)!important;border-color:rgba(125,255,166,.3);transform:translateX(3px);box-shadow:0 0 28px -10px rgba(0,217,41,.55)}
+  html body header#siteHeader .mega-panel .mm-desc{font-size:13px;line-height:1.5;color:#c3ced6}
+  html body header#siteHeader .mega-panel .mm-feature{margin:2px 0 0;padding:20px;border:1px solid rgba(125,255,166,.32)!important;border-radius:18px!important;background:linear-gradient(160deg,rgba(0,217,41,.16),rgba(255,255,255,.04))!important;box-shadow:0 1px 0 rgba(255,255,255,.12) inset}
+}
+@media (min-width:1101px){
+  html body header#siteHeader .mega-panel .mm-feature .fx-btn{white-space:normal!important;max-width:100%;padding:0 14px!important;letter-spacing:.04em!important;text-align:center;font-size:12px}
+}
+
+/* ---- Desktop mega menu v2: anchored under its own trigger, solid header colour, no overlap ---- */
+@media (min-width:1101px){
+  html body header#siteHeader .nav-links > .nav-item.has-dropdown{position:relative!important}
+  html body header#siteHeader .nav-item > .mega-panel{
+    left:0!important;translate:none!important;top:calc(100% + 6px)!important;
+    background:#0A1014!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+    border:1px solid rgba(125,255,166,.2)!important;border-radius:18px!important;
+    box-shadow:0 30px 60px -28px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.03) inset!important;
+    transition:none!important;
+  }
+  html body header#siteHeader .nav-item:not(.is-open) > .mega-panel{display:none!important}
+  html body header#siteHeader .nav-item.is-open > .mega-panel{display:block!important}
+  html body header#siteHeader .mega-panel .mm-item:hover,html body header#siteHeader .mega-panel .mm-item:focus-visible{background:rgba(255,255,255,.05)!important;box-shadow:none}
+  html body header#siteHeader .mega-panel .mm-feature{background:rgba(0,217,41,.08)!important}
+}
