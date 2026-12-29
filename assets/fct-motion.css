@@ -1827,3 +1827,34 @@ html body .mt .mt-trust{margin-top:36px;padding:16px 20px;border:1px dashed rgba
 html body .mt .mt-trust p{margin:0;font-size:15px;line-height:1.55;color:#33423a;max-width:90ch}
 html body .mt .mt-trust a{color:#0A7F2E;font-weight:700}
 @media (max-width:900px){html body .mt .mt-trust{margin-top:14px;padding:10px 12px}html body .mt .mt-trust p{font-size:12.5px;line-height:1.4}}
+
+/* Home methodology: compact T.R.U.S.T. strip + difference band */
+html body .mt .mt-trust2{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px 20px;border:1px solid rgba(10,127,46,.25);border-radius:12px;background:linear-gradient(90deg,rgba(0,217,41,.07),rgba(255,255,255,0))}
+html body .mt .mt-t2k{margin:0;font-size:13px;color:#44525a}
+html body .mt .mt-t2k span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#0A7F2E;margin-right:4px}
+html body .mt .mt-t2k b{margin:0 8px;color:#9aa9a0}
+html body .mt .mt-t2k a{font-weight:700;color:#0A7F2E}
+html body .mt .mt-t2c{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+html body .mt .mt-t2c li{display:flex;align-items:center;gap:7px;padding:4px 12px 4px 4px;border-radius:999px;background:#fff;border:1px solid rgba(10,127,46,.22);font-size:12.5px;font-weight:600;color:#1d3a28}
+html body .mt .mt-t2c li b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#0A7F2E;color:#fff;font-size:12px}
+html body .mt .mt-diff2{margin-top:16px;display:grid;grid-template-columns:1fr 1fr 1.5fr auto;gap:0;align-items:stretch;border-radius:14px;overflow:hidden;background:#0F1A16;color:#dfe9e3}
+html body .mt .mt-d2c{padding:20px 22px;border-right:1px solid rgba(255,255,255,.08)}
+html body .mt .mt-d2c span{display:block;margin-bottom:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8fa299}
+html body .mt .mt-d2c p{margin:0;font-size:15px;line-height:1.45;color:#c9d6cf}
+html body .mt .mt-d2f{background:linear-gradient(135deg,rgba(0,217,41,.18),rgba(0,217,41,.05))}
+html body .mt .mt-d2f span{color:#7DFFA6}
+html body .mt .mt-d2f p{color:#fff;font-weight:600}
+html body .mt .mt-diff2 .fx-btn{align-self:center;margin:0 20px;white-space:nowrap}
+@media (max-width:1000px){html body .mt .mt-diff2{grid-template-columns:1fr 1fr}html body .mt .mt-d2f{grid-column:1/-1;border-right:0}html body .mt .mt-diff2 .fx-btn{grid-column:1/-1;margin:14px 20px;justify-content:center}}
+@media (max-width:900px){
+  html body .mt .mt-trust2{margin-top:14px;padding:10px 12px;gap:8px}
+  html body .mt .mt-t2k{font-size:12px}
+  html body .mt .mt-t2c{gap:5px}
+  html body .mt .mt-t2c li{font-size:11px;padding:3px 9px 3px 3px;gap:5px}
+  html body .mt .mt-t2c li b{width:20px;height:20px;font-size:11px}
+  html body .mt .mt-diff2{margin-top:10px}
+  html body .mt .mt-d2c{padding:12px 14px}
+  html body .mt .mt-d2c span{font-size:9.5px;margin-bottom:3px}
+  html body .mt .mt-d2c p{font-size:12px}
+  html body .mt .mt-diff2 .fx-btn{margin:10px 14px 14px;min-height:44px}
+}
