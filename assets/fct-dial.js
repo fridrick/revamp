@@ -84,7 +84,7 @@
   root.setAttribute('aria-label', 'Quick navigation');
   var lis = items.map(function (it, i) {
     var cur = it[1] === here ? ' aria-current="page"' : '';
-    return '<li style="--i:' + (items.length - 1 - i) + '" data-i="' + i + '"><a class="fd-link" href="' + base + it[1] + '"' + cur + '>' + svg(it[2]) + '<span>' + it[0] + '</span></a></li>';
+    return '<li style="--i:' + (items.length - 1 - i) + '" data-i="' + i + '"><a class="fd-link" href="' + base + (it[1] === 'index.html' ? '' : it[1]) + '"' + cur + '>' + svg(it[2]) + '<span>' + it[0] + '</span></a></li>';
   }).join('');
   root.innerHTML =
     '<div class="fd-scrim" aria-hidden="true"></div><div class="fd-tip" aria-hidden="true"></div>' +
