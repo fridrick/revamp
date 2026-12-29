@@ -3277,3 +3277,4 @@ html body .ab-fp:hover::before{transition:transform .5s ease}
 html body .ab-fd .nm{margin-top:26px}
 @media (max-width:1000px){html body .ab-fp{margin-left:auto;margin-right:auto}}
 @media (prefers-reduced-motion:reduce){html body .ab-fp img.ab-ph,html body .ab-fp::before{transition:none}}
+@media (max-width:1000px){html body .ab-fd>div:first-child{text-align:center}}
