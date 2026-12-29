@@ -3268,3 +3268,12 @@ html body .eb-form input,html body .ns-form input{min-width:0;max-width:100%}
 /* Home "Review process" strip: centred */
 html body .ps .fx-wrap{justify-content:center;text-align:center}
 html body .ps .ps-items{justify-content:center}
+/* About founder portrait: smaller, pop-out 3D card (head breaks out of the frame) */
+html body .ab-fp{position:relative;width:100%;max-width:250px;padding:0;margin:44px 0 0;aspect-ratio:auto;background:none;border-radius:0;overflow:visible;box-shadow:none;perspective:900px;filter:drop-shadow(0 26px 22px rgba(0,0,0,.55)) drop-shadow(0 0 26px rgba(0,217,41,.22))}
+html body .ab-fp::before{content:"";position:absolute;z-index:1;left:-8px;right:-8px;bottom:-8px;top:calc(25% - 8px);border-radius:30px;background:linear-gradient(150deg,#00D929,#0E5A22 45%,#3E5260);transform:rotateY(-9deg) rotateX(3deg);transform-origin:50% 100%}
+html body .ab-fp img.ab-ph{position:relative;z-index:2;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:0 0 22px 22px;background:transparent;transform:rotateY(-9deg) rotateX(3deg);transform-origin:50% 100%;transition:transform .5s ease;clip-path:polygon(0 100%,0 31%,1.5% 27.5%,4% 25.6%,8% 25%,13% 23%,15% 14%,22% 6%,36% 1.5%,52% 0,68% 2%,82% 7%,89% 16%,92% 24%,94% 25%,97% 26%,98.5% 27.5%,100% 31%,100% 100%)}
+html body .ab-fp:hover img.ab-ph,html body .ab-fp:hover::before{transform:rotateY(-2deg) rotateX(0)}
+html body .ab-fp:hover::before{transition:transform .5s ease}
+html body .ab-fd .nm{margin-top:26px}
+@media (max-width:1000px){html body .ab-fp{margin-left:auto;margin-right:auto}}
+@media (prefers-reduced-motion:reduce){html body .ab-fp img.ab-ph,html body .ab-fp::before{transition:none}}
