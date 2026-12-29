@@ -2508,3 +2508,7 @@ html body section.hz{padding:96px 0 48px}
 html body section.hz .hz-title{max-width:none;font-size:clamp(34px,9vw,48px)}
 html body section.hz .hz-sub{font-size:17px;max-width:none}
 }
+/* Home iceberg: slightly larger than the standard visual column; text column and type unchanged */
+@media (min-width:1001px){
+html body section.hz .ib{--e:min(64px,4vw);width:calc(100% + 28px + var(--e));margin-left:-28px;margin-right:calc(-1 * var(--e));justify-self:start}
+}
