@@ -2342,3 +2342,35 @@ html body .mr{display:none}
 }
 @keyframes mrPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.6}}
 @media (prefers-reduced-motion:reduce){html body .mr .mr-n{animation:none}}
+
+/* ===== Exposure: premium pair (threat card / dependency card joined by a hub) ===== */
+html body section#exposure.ix{background:radial-gradient(900px 380px at 50% 0,rgba(0,214,57,.08),transparent 65%),linear-gradient(180deg,#fff,#f1f7f3)}
+@media (min-width:1001px){
+  html body #exposure .ix-grid.ix-two{grid-template-columns:minmax(0,1fr) 170px minmax(0,1fr)}
+  html body #exposure .ix-s svg{max-height:260px}
+  html body #exposure .ix-s .ix-hr{transform-box:fill-box;transform-origin:center;animation:ixSpin 40s linear infinite}
+  html body #exposure .ix-s .ix-hl{animation:ixDash 2.4s linear infinite}
+  html body #exposure .ix-s .ix-s1,html body #exposure .ix-s .ix-s2{animation:none}
+}
+@keyframes ixSpin{to{transform:rotate(360deg)}}
+@keyframes ixDash{to{stroke-dashoffset:-20}}
+@media (prefers-reduced-motion:reduce){html body #exposure .ix-s .ix-hr,html body #exposure .ix-s .ix-hl{animation:none}}
+html body #exposure .ix-grid.ix-two .ix-c{padding:36px 34px 32px;border-radius:22px;transition:transform .35s,box-shadow .35s}
+html body #exposure .ix-grid.ix-two .ix-c:hover{transform:translateY(-5px)}
+html body #exposure .ix-c ul li{padding-left:34px;font-size:15.5px;line-height:1.55}
+/* threat card (dark) */
+html body #exposure .ix-i-risk{background:radial-gradient(120% 90% at 0 0,rgba(255,138,92,.14),transparent 55%),linear-gradient(160deg,#111e18,#09110d);border:1px solid rgba(255,255,255,.08);box-shadow:0 40px 70px -40px rgba(0,0,0,.7)}
+html body #exposure .ix-i-risk::before{background:linear-gradient(90deg,#ff8a5c,#ffc27a)!important;height:4px}
+html body #exposure .ix-i-risk h3{color:#fff!important;letter-spacing:.14em}
+html body #exposure .ix-i-risk h3::before{background-color:rgba(255,138,92,.16)!important}
+html body #exposure .ix-i-risk ul li{color:#d5e0da}
+html body #exposure .ix-i-risk ul li::before{content:""!important;top:.55em;left:4px;width:9px;height:9px;border-radius:50%;background:#ff8a5c!important;box-shadow:0 0 0 5px rgba(255,138,92,.18)}
+html body #exposure .ix-i-risk ul li+li{padding-top:14px;border-top:1px dashed rgba(255,255,255,.1)}
+html body #exposure .ix-i-risk ul li+li::before{top:calc(.55em + 14px)}
+html body #exposure .ix-i-risk ul{gap:14px}
+/* dependency card (light) */
+html body #exposure .ix-i-dep{background:linear-gradient(160deg,#fff,#eef7f1);border:1px solid rgba(10,127,46,.16);box-shadow:0 40px 70px -44px rgba(10,60,30,.5)}
+html body #exposure .ix-i-dep ul li+li{padding-top:14px;border-top:1px dashed rgba(10,40,20,.12)}
+html body #exposure .ix-i-dep ul li+li::before{top:calc(.1em + 14px)}
+html body #exposure .ix-i-dep ul{gap:14px}
+@media (max-width:1000px){html body #exposure .ix-grid.ix-two .ix-c{padding:26px 22px}}
