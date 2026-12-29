@@ -2946,3 +2946,5 @@ html body .ct-next .ct-flow li::before{width:70%;height:150px}
 html body .ct-next .ct-flow h3{font-size:18px}
 html body .ct-next .ct-flow p{font-size:14px}
 }
+/* About vision/mission cards reuse the class "tx"; neutralise the home transformation section styles there */
+html body .vm-c .tx{position:static;overflow:visible;padding:0;background:none;color:inherit}
