@@ -2283,3 +2283,9 @@ html body .pf-diff .mt-d2f{border-right:0;background:linear-gradient(135deg,rgba
 html body .pf-diff .mt-d2f span{color:#7DFFA6}
 html body .pf-diff .mt-d2f p{color:#fff;font-weight:600}
 @media (max-width:800px){html body .pf-diff{grid-template-columns:1fr}html body .pf-diff .mt-d2c{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* Home contact block: keep columns inside the viewport on small screens (hCaptcha widget is ~300px wide) */
+@media (max-width:900px){html body .ct{grid-template-columns:minmax(0,1fr)!important}html body .ct-l,html body .ct-r,html body .ctc{min-width:0;max-width:100%}html body .ctc .fct-captcha{max-width:100%;overflow:hidden}}
+@media (max-width:700px){html body .ct-logo{display:none}}
+html body .tg-cta .tg-one{display:block;margin-top:4px;font-size:13px;font-weight:400;line-height:1.4;color:#5b6a62}
+@media (min-width:1001px){html body .tg-cta .tg-one{white-space:nowrap}}
