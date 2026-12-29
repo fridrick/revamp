@@ -2289,3 +2289,56 @@ html body .pf-diff .mt-d2f p{color:#fff;font-weight:600}
 @media (max-width:700px){html body .ct-logo{display:none}}
 html body .tg-cta .tg-one{display:block;margin-top:4px;font-size:13px;font-weight:400;line-height:1.4;color:#5b6a62}
 @media (min-width:1001px){html body .tg-cta .tg-one{white-space:nowrap}}
+
+/* ===== Exposure: problem / dependency pair joined by an S-arrow ===== */
+html body .ix .ix-grid.ix-two{align-items:stretch}
+html body .ix .ix-s{display:none}
+@media (min-width:1001px){
+  html body .ix .ix-grid.ix-two{grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);gap:0}
+  html body .ix .ix-s{display:flex;align-items:center;justify-content:center;padding:0 6px}
+  html body .ix .ix-s svg{width:100%;height:auto;max-height:300px;overflow:visible}
+  html body .ix .ix-s .ix-s1,html body .ix .ix-s .ix-s2{animation:ixSPulse 4.5s ease-in-out infinite}
+  html body .ix .ix-s .ix-s2{animation-delay:-2.25s}
+  html body .ix .ix-grid.ix-two .ix-c{padding:34px 32px 30px}
+  html body .ix .ix-grid.ix-two .ix-c h3{font-size:15px;margin-bottom:22px}
+  html body .ix .ix-grid.ix-two .ix-c ul{gap:14px}
+  html body .ix .ix-grid.ix-two .ix-i-risk::before{background:linear-gradient(90deg,#0F1A16,#3a4a42)}
+  html body .ix .ix-grid.ix-two .ix-i-risk h3{color:#0F1A16}
+}
+@keyframes ixSPulse{0%,100%{opacity:.78}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){html body .ix .ix-s .ix-s1,html body .ix .ix-s .ix-s2{animation:none}}
+@media (max-width:1000px){html body .ix .ix-grid.ix-two{grid-template-columns:minmax(0,1fr);gap:18px}}
+
+/* ===== Methodology panel: aligned numbered steps with arrow connectors ===== */
+@media (min-width:1001px){
+  html body section#method .ix-m ol{gap:0;grid-template-columns:repeat(5,minmax(0,1fr))}
+  html body section#method .ix-m li{position:relative;display:grid;grid-template-rows:auto 1fr;gap:16px;padding:4px 26px 4px 0;border:0}
+  html body section#method .ix-m li:first-child{padding-left:0}
+  html body section#method .ix-m li+li{padding-left:0}
+  html body section#method .ix-m li b{position:relative;z-index:1;width:44px;height:44px;font-size:16px;box-shadow:0 0 0 7px rgba(0,214,57,.14)}
+  html body section#method .ix-m li:not(:last-child)::after{content:"";position:absolute;top:21px;left:64px;right:14px;width:auto;height:2px;clip-path:none;background:linear-gradient(90deg,rgba(0,214,57,.7),rgba(0,214,57,.2))}
+  html body section#method .ix-m li:not(:last-child)::before{content:"";position:absolute;top:14px;right:6px;border-left:11px solid #00D639;border-top:8px solid transparent;border-bottom:8px solid transparent}
+  html body section#method .ix-m li strong{display:block;margin-bottom:6px;font-size:15px;letter-spacing:.1em;text-transform:uppercase}
+  html body section#method .ix-m li span{display:block}
+}
+@media (max-width:1000px){
+  html body section#method .ix-m li{grid-template-columns:40px 1fr;gap:14px;align-items:start;position:relative;padding-bottom:6px}
+  html body section#method .ix-m li:not(:last-child)::after{content:"";position:absolute;left:19px;top:44px;bottom:-8px;width:2px;background:linear-gradient(180deg,rgba(0,214,57,.6),rgba(0,214,57,.1))}
+  html body section#method .ix-m li b{width:38px;height:38px}
+}
+
+/* ===== Methodology: radial five-step diagram (desktop), stepper list on mobile ===== */
+html body .mr{display:none}
+@media (min-width:1001px){
+  html body section#method .ix-m.mr-mob{display:none}
+  html body section#method .mr{display:block;position:relative;max-width:1000px;aspect-ratio:1000/580;margin:6px auto 0}
+  html body .mr svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  html body .mr .mr-five{font:400 150px/1 var(--fx-d,Georgia,serif);fill:#00D639}
+  html body .mr .mr-sub{font:700 13px var(--fx-b,system-ui);letter-spacing:.3em;fill:#8fb7a0}
+  html body .mr .mr-t{position:absolute;transform:translateY(-50%);color:#b9c9c1;font-size:14.5px;line-height:1.5}
+  html body .mr .mr-t b{display:block;margin-bottom:5px;color:#fff;font-size:17px;letter-spacing:.14em;text-transform:uppercase}
+  html body .mr .mr-t i{margin-right:9px;color:#00D639;font-style:normal;font-size:12px;letter-spacing:.1em}
+  html body .mr .mr-n{transform-box:fill-box;transform-origin:center;animation:mrPulse 3.5s ease-in-out infinite;animation-delay:calc(var(--d) * .45s)}
+}
+@keyframes mrPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.6}}
+@media (prefers-reduced-motion:reduce){html body .mr .mr-n{animation:none}}
