@@ -113,3 +113,33 @@
     items.forEach(function (it) { if (it.classList.contains('is-open')) fit(it); });
   });
 })();
+
+/* fct-hash-realign: when a page opens on a #section link, lazy images and reveal effects can change the
+   layout after the browser's first jump. Re-align once the page has settled so the section starts where the link points. */
+(function () {
+  var id = decodeURIComponent((location.hash || '').slice(1));
+  if (!id) return;
+  var done = false;
+  function align() {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var pad = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 96;
+    var top = el.getBoundingClientRect().top;
+    if (Math.abs(top - pad) > 12) {
+      var prev = document.documentElement.style.scrollBehavior;
+      document.documentElement.style.scrollBehavior = 'auto';
+      window.scrollTo(0, window.pageYOffset + top - pad);
+      document.documentElement.style.scrollBehavior = prev;
+    }
+  }
+  function run() {
+    if (done) return; done = true;
+    [150, 600, 1400].forEach(function (t) { setTimeout(align, t); });
+  }
+  if (document.readyState === 'complete') run(); else window.addEventListener('load', run);
+  var touched = false;
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (e) {
+    window.addEventListener(e, function () { touched = true; }, { once: true, passive: true });
+  });
+  var orig = align; align = function () { if (!touched) orig(); };
+})();
