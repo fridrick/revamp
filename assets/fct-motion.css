@@ -2491,3 +2491,20 @@ html body .rz-hero.rz-std .rz-title{max-width:none;font-size:clamp(34px,9vw,48px
 html body .rz-hero.rz-std .rz-lead{font-size:17px;max-width:none}
 html body .rz-hero.rz-std .rz-card{min-height:0}
 }
+
+/* ---- Home hero follows the standard hero (see .rz-std above) ---- */
+html body section.hz{min-height:0;padding:104px 0 88px}
+html body section.hz .hz-eyebrow{margin:0 0 16px;font:600 12.5px/1 var(--fx-b);letter-spacing:.16em;text-transform:uppercase}
+html body section.hz .hz-title{margin:0 0 22px;font:400 clamp(40px,4.2vw,60px)/1.1 var(--fx-d);letter-spacing:-.015em;max-width:20ch}
+html body section.hz .hz-sub{margin:0 0 24px;font:300 18px/1.65 var(--fx-b);max-width:52ch}
+html body section.hz .hz-cta .fx-btn{min-height:54px;padding-left:26px;padding-right:26px}
+html body section.hz .hz-cta .hz-ghost:not(.hz-ghost + .hz-ghost){min-height:54px}
+html body section.hz .ib{max-width:none;width:100%;justify-self:stretch}
+@media (min-width:1001px){
+html body section.hz .fx-wrap.hz-grid{max-width:1240px;grid-template-columns:minmax(0,48fr) minmax(0,52fr);gap:clamp(32px,4.5vw,72px);align-items:center}
+}
+@media (max-width:1000px){
+html body section.hz{padding:96px 0 48px}
+html body section.hz .hz-title{max-width:none;font-size:clamp(34px,9vw,48px)}
+html body section.hz .hz-sub{font-size:17px;max-width:none}
+}
