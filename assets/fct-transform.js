@@ -42,3 +42,14 @@
     }, { threshold: 0.3 }).observe(st);
   } else { visible = true; cycle(); }
 })();
+
+(function () {
+  var b = document.querySelector('.mt-tgb'), s = document.getElementById('mtSteps');
+  if (!b || !s) return;
+  b.addEventListener('click', function () {
+    var open = s.classList.toggle('mt-open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.querySelector('.mt-tgl').textContent = open ? 'Hide details' : 'Show details';
+    b.classList.toggle('is-open', open);
+  });
+})();
