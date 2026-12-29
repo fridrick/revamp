@@ -1,4 +1,4 @@
-document.querySelectorAll('.magnet-form,#contactForm,#homeBookingForm,#podcastForm,#leadForm').forEach(form => {
+document.querySelectorAll('.magnet-form,#contactForm,#homeBookingForm,.fct-cta-form,#podcastForm,#leadForm').forEach(form => {
   const status = form.querySelector('[role=status],.form-status,#formMessage') || document.querySelector('#formMessage');
   const download = form.querySelector('.download-result');
   const button = form.querySelector('button[type=submit],button:not([type])');

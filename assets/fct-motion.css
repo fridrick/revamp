@@ -2198,3 +2198,24 @@ html body .mt-tgb.is-open svg{transform:rotate(180deg)}
   html body .tx .tx-o strong{font-size:16px}
   html body .tx .tx-o div span{font-size:12.5px}
 }
+
+/* Industry final CTA: copy left, form card right */
+html body .ix-fin .ix-fin-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,5vw,80px);align-items:center}
+html body .ix-fin .rz-h2{color:#fff;font-size:clamp(28px,3.2vw,44px);line-height:1.12}
+html body .ix-fin .ix-fin-alt{font-size:14px;color:#9fb0a8}
+html body .ix-fin .ix-fin-alt a{color:#00D929;text-decoration:underline;text-underline-offset:3px}
+html body .ix-fin .ix-fin-card{padding:26px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.04);position:relative}
+html body .ix-fin .fct-cta-form label{display:block;margin:0 0 16px;font-size:14px;color:#fff}
+html body .ix-fin .fct-cta-form input[type=text],html body .ix-fin .fct-cta-form input[type=email]{display:block;width:100%;margin-top:7px;padding:13px 14px;border:1px solid rgba(255,255,255,.18);border-radius:8px;background:rgba(0,0,0,.28);color:#fff;font:inherit;font-size:16px}
+html body .ix-fin .fct-cta-form input::placeholder{color:#7d8c85}
+html body .ix-fin .fct-cta-form input:focus{outline:2px solid #00D929;outline-offset:1px}
+html body .ix-fin .fct-cta-form input[aria-invalid=true]{border-color:#ff7a7a}
+html body .ix-fin .ix-fin-btn{width:100%;justify-content:center;white-space:normal;text-align:center}
+html body .ix-fin .form-status{display:none;margin:12px 0 0;font-size:14px;color:#7DFFA6}
+html body .ix-fin .form-status.is-error{color:#ff9c9c}
+html body .ix-fin .ix-fin-sla{margin:12px 0 0;text-align:center;font-size:13px;color:#9fb0a8}
+html body .ix-fin .ix-fin-sla a{color:#c8d4ce}
+html body .ix-fin .fct-captcha{margin:0 0 14px}
+@media (max-width:900px){html body .ix-fin .ix-fin-in{grid-template-columns:1fr}html body .ix-fin .ix-fin-card{padding:20px}}
+@media (max-width:900px){html body .ix-fin .ix-fin-in{grid-template-columns:minmax(0,1fr)}html body .ix-fin .ix-fin-card{min-width:0;overflow:hidden}html body .ix-fin .fct-captcha{max-width:100%;overflow:hidden}}
+@media (max-width:700px){html body .ix-fin .rz-h2{font-size:26px!important;line-height:1.15}html body .ix-fin p{font-size:15px}}
