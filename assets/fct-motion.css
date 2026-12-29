@@ -2948,3 +2948,4 @@ html body .ct-next .ct-flow p{font-size:14px}
 }
 /* About vision/mission cards reuse the class "tx"; neutralise the home transformation section styles there */
 html body .vm-c .tx{position:static;overflow:visible;padding:0;background:none;color:inherit}
+@media (max-width:1000px){html body .rz-bph .rz-bimg img{opacity:.1}html body .rz-bph.rz-dark .rz-bimg img{opacity:.16}}
