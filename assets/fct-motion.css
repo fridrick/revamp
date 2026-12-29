@@ -1574,3 +1574,13 @@ html body .cs2-hero-tabs button{flex:none;min-height:46px;padding:8px 10px;font:
   html body .rz-hero .tc-vis,
   html body .rz-hero .cr-vis { margin-bottom: 52px; }
 }
+
+/* Home hero: industry routing + proof line */
+html body .hz-route{margin-top:26px;max-width:640px}
+html body .hz-route p{margin:0 0 10px;font-size:14.5px;line-height:1.7;color:#B7C3CD}
+html body .hz-route p>span{font-weight:700;color:#F5F7F8;margin-right:6px}
+html body .hz-route p a{display:inline-block;color:#F5F7F8;text-decoration:underline;text-decoration-color:rgba(245,247,248,.35);text-underline-offset:4px;margin:0 14px 0 0;font-weight:600}
+html body .hz-route p a:hover{color:#00D929;text-decoration-color:#00D929}
+html body .hz-route .hz-proof{margin-top:12px;padding-top:12px;border-top:1px solid rgba(183,195,205,.22)}
+html body .hz-route .hz-proof a{margin:0}
+@media (max-width:600px){html body .hz-route p a{margin:0 12px 0 0}}
