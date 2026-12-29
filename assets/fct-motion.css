@@ -3170,3 +3170,38 @@ html body .rz-hero.rz-std{padding:130px 0 110px}
 /* Decision Defense comparison lanes: room for the first label, clip ribbon ends to the card */
 html body .dd-lane{overflow:hidden}
 html body .dd-lr{margin-top:30px}
+
+/* ===== Industry pages: "Where cyber exposure appears" as a framed light + dark panel pair ===== */
+html body #exposure{background:#EBEDEC}
+html body .ex-frame{max-width:1100px;margin:6px auto 0;padding:12px;border-radius:44px;background:#fff;box-shadow:0 34px 70px -44px rgba(20,30,25,.5),0 0 0 1px rgba(0,0,0,.04)}
+html body .ex-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:16px;padding:14px;border-radius:34px;background:#EBEDEC}
+html body .ex-l{display:flex;flex-direction:column;gap:20px;padding:36px 32px;border:1px solid #D9DDDB;border-radius:22px}
+html body .ex-t{margin:0;font:400 clamp(22px,2.2vw,28px)/1.22 var(--fx-b,system-ui);letter-spacing:-.01em;text-transform:none;color:#fff}
+html body .ex-l .ex-t{color:#9AA09C}
+html body .ex-l .ex-t b{display:block;font-weight:500;color:#111}
+html body .ex-l ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+html body .ex-l li{position:relative;padding-left:20px;font:400 15.5px/1.55 var(--fx-b,system-ui);color:#4B5450}
+html body .ex-l li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:#00D639;box-shadow:0 0 0 3px rgba(0,214,57,.16)}
+html body .ex-r{display:flex;flex-direction:column;gap:22px;padding:34px 30px 28px;border-radius:22px;background:linear-gradient(180deg,#252525,#0E0E0E);box-shadow:0 34px 50px -30px rgba(0,0,0,.65)}
+html body .ex-dia{position:relative;height:150px;border:1px solid rgba(255,255,255,.12);overflow:hidden}
+html body .ex-dia svg{display:block;width:100%;height:100%}
+html body .ex-spin{transform-box:fill-box;transform-origin:center;animation:exSpin 60s linear infinite}
+@keyframes exSpin{to{transform:rotate(360deg)}}
+html body .ex-pills{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+html body .ex-pills li{padding:9px 16px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.04);font:400 14px/1.35 var(--fx-b,system-ui);color:#D2D8D4}
+html body .ex-btm{display:flex;justify-content:flex-end;margin-top:auto;padding-top:6px}
+html body .ex-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:linear-gradient(#fff,#E9E9E9);color:#111;font:500 15px var(--fx-b,system-ui);text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+html body .ex-btn:hover{background:#fff}
+@media (max-width:900px){
+html body .ex-frame{border-radius:30px;padding:8px}
+html body .ex-in{grid-template-columns:minmax(0,1fr);padding:10px;border-radius:24px}
+html body .ex-l{padding:26px 22px}
+html body .ex-r{padding:26px 22px 22px}
+html body .ex-btm{justify-content:stretch}
+html body .ex-btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){html body .ex-spin{animation:none}}
+html body .ex-r .ex-t{color:#fff!important}
+html body .ex-btm--l{justify-content:flex-start}
+html body .ex-btn--d{background:linear-gradient(#2B2B2B,#0F0F0F);color:#fff;box-shadow:0 10px 22px -10px rgba(0,0,0,.6)}
+html body .ex-btn--d:hover{background:#1c1c1c}
