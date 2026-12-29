@@ -1681,3 +1681,18 @@ html body .ib-stages span{display:block;margin-top:3px;color:#D5DEE5;font-size:1
 
 /* Home CAOS: align copy and product frame at the top */
 @media (min-width:901px){ html body #caos .cs{align-items:start} }
+
+/* Home CAOS: compact premium layout that fits one screen */
+@media (min-width:901px){
+  html body #caos.fx-sec{padding-top:clamp(40px,5vh,64px);padding-bottom:clamp(40px,5vh,64px)}
+  html body #caos .cs{grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(28px,4vw,56px);align-items:center}
+  html body #caos .fx-h2{max-width:none!important;font-size:clamp(28px,2.5vw,40px);line-height:1.12;margin-bottom:12px}
+  html body #caos .fx-lead{font-size:16px;line-height:1.55;margin-bottom:0;max-width:52ch}
+  html body #caos .cs-list{margin-top:18px;gap:10px}
+  html body #caos .cs-list li{padding:11px 14px;border:1px solid rgba(125,255,166,.16);border-left:2px solid #00D929;border-radius:6px;background:linear-gradient(90deg,rgba(0,217,41,.07),rgba(255,255,255,.02));font-size:15px;line-height:1.45;transition:transform .25s,border-color .25s,background .25s}
+  html body #caos .cs-list li:hover{transform:translateX(4px);border-color:rgba(125,255,166,.45)}
+  html body #caos .cs-list li span{font-size:15px}
+  html body #caos .cs-note{margin:14px 0 14px;font-size:13px}
+  html body #caos .cs .fx-btn{margin-top:0}
+  html body #caos .cs-frame{align-self:center}
+}
