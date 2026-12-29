@@ -17,6 +17,12 @@
   }
   window.fctTrack = send;
 
+  /* Analytics load only after the visitor allows them in Cookie settings (assets/fct-consent.js); never when Global Privacy Control is on. */
+  window.__fctNeedsConsent = !!(cfg.ga4 || cfg.plausible);
+  function allowed() { return !!(window.fctConsent && window.fctConsent.get().analytics); }
+  var started = false;
+  function startAnalytics() {
+  if (started || !allowed()) return; started = true;
   if (cfg.ga4 && /^G-[A-Z0-9]+$/.test(cfg.ga4)) {
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
@@ -31,6 +37,10 @@
     document.head.appendChild(p);
     window.plausible = window.plausible || function () { (window.plausible.q = window.plausible.q || []).push(arguments); };
   }
+  }
+  startAnalytics();
+  window.addEventListener("fct:consent", startAnalytics);
+  window.addEventListener("load", startAnalytics);
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');

@@ -180,9 +180,11 @@
       l: [L.book, L.contact, { t: 'Email us', h: 'mailto:contact@fridrickcybertech.com', x: 1 }, { t: 'Call +91 77952 23172', h: 'tel:+917795223172', x: 1 }], n: ['pricing', 'call'] },
 
     { id: 'legal', q: 'Where are the privacy policy and terms?',
-      k: ['privacy', 'terms', 'cookie', 'cookies', 'data protection', 'gdpr', 'legal', 'policy'],
-      a: ['The Privacy Policy and Terms pages are linked in the site footer. For a specific question about how your information is handled, please contact us.'],
-      l: [{ t: 'Privacy Policy', h: 'legal/privacy-policy.html' }, { t: 'Terms', h: 'legal/terms.html' }, L.contact], n: ['contact'] },
+      k: ['privacy', 'terms', 'cookie', 'cookies', 'cookie settings', 'data protection', 'gdpr', 'dpdp', 'grievance', 'grievance officer', 'legal', 'policy', 'privacy policy', 'terms and conditions'],
+      a: ['The Privacy Policy and the Website Terms and Conditions are linked in the site footer, together with Cookie settings, where you can switch analytics and marketing tools on or off.',
+          'The Privacy Policy covers what personal data is collected, why, how long it is kept, who it is shared with, international transfers, and your rights under India\u2019s DPDP Act, GDPR, UK GDPR and US state laws. Privacy requests go to privacy@fridrickcybertech.com; the Grievance Officer in India can be reached at grievance@fridrickcybertech.com. Legal queries go to legal@fridrickcybertech.com.',
+          'The Terms cover acceptable use, that diagnostics, calculators and content are indicative and not professional advice, intellectual property, liability and governing law. Paid engagements run under a separate signed agreement.'],
+      l: [{ t: 'Privacy Policy', h: 'legal/privacy-policy.html' }, { t: 'Terms', h: 'legal/terms.html' }, L.contact], n: ['contact', 'confidential'] },
 
     { id: 'people', q: 'Who leads FCT?',
       k: ['founder', 'ceo', 'who is the founder', 'who founded', 'leadership team', 'leadership page', 'who leads', 'who are your leaders', 'your leaders', 'your leadership', 'management team', 'your team', 'meet the team', 'who runs', 'management', 'head of finance', 'strategic advisor', 'fridrick charles', 'christina', 'sathishkumar', 'iruthayaraj', 'who is behind', 'owner of fct'],
