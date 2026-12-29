@@ -2554,3 +2554,8 @@ html body section.hz .ib{--e:min(64px,4vw);width:calc(100% + 28px + var(--e));ma
   html body header#siteHeader .mega-panel .mm-item:hover,html body header#siteHeader .mega-panel .mm-item:focus-visible{background:rgba(255,255,255,.05)!important;box-shadow:none}
   html body header#siteHeader .mega-panel .mm-feature{background:rgba(0,217,41,.08)!important}
 }
+
+/* Mobile/tablet nav: submenu panel uses the same colour as the header and menu overlay */
+@media (max-width:1100px){
+  html body header#siteHeader .container.nav .nav-item .mega-panel{background:#1a1a1a!important;border:1px solid rgba(125,255,166,.2)!important}
+}
