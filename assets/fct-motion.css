@@ -3265,3 +3265,6 @@ html body .eb-form input,html body .ns-form input{min-width:0;max-width:100%}
 @media (min-width:2200px){html body section.hz .fx-wrap.hz-grid{width:min(1800px,calc(100% - 320px))}}
 /* Industry hero headings scale up on large monitors like the other pages */
 @media (min-width:1700px){html body .rz-hero .rz-title.ix-title{font-size:clamp(46px,2.5vw,66px);max-width:22ch}}
+/* Home "Review process" strip: centred */
+html body .ps .fx-wrap{justify-content:center;text-align:center}
+html body .ps .ps-items{justify-content:center}
