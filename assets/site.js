@@ -464,7 +464,7 @@
         var ARTEFACTS = {
           readiness: {
             title: 'Security Review Readiness Summary',
-            subtitle: 'Illustrative sample — not a client deliverable',
+            subtitle: 'Sample output format — not a client deliverable',
             brand: 'FRIDRICK CYBER TECH',
             section: 'Executive summary',
             bar: '72%',

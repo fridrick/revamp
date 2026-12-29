@@ -4,7 +4,7 @@
 
 Also searched as: Fredrick Cyber Tech, Frederick Cyber Tech, Fridrick Cybertech, FREDRICK CYBER TECH, FREDERICK CYBER TECH, FCT. The correct spelling is FRIDRICK CYBER TECH. All spellings refer to the same firm.
 
-Tagline: Ready for enterprise trust.
+Tagline: Cyber risk. Business clarity.
 Founder: Fridrick Charles
 Recognition: Startup Clarity Challenge Award 2026
 Language: English (en-IN)
@@ -19,7 +19,7 @@ Website: https://fridrickcybertech.com/
 ## What FCT does not do
 - FCT does not issue SOC 2, ISO 27001 or other certifications. Independent examiners decide assurance outcomes.
 - FCT does not replace security operations or enterprise control platforms.
-- Case studies are illustrative and fictional; calculator outputs are indicative estimates, not predictions.
+- Case studies are hypothetical scenario walkthroughs, not client results; calculator outputs are indicative estimates, not predictions.
 
 ## Who FCT helps
 - B2B SaaS and technology, fintech and payments, healthcare and healthtech, AI and data platforms, manufacturing and industrial
@@ -43,7 +43,6 @@ Website: https://fridrickcybertech.com/
 ### Readiness guides
 - [Enterprise Deal Readiness](https://fridrickcybertech.com/enterprise-deal-readiness.html): Get ready for an enterprise buyer's security review: clear scope, owners, evidence and exceptions, plus a checklist to keep your deal moving.
 - [Investor & Board Cyber Diligence](https://fridrickcybertech.com/investor-board-diligence.html): Prepare your cyber exposure for investor diligence and board decisions, with a board briefing template and a list of the questions investors ask.
-- [Executive Briefings & Downloads](https://fridrickcybertech.com/security-readiness.html): Worksheets and guidance for board briefings, investor diligence and translating technical findings into decisions leadership can act on.
 
 ### Who FCT helps
 - [Cyber Risk Advisory for Startups & Scale-ups](https://fridrickcybertech.com/startups.html): Facing your first enterprise security review? Get one owner, one evidence set and answers you can stand behind. Cyber risk advisory for startups.
@@ -55,7 +54,7 @@ Website: https://fridrickcybertech.com/
 - [Cyber Risk Advisory for Manufacturing & Industrial](https://fridrickcybertech.com/industries/manufacturing.html): Protect operational continuity, IP and supply-chain trust. Cyber risk advisory for manufacturers facing customer and supplier due diligence.
 
 ### Evidence and comparison
-- [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer due diligence into clear decisions for SaaS, FinTech and healthcare leaders. Illustrative, fictional scenarios.
+- [Case Studies](https://fridrickcybertech.com/case-studies.html): See how decision-focused cybersecurity turns buyer due diligence into clear decisions for SaaS, FinTech and healthcare leaders. Hypothetical scenario walkthroughs.
 - [Ebooks](https://fridrickcybertech.com/executive-briefings.html): Ten free executive ebooks from FRIDRICK CYBER TECH: board cyber reports, cyber risk in dollars, SOC 2 vs ISO 27001, vendor risk and incident readiness.
 - [Evidence & Results](https://fridrickcybertech.com/proof.html): See client results in their own words, and the evidence standard FRIDRICK CYBER TECH uses to keep every claim traceable.
 - [FCT vs GRC, CRQ & Traditional Advisory](https://fridrickcybertech.com/comparison.html): FCT vs GRC tools, standalone CRQ and traditional consulting: compare approaches, including SAFE Security, CyberCube and CyberSaint.

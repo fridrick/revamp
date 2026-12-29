@@ -19,6 +19,7 @@ RewriteCond %{HTTP_HOST} ^www\.fridrickcybertech\.com$ [NC]
 RewriteRule ^ https://fridrickcybertech.com%{REQUEST_URI} [L,R=301]
 
 # ---- 301 redirects: old blog URLs (previous site) -> /en/<slug>.html ----------------------------
+RewriteRule ^security-readiness\.html$ /index.html [R=301,L]
 RewriteRule ^(?:insights/|blog/)?cyber-risk-insights/?$ /news-insights.html [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?90-day-compliance-roadmap/?$ /en/90-day-compliance-roadmap.html [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?beyond-soc-2-investor-cybersecurity-2026/?$ /en/beyond-soc-2-investor-cybersecurity-2026.html [R=301,L,NC]

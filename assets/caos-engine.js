@@ -84,7 +84,7 @@
         '<div class="aff"><div class="cie-card cie-pop"' + d(0.8) + '><b>Application</b><span class="cie-sm">Customer portal</span></div>' +
         '<div class="cie-card cie-pop"' + d(1.0) + '><b>Data</b><span class="cie-sm">Customer records</span></div>' +
         '<div class="cie-card cie-pop"' + d(1.2) + '><b>Business service</b><span class="cie-sm">Onboarding</span></div></div>' +
-        '<div class="cie-card fin cie-pop"' + d(1.7) + '><p class="cie-cap">Financial impact &middot; illustrative values</p>' +
+        '<div class="cie-card fin cie-pop"' + d(1.7) + '><p class="cie-cap">Financial impact assessment &middot; sample values</p>' +
         '<div class="row"><span>Low case</span><div class="bar"><i style="--w:30%;--d:2s"></i></div><b>$0.4M</b></div>' +
         '<div class="row"><span>Expected</span><div class="bar"><i style="--w:55%;--d:2.2s"></i></div><b>$1.1M</b></div>' +
         '<div class="row"><span>High case</span><div class="bar"><i style="--w:85%;--d:2.4s"></i></div><b>$1.8M</b></div>' +
