@@ -3,8 +3,8 @@
    Events: cta_click, book_call_click, email_click, phone_click, file_download, generate_lead, calculator_use, scroll_50, scroll_90, faq_open. */
 (function () {
   /* Analytics IDs. Leave empty to load nothing. To switch on: add the ID here and allow the vendor domain in each page's Content-Security-Policy.
-     ga4: GA4 measurement ID e.g. "G-XXXXXXXXXX"   plausible: your domain e.g. "fridrickcybertech.com" */
-  var cfg = { ga4: '', plausible: '' };
+     ga4: GA4 measurement ID, gtm: Tag Manager container ID, plausible: your domain e.g. "fridrickcybertech.com" */
+  var cfg = { ga4: 'G-Z8V70YJH5G', gtm: 'GTM-TGBVCBF2', plausible: '' };
   window.dataLayer = window.dataLayer || [];
   var seen = {};
 
@@ -18,7 +18,7 @@
   window.fctTrack = send;
 
   /* Analytics load only after the visitor allows them in Cookie settings (assets/fct-consent.js); never when Global Privacy Control is on. */
-  window.__fctNeedsConsent = !!(cfg.ga4 || cfg.plausible);
+  window.__fctNeedsConsent = !!(cfg.ga4 || cfg.gtm || cfg.plausible);
   function allowed() { return !!(window.fctConsent && window.fctConsent.get().analytics); }
   var started = false;
   function startAnalytics() {
@@ -30,6 +30,15 @@
     var g = document.createElement('script');
     g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.ga4);
     document.head.appendChild(g);
+  }
+  if (cfg.gtm && /^GTM-[A-Z0-9]+$/.test(cfg.gtm)) {
+    /* Tag Manager loads only after analytics consent. Ad storage stays denied, so any ad tags in the container remain blocked. */
+    if (typeof window.gtag !== 'function') window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var t = document.createElement('script');
+    t.async = true; t.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(cfg.gtm);
+    document.head.appendChild(t);
   }
   if (cfg.plausible) {
     var p = document.createElement('script');
