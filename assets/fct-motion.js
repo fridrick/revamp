@@ -89,3 +89,27 @@
     });
   });
 })();
+
+/* Desktop mega menu: keep each panel on screen while it stays anchored under its own trigger */
+(function () {
+  'use strict';
+  var items = document.querySelectorAll('.site-header .nav-item.has-dropdown');
+  if (!items.length || !window.MutationObserver) return;
+  function fit(item) {
+    var p = item.querySelector('.mega-panel');
+    if (!p) return;
+    p.style.setProperty('--mm-shift', '0px');
+    if (window.innerWidth <= 1100 || !item.classList.contains('is-open')) return;
+    var r = p.getBoundingClientRect(), m = 24, shift = 0;
+    if (r.right > window.innerWidth - m) shift = window.innerWidth - m - r.right;
+    if (r.left + shift < m) shift = m - r.left;
+    p.style.setProperty('--mm-shift', Math.round(shift) + 'px');
+  }
+  var mo = new MutationObserver(function (list) {
+    list.forEach(function (x) { fit(x.target); });
+  });
+  items.forEach(function (it) { mo.observe(it, { attributes: true, attributeFilter: ['class'] }); });
+  window.addEventListener('resize', function () {
+    items.forEach(function (it) { if (it.classList.contains('is-open')) fit(it); });
+  });
+})();

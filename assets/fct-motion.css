@@ -2543,7 +2543,7 @@ html body section.hz .ib{--e:min(64px,4vw);width:calc(100% + 28px + var(--e));ma
 @media (min-width:1101px){
   html body header#siteHeader .nav-links > .nav-item.has-dropdown{position:relative!important}
   html body header#siteHeader .nav-item > .mega-panel{
-    left:0!important;translate:none!important;top:calc(100% + 6px)!important;
+    left:0!important;translate:var(--mm-shift,0px) 0!important;top:calc(100% + 6px)!important;
     background:#1a1a1a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
     border:1px solid rgba(125,255,166,.2)!important;border-radius:18px!important;
     box-shadow:0 30px 60px -28px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.03) inset!important;
