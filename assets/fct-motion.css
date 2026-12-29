@@ -1799,3 +1799,31 @@ html body .mt .mt-dm{margin:0;font-size:14px;color:#9fb0a7}
   html body .hz .hz-title span,html body .hz .hz-title em{display:block}
   html body .hz .hz-sub{font-size:15px;line-height:1.5}
 }
+
+/* Home: transformation before/after card + T.R.U.S.T. relationship */
+html body .tf2{margin:0;padding:26px 28px 24px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:#050807;color:#fff;box-shadow:0 30px 70px -30px rgba(0,0,0,.8),0 0 60px -25px rgba(0,217,41,.3);display:block}
+html body .tf2 .tf2-t{margin:0 0 22px;font-size:20px;font-weight:700}
+html body .tf2 .tf2-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+html body .tf2 h3{margin:0 0 8px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:#fff}
+html body .tf2 .tf2-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+html body .tf2 .tf2-b .tf2-badge{background:rgba(255,90,40,.18);color:#ff6a3d}
+html body .tf2 .tf2-w .tf2-badge{background:rgba(0,217,41,.16);color:#2fe061}
+html body .tf2 ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+html body .tf2 li{position:relative;padding-left:20px;font-size:16px;line-height:1.35;color:#e8efe9}
+html body .tf2 li::before{content:"";position:absolute;left:2px;top:.55em;width:6px;height:6px;border-radius:50%;background:#7a8a82}
+html body .tf2 .tf2-w li::before{background:#00D929;box-shadow:0 0 8px rgba(0,217,41,.7)}
+html body .tf2 .tf2-b li{color:#b9c4bd}
+html body .tf2 .tf2-out{margin-top:20px;text-align:center;color:#00D929}
+html body .tf2 .tf2-out svg{width:22px;height:22px;display:block;margin:0 auto 4px;animation:tf2Bob 1.8s ease-in-out infinite}
+html body .tf2 .tf2-out p{margin:0;font-size:22px;font-weight:700;color:#2fe061}
+@keyframes tf2Bob{50%{transform:translateY(5px)}}
+html body .tf2 li{opacity:0;transform:translateX(-8px);animation:tf2In .5s ease forwards}
+html body .tf2 .tf2-w li{transform:translateX(8px)}
+html body .tf2 li:nth-child(1){animation-delay:.1s}html body .tf2 li:nth-child(2){animation-delay:.25s}html body .tf2 li:nth-child(3){animation-delay:.4s}html body .tf2 li:nth-child(4){animation-delay:.55s}html body .tf2 li:nth-child(5){animation-delay:.7s}
+@keyframes tf2In{to{opacity:1;transform:none}}
+@media (max-width:600px){html body .tf2{padding:18px 16px}html body .tf2 .tf2-cols{gap:12px}html body .tf2 li{font-size:13.5px;padding-left:14px}html body .tf2 .tf2-out p{font-size:18px}html body .tf2 .tf2-t{font-size:17px;margin-bottom:14px}}
+@media (prefers-reduced-motion:reduce){html body .tf2 li{opacity:1;transform:none;animation:none}html body .tf2 .tf2-out svg{animation:none}}
+html body .mt .mt-trust{margin-top:36px;padding:16px 20px;border:1px dashed rgba(10,127,46,.4);border-radius:10px;background:rgba(0,217,41,.05)}
+html body .mt .mt-trust p{margin:0;font-size:15px;line-height:1.55;color:#33423a;max-width:90ch}
+html body .mt .mt-trust a{color:#0A7F2E;font-weight:700}
+@media (max-width:900px){html body .mt .mt-trust{margin-top:14px;padding:10px 12px}html body .mt .mt-trust p{font-size:12.5px;line-height:1.4}}
