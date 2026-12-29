@@ -1612,13 +1612,13 @@
       margin-top: 1px;
     }
 
-    html body .site-footer .footer-social {
+    html body .site-footer .ft-follow {
       display: flex;
       gap: 10px;
       margin-top: 22px;
     }
 
-    html body .site-footer .footer-social a {
+    html body .site-footer .ft-follow a {
       width: 42px;
       height: 42px;
       border-radius: 10px;
@@ -1630,13 +1630,13 @@
       transition: border-color .25s, color .25s, background .25s;
     }
 
-    html body .site-footer .footer-social a:hover {
+    html body .site-footer .ft-follow a:hover {
       border-color: var(--fx-green);
       color: var(--fx-green);
       background: rgba(0, 217, 41, .08);
     }
 
-    html body .site-footer .footer-social svg {
+    html body .site-footer .ft-follow svg {
       width: 20px;
       height: 20px;
     }

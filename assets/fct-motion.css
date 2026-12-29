@@ -296,13 +296,13 @@ html body footer.site-footer .footer-contact a:hover,
 html body footer.site-footer .footer-contact a:focus-visible{ color:#00D929; text-decoration:none; }
 
 /* social buttons */
-html body footer.site-footer .footer-social{ margin-top:26px; gap:10px; }
-html body footer.site-footer .footer-social a{
+html body footer.site-footer .ft-follow{ margin-top:26px; gap:10px; }
+html body footer.site-footer .ft-follow a{
   width:40px; height:40px; border-radius:50%; border:1px solid rgba(255,255,255,.18); color:#D5DEE4;
   transition:background .2s, border-color .2s, color .2s, transform .2s;
 }
-html body footer.site-footer .footer-social a:hover,
-html body footer.site-footer .footer-social a:focus-visible{
+html body footer.site-footer .ft-follow a:hover,
+html body footer.site-footer .ft-follow a:focus-visible{
   background:#00D929; border-color:#00D929; color:#06210D; transform:translateY(-2px);
 }
 
@@ -320,7 +320,7 @@ html body footer.site-footer .legal-links a:hover{ color:#00D929; }
   html body footer.site-footer .footer-brand .footer-logo{ grid-column:1 / -1; }
   html body footer.site-footer .footer-brand p{ grid-column:1; max-width:46ch; }
   html body footer.site-footer .footer-contact{ grid-column:2; grid-row:2; margin-top:22px; }
-  html body footer.site-footer .footer-social{ grid-column:1; }
+  html body footer.site-footer .ft-follow{ grid-column:1; }
 }
 @media (max-width:640px){
   html body footer.site-footer{ padding-top:56px; }
@@ -331,7 +331,7 @@ html body footer.site-footer .legal-links a:hover{ color:#00D929; }
 }
 @media (prefers-reduced-motion:reduce){
   html body footer.site-footer .footer-col a,
-  html body footer.site-footer .footer-social a{ transition:none; transform:none !important; }
+  html body footer.site-footer .ft-follow a{ transition:none; transform:none !important; }
 }
 
 /* ---- "See what matters" peel reveal (caos.html) ---- */
@@ -1071,10 +1071,10 @@ html body .rz-hero .rz-cta .rz-lnk-btn:hover, html body .rz-hero .rz-cta a.rz-li
 }
 
 /* Footer social icons: self-contained so they show on every page, with or without fct-theme.css */
-html body footer.site-footer .footer-social{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
-html body footer.site-footer .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.38);color:#fff;opacity:1;visibility:visible}
-html body footer.site-footer .footer-social a svg{display:block;width:20px;height:20px;flex:none;stroke:currentColor;fill:none;opacity:1}
-html body footer.site-footer .footer-social a:hover,html body footer.site-footer .footer-social a:focus-visible{background:#00D929;border-color:#00D929;color:#06210D}
+html body footer.site-footer .ft-follow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
+html body footer.site-footer .ft-follow a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.38);color:#fff;opacity:1;visibility:visible}
+html body footer.site-footer .ft-follow a svg{display:block;width:20px;height:20px;flex:none;stroke:currentColor;fill:none;opacity:1}
+html body footer.site-footer .ft-follow a:hover,html body footer.site-footer .ft-follow a:focus-visible{background:#00D929;border-color:#00D929;color:#06210D}
 
 /* Download cards (.pg-mags): aligned titles, marked question lists, pinned footer + button */
 .pg-mags{align-items:stretch;gap:20px}
