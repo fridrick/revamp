@@ -28,6 +28,7 @@
     '.fcn-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}' +
     '.fcn-b button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 13px var(--fx-b,sans-serif);letter-spacing:.05em;text-transform:uppercase;cursor:pointer}' +
     '.fcn-b button.p{background:#00D929;border-color:#00D929;color:#06210D}.fcn-b button:focus-visible,.fcn input:focus-visible{outline:3px solid #7DFFA6;outline-offset:2px}' +
+    '@media(max-width:520px){.fcn{padding:20px 18px}.fcn-b button{flex:1 1 100%}}' +
     '.fcn-e{color:#ffb4a8;min-height:1.3em;font-size:14px}' +
     'html body .fx-cookie-link,html body .lg-linkbtn{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}' +
     'html body .lg-linkbtn{color:#07651F;font-weight:600}';
