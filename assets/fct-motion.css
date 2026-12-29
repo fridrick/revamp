@@ -2891,3 +2891,27 @@ html body .fx-sec--ph .rz-hbg{width:55%;opacity:.8}
 }
 /* Trust Center: black-and-white hands photo, inverted so it glows on the dark hero */
 html body .rz-hero--ph .rz-hbg img[src$="slots/trust-center.jpg"]{filter:invert(1) grayscale(1) contrast(1.15) brightness(.95);opacity:.5;object-position:12% 50%}
+
+/* Trust Center request table: stacked cards on phones */
+@media (max-width:700px){
+  html body .tc-tw{overflow:visible}
+  html body table.tc-t,html body table.tc-t tbody,html body table.tc-t tr,html body table.tc-t th,html body table.tc-t td{display:block;width:100%;min-width:0;box-sizing:border-box}
+  html body table.tc-t{min-width:0}
+  html body table.tc-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  html body table.tc-t tr{margin:0 0 14px;padding:16px 16px 14px;border:1px solid #DCE5E0;border-radius:16px;background:#fff;box-shadow:0 14px 30px -24px rgba(16,24,32,.35)}
+  html body table.tc-t th[scope=row]{padding:0 0 10px;border:0;background:none;font-size:17px;text-align:left}
+  html body table.tc-t td{padding:8px 0;border:0;border-top:1px solid #EDF2EF;font-size:14.5px}
+  html body table.tc-t td::before{display:block;margin:0 0 3px;font:700 11px var(--fx-b);letter-spacing:.1em;text-transform:uppercase;color:#07651F}
+  html body table.tc-t td:nth-of-type(1)::before{content:"What it covers"}
+  html body table.tc-t td:nth-of-type(2)::before{content:"Status"}
+  html body table.tc-t td:nth-of-type(3)::before{content:"What to tell us"}
+  html body table.tc-t td:nth-of-type(4)::before{content:"Action"}
+}
+
+/* Contact: photo beside the form, blended into the tinted section */
+html body .ct-imgs{position:sticky;isolation:isolate}
+html body .ct-imgs::before{content:"";position:absolute;z-index:-1;left:-12%;right:-12%;top:-10%;bottom:-10%;background:radial-gradient(ellipse 60% 55% at 40% 50%,rgba(0,217,41,.16),transparent 70%)}
+html body .ct-imgs img.ct-photo{display:block;width:100%;height:auto;aspect-ratio:48/55;object-fit:cover;object-position:72% 30%;border-radius:30px;background:#DCEFE3;filter:saturate(.9) contrast(1.03);
+  box-shadow:0 40px 70px -44px rgba(16,24,32,.5);
+  -webkit-mask-image:linear-gradient(180deg,#000 0,#000 80%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,#000 0,#000 80%,transparent 100%)}
+@media (max-width:900px){html body .ct-imgs{position:static}html body .ct-imgs img.ct-photo{aspect-ratio:4/3;max-height:360px}}
