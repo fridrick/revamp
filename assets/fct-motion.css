@@ -2598,3 +2598,18 @@ html body .lg-table tbody th{font-weight:600;color:#101820;width:34%}
 html body .lg-table tbody tr:first-child th,html body .lg-table tbody tr:first-child td{border-top:0}
 html body .site-footer .fx-cookie-link{color:inherit;opacity:.9}
 html body .site-footer .fx-cookie-link:hover{opacity:1;color:#00D929}
+
+/* Legal tables: stack as labelled cards on small screens instead of scrolling sideways */
+@media (max-width:700px){
+  html body .lg-tw{overflow:visible;border:0}
+  html body .lg-table{min-width:0;display:block}
+  html body .lg-table thead{position:absolute;left:-9999px}
+  html body .lg-table tbody,html body .lg-table tr,html body .lg-table th,html body .lg-table td{display:block;width:auto}
+  html body .lg-table tr{border:1px solid #d9e1e6;border-radius:12px;margin:0 0 12px;overflow:hidden;background:#fff}
+  html body .lg-table tbody th{width:auto;background:#f1f5f7;border-top:0;padding:10px 14px}
+  html body .lg-table td{border-top:1px solid #e3e9ed;padding:10px 14px}
+  html body .lg-table tbody tr:first-child td{border-top:1px solid #e3e9ed}
+  html body .lg-table td[data-label]::before{content:attr(data-label);display:block;margin-bottom:2px;font:600 12px var(--fx-b);letter-spacing:.06em;text-transform:uppercase;color:#5b6a76}
+}
+html body .site-footer .legal-links{flex-wrap:wrap;gap:8px 22px}
+html body .site-footer .legal-links a,html body .site-footer .legal-links .fx-cookie-link{white-space:nowrap}
