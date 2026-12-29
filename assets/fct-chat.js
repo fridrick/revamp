@@ -96,13 +96,15 @@
     { id: 'pricing', q: 'How is pricing handled?',
       k: ['price', 'prices', 'pricing', 'cost', 'costs', 'how much', 'fee', 'fees', 'quote', 'budget', 'expensive', 'rates', 'charge', 'cheap', 'afford'],
       a: ['We do not publish a fixed price list because the work depends on what needs to be reviewed and how soon. Engagements are scoped around the decisions, readiness gaps and outcomes that matter most.',
-          'After a focused discovery call you receive a written proposal with the scope, deliverables, timeline and price before work begins. The price depends on which engagement you need, the scope and complexity, your timeline, and how much evidence and documentation already exists.'],
+          'After a focused discovery call you receive a written proposal with the scope, deliverables, timeline and price before work begins. The price depends on which engagement you need, the scope and complexity, your timeline, and how much evidence and documentation already exists.',
+          'We are flexible with timelines and will speed the work up if your deadline is urgent.'],
       l: [L.pricing, L.book, L.contact], n: ['call', 'timeline', 'start'] },
 
     { id: 'timeline', q: 'How long do engagements take?',
       k: ['how long', 'duration', 'timeline', 'weeks', 'how fast', 'turnaround', 'time frame', 'timeframe', 'how quickly', 'urgent', 'deadline'],
       a: ['Focused readiness engagements often run for several weeks. Strategic advisory and cyber risk quantification work may be phased over a longer period, depending on scope, organisational complexity, evidence availability and executive priorities.',
-          'The Revenue Trust Sprint page describes a typical 1–2 weeks. Timing is agreed in writing before work starts.'],
+          'The Revenue Trust Sprint page describes a typical 1–2 weeks. Timing is agreed in writing before work starts.',
+          'We are flexible on timing. If a buyer review, funding round or board date is urgent, tell us when you need it: we understand the urgency and will speed the work up accordingly.'],
       l: [L.rts, L.pricing], n: ['pricing', 'call'] },
 
     { id: 'call', q: 'What happens on the discovery call?',
