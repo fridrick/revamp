@@ -49,10 +49,10 @@
     { id: 'services', q: 'What services do you offer?',
       k: ['services', 'service', 'what do you offer', 'engagements', 'engagement', 'solutions', 'what can you help', 'packages', 'products', 'product'],
       a: ['There are three advisory engagements and one platform:',
-          '• Revenue Trust Sprint™: unblock enterprise security reviews and buyer due diligence with focused readiness work.',
-          '• Decision Defense Advisory™: ongoing executive risk governance, reporting and prioritisation.',
-          '• CRQ & Trust Intelligence™: scenario-based financial loss ranges with stated assumptions.',
-          '• CAOS™ Platform: the Cyber Risk Advisory Operating System for context, scenarios and decisions.',
+          '• Revenue Trust Sprint: unblock enterprise security reviews and buyer due diligence with focused readiness work.',
+          '• Decision Defense Advisory: ongoing executive risk governance, reporting and prioritisation.',
+          '• CRQ & Trust Intelligence: scenario-based financial loss ranges with stated assumptions.',
+          '• CAOS Platform: the Cyber Risk Advisory Operating System for context, scenarios and decisions.',
           'There is also a free Cyber Exposure Calculator.'],
       l: [L.rts, L.dd, L.crq, L.caos, L.calc], n: ['start', 'pricing', 'call'] },
 
@@ -207,7 +207,7 @@
       k: ['why was fct started', 'why fridrick cyber tech started', 'origin', 'story', 'history', 'journey', 'founded', 'when was', 'when did', 'vision', 'mission', 'background', 'how did fct start', 'since when'],
       a: ['FCT started from one principle: connect cyber risk to business impact, financial impact and deal blockers. In every industry the pattern is the same: security teams produce detailed technical reports, while leaders, boards, buyers and investors need to know what a risk means for the business, what it could cost and whether it could block a deal. The problem is rarely a lack of controls; it is the gap between the technical report and the business decision.',
           'Vision: signal over noise, clarity over confusion. Mission: from checkbox to revenue lever.',
-          'The site\'s journey section runs: 2022–2023 the problem recognised; 2024 Trust Intelligence™ developed; 2025 Revenue Trust Framework™; 2026 Decision Defense expanded into AI/LLM risk governance, probabilistic cyber risk quantification and board and M&A readiness. It does not state a formal founding date.'],
+          'The site\'s journey section runs: 2022–2023 the problem recognised; 2024 Trust Intelligence developed; 2025 Revenue Trust Framework; 2026 Decision Defense expanded into AI/LLM risk governance, probabilistic cyber risk quantification and board and M&A readiness. It does not state a formal founding date.'],
       l: [L.about, { t: 'Leadership', h: 'leadership.html' }], n: ['values', 'people', 'services'] },
 
     { id: 'values', q: 'What are the T.R.U.S.T. values and the FCT culture?',

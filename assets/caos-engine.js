@@ -65,7 +65,7 @@
       for (i = 0; i < N.length; i++) {
         html += '<span class="g-node cie-pop' + (i === 2 || i === 3 ? " hl" : "") + '" style="left:' + N[i][0] + '%;top:' + N[i][1] + '%;--c:' + N[i][2 + 1] + ';--d:' + N[i][4] + 's"><i></i>' + N[i][2] + '</span>';
       }
-      html += '<span class="g-node core cie-pop" style="left:50%;top:50%;--d:0s"><i></i>CAOS&trade; intelligence layer</span>';
+      html += '<span class="g-node core cie-pop" style="left:50%;top:50%;--d:0s"><i></i>CAOS intelligence layer</span>';
       return '<svg class="g-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">' + svg + '</svg><div class="g-box">' + html + '</div>';
     },
     understand: function () {

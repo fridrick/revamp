@@ -77,7 +77,7 @@
 
   function openDiag(href) {
     var html = '<h2 id="fcnT">Before you start the diagnostic</h2>' +
-      '<p>The Quick Cyber Risk Exposure Diagnostic&#8482; opens on Microsoft Forms in a new tab. Your answers and contact details are collected by FRIDRICK CYBER TECH and processed on Microsoft&rsquo;s platform, as described in our <a href="' + PRIV + '" target="_blank" rel="noopener">Privacy Policy</a>. Please do not include confidential information.</p>' +
+      '<p>The Quick Cyber Risk Exposure Diagnostic opens on Microsoft Forms in a new tab. Your answers and contact details are collected by FRIDRICK CYBER TECH and processed on Microsoft&rsquo;s platform, as described in our <a href="' + PRIV + '" target="_blank" rel="noopener">Privacy Policy</a>. Please do not include confidential information.</p>' +
       '<label class="fcn-r" style="border-top:0;justify-content:flex-start;cursor:pointer"><input id="fcnC" type="checkbox" style="width:20px;height:20px"><span>I agree to FCT using the details I submit to deliver my results and follow up, and I have read the Privacy Policy.</span></label>' +
       '<p class="fcn-e" role="status" aria-live="polite"></p>' +
       '<div class="fcn-b"><button type="button" class="p" data-s="go">Continue to the diagnostic</button><button type="button" data-x>Cancel</button></div>';

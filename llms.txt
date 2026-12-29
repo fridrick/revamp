@@ -34,10 +34,10 @@ Website: https://fridrickcybertech.com/
 - [Home](https://fridrickcybertech.com/): FRIDRICK CYBER TECH (Fredrick Cyber Tech): clear enterprise security reviews, answer buyer questionnaires and turn cyber risk into board-ready decisions.
 
 ### Advisory services
-- [Revenue Trust Sprint™](https://fridrickcybertech.com/revenue-trust-sprint.html): Stuck in an enterprise security review? A 1–2 week advisory sprint to clear buyer questionnaires and keep your B2B deal moving.
+- [Revenue Trust Sprint](https://fridrickcybertech.com/revenue-trust-sprint.html): Stuck in an enterprise security review? A 1–2 week advisory sprint to clear buyer questionnaires and keep your B2B deal moving.
 - [Decision Defense Program](https://fridrickcybertech.com/decision-defense.html): Ongoing executive cyber-risk advisory linking security, business risk and financial exposure so leaders can defend decisions. Not a traditional vCISO.
-- [CRQ & Trust Intelligence™](https://fridrickcybertech.com/crq.html): Cyber risk quantification that turns exposure into a financial range with stated assumptions. FAIR-based, delivered in 2–4 weeks for boards.
-- [CAOS™ Cyber Risk Advisory Operating System](https://fridrickcybertech.com/caos.html): CAOS is FCT's Cyber Risk Advisory Operating System. It organises business context, risk scenarios and decisions, and does not replace your SOC.
+- [CRQ & Trust Intelligence](https://fridrickcybertech.com/crq.html): Cyber risk quantification that turns exposure into a financial range with stated assumptions. FAIR-based, delivered in 2–4 weeks for boards.
+- [CAOS Cyber Risk Advisory Operating System](https://fridrickcybertech.com/caos.html): CAOS is FCT's Cyber Risk Advisory Operating System. It organises business context, risk scenarios and decisions, and does not replace your SOC.
 - [Cyber Financial Exposure Calculator](https://fridrickcybertech.com/calculator.html): Estimate your indicative annual cyber loss in business terms in under five minutes. A free, FAIR-informed exposure range you can take to leadership.
 
 ### Readiness guides
