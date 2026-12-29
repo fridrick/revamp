@@ -2937,3 +2937,12 @@ html body .rz-bph.rz-tint .rz-bimg img{opacity:.38}
 html body .rz-bph.rz-dark .rz-bimg img{opacity:.4;filter:saturate(.7) brightness(.85)}
 html body .rz-bph .rz-kit{background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 18px 50px rgba(16,32,24,.14)}
 @media (max-width:1000px){html body .rz-bph .rz-bimg{width:100%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 40%,#000 100%);mask-image:linear-gradient(180deg,transparent 0,#000 40%,#000 100%)}html body .rz-bph .rz-bimg img{opacity:.2}}
+@media (min-width:700px) and (max-width:1000px){
+html body .ct-next .ct-flow{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+html body .ct-next .ct-flow li{min-height:0;border:0;padding-bottom:8px}
+html body .ct-next .ct-n{font-size:96px}
+html body .ct-next .rz-ic{top:30px;right:0;width:38px;height:38px}
+html body .ct-next .ct-flow li::before{width:70%;height:150px}
+html body .ct-next .ct-flow h3{font-size:18px}
+html body .ct-next .ct-flow p{font-size:14px}
+}
