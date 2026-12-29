@@ -2374,3 +2374,42 @@ html body #exposure .ix-i-dep ul li+li{padding-top:14px;border-top:1px dashed rg
 html body #exposure .ix-i-dep ul li+li::before{top:calc(.1em + 14px)}
 html body #exposure .ix-i-dep ul{gap:14px}
 @media (max-width:1000px){html body #exposure .ix-grid.ix-two .ix-c{padding:26px 22px}}
+
+/* ===== Decision Defense: coverage roadmap (winding road with callout stops) ===== */
+.dd-road{position:relative;max-width:1100px;margin:0 auto;aspect-ratio:1100/560}
+.dd-road .dd-road-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dd-road .dd-dash{animation:ddDash 3s linear infinite}
+@keyframes ddDash{to{stroke-dashoffset:-48}}
+.dd-road .dd-stop{transform-box:fill-box;transform-origin:center;animation:ddPulse 3.2s ease-in-out infinite;animation-delay:calc(var(--i) * .35s)}
+@keyframes ddPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.dd-road .dd-rc{position:absolute;width:22.7%;box-sizing:border-box;padding:16px 18px 16px;border-radius:16px;background:#fff;border:1px solid rgba(10,40,20,.08);box-shadow:0 22px 40px -24px rgba(10,40,20,.5);transition:transform .35s,box-shadow .35s}
+.dd-road .dd-rc:hover{transform:translateY(-4px);box-shadow:0 30px 50px -24px rgba(7,149,31,.5)}
+.dd-road .dd-rc::after{content:"";position:absolute;left:50%;width:16px;height:16px;background:#fff;transform:translateX(-50%) rotate(45deg);border:1px solid rgba(10,40,20,.08)}
+.dd-road .dd-rc--up::after{bottom:-9px;border-top:0;border-left:0}
+.dd-road .dd-rc--dn::after{top:-9px;border-bottom:0;border-right:0}
+.dd-road .dd-num{position:absolute;right:14px;top:12px;font:800 13px var(--fx-b,system-ui);letter-spacing:.1em;color:#07951f}
+.dd-road .dd-rc .ic{width:38px;height:38px;border-radius:12px;background:#101820;color:#00D929;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px}
+.dd-road .dd-rc .ic svg{width:20px;height:20px}
+.dd-road .dd-rc h3{margin:0 0 5px;font-size:1rem;line-height:1.25;color:#101820}
+.dd-road .dd-rc p{margin:0;font-size:.84rem;line-height:1.45;color:#506069}
+@media (max-width:1000px){
+  .dd-road{aspect-ratio:auto;display:grid;gap:16px;margin-left:14px;padding-left:30px;border-left:2px dashed rgba(10,127,46,.4)}
+  .dd-road .dd-road-svg{display:none}
+  .dd-road .dd-rc{position:relative;left:auto!important;top:auto!important;bottom:auto!important;width:auto}
+  .dd-road .dd-rc::after{display:none}
+  .dd-road .dd-num{left:-52px;right:auto;top:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#00D639;color:#04140a;box-shadow:0 0 0 5px rgba(0,214,57,.2);font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.dd-road .dd-dash,.dd-road .dd-stop{animation:none}}
+
+/* ===== Decision Defense: "How it differs" closing band ===== */
+.dd-band{position:relative;max-width:1100px;margin:34px auto 0;padding:clamp(26px,3.4vw,44px) clamp(20px,3vw,40px) 26px;border-radius:26px;overflow:hidden;color:#dfe9e3;background:radial-gradient(520px 240px at 0 0,rgba(0,214,57,.22),transparent 65%),radial-gradient(420px 220px at 100% 100%,rgba(0,214,57,.12),transparent 65%),linear-gradient(160deg,#122019,#08110d);border:1px solid rgba(255,255,255,.07);box-shadow:0 44px 80px -48px rgba(4,20,10,.85)}
+.dd-band::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#00D639,#7DFFA6 50%,transparent)}
+.dd-band .dd-bf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dd-band .dd-bf li{padding:6px clamp(14px,2vw,28px);border-left:1px solid rgba(255,255,255,.1)}
+.dd-band .dd-bf li:first-child{border-left:0;padding-left:0}
+.dd-band .dd-bf b{display:block;font:400 clamp(46px,5vw,70px)/1 var(--fx-d,Georgia,serif);background:linear-gradient(180deg,#9bffb9,#00D639);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dd-band .dd-bf span{display:block;margin-top:10px;font-size:14.5px;line-height:1.45;color:#b9c9c1;max-width:22ch}
+.dd-band .dd-bc{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 10px;margin:26px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+.dd-band .dd-bc em{font-style:normal;margin-right:6px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#7DFFA6}
+.dd-band .dd-bc span{padding:7px 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.04);font-size:13.5px;color:#e8f1ec}
+@media (max-width:900px){.dd-band .dd-bf{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.dd-band .dd-bf li:nth-child(odd){border-left:0;padding-left:0}.dd-band .dd-bc{justify-content:flex-start}}
