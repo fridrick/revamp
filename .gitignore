@@ -177,6 +177,7 @@ CLAUDE.md
 /*
 !/.gitignore
 !/.htaccess
+!/key.txt
 !/.well-known/
 !/*.html
 !/sitemap.xml
