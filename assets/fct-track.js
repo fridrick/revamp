@@ -51,20 +51,6 @@
   window.addEventListener("fct:consent", startAnalytics);
   window.addEventListener("load", startAnalytics);
 
-  /* Apollo website tracker: loads only after the visitor allows Marketing in Cookie settings (assets/fct-consent.js); never when Global Privacy Control is on. */
-  var APOLLO_APP_ID = "6afd73ad0d4d93000ce2dc24";
-  var apolloStarted = false;
-  function startApollo() {
-    if (apolloStarted || !(window.fctConsent && window.fctConsent.get().marketing)) return; apolloStarted = true;
-    var n = Math.random().toString(36).substring(7), o = document.createElement("script");
-    o.src = "https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache=" + n;
-    o.async = true; o.defer = true;
-    o.onload = function () { try { window.trackingFunctions.onLoad({ appId: APOLLO_APP_ID }); } catch (e) {} };
-    document.head.appendChild(o);
-  }
-  startApollo();
-  window.addEventListener("fct:consent", startApollo);
-  window.addEventListener("load", startApollo);
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
