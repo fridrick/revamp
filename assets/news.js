@@ -131,3 +131,11 @@
   });
   box.classList.add('nx-js');show(0);
 })();
+
+/* Newsletter archive: an issue dated in the future stays hidden until its publish date. */
+(function(){
+  var box=document.querySelector('.nl-issues');if(!box)return;
+  var now=Date.now(),vis=0;
+  [].forEach.call(box.querySelectorAll('.nl-row'),function(a){if(Date.parse(a.getAttribute('data-pub'))>now)a.hidden=true;else vis++;});
+  if(!vis&&!box.querySelector('.nl-empty')){var p=document.createElement('p');p.className='nl-empty';p.textContent='The first issue is on its way. Subscribe below and you will be told when it is published.';box.appendChild(p);}
+})();

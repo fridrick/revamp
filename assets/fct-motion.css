@@ -3280,3 +3280,21 @@ html body .ab-fd .nm{margin-top:26px}
 @media (max-width:1000px){html body .ab-fp{margin-left:auto;margin-right:auto}}
 @media (prefers-reduced-motion:reduce){html body .ab-fp img.ab-ph,html body .ab-fp::before{transition:none}}
 @media (max-width:1000px){html body .ab-fd>div:first-child{text-align:center}}
+
+/* ---- Leadership: CAOS team pill portraits (inside the CAOS team card) ---- */
+html body .cp-row{list-style:none;margin:0;padding:0;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+html body .ld-t .cp-in{margin:4px 0 26px;padding:0 0 34px}
+html body .cp-pill{position:relative;flex:1 1 0;min-width:0;aspect-ratio:1/1.95;border-radius:999px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+html body .cp-pill:hover{transform:translateY(-6px)}
+html body .cp-1{background:#ffb6d0;margin-top:0}
+html body .cp-2{background:#cfdcd9;margin-top:30px}
+html body .cp-3{background:#e9e1d7;margin-top:6px}
+html body .cp-4{background:#ffc82e;margin-top:36px}
+html body .cp-pill img{display:block;width:122%;max-width:none;flex:none;margin-left:-11%;height:auto;aspect-ratio:298/372;object-fit:cover;filter:grayscale(1) contrast(1.08);mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 26%);mask-image:linear-gradient(to bottom,transparent 0,#000 26%)}
+@media (max-width:480px){
+  html body .cp-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  html body .ld-t .cp-in{padding-bottom:0}
+  html body .cp-pill{flex:none}
+  html body .cp-2,html body .cp-4{margin-top:24px}html body .cp-3{margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){html body .cp-pill{transition:none}html body .cp-pill:hover{transform:none}}
