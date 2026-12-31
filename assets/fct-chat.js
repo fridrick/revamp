@@ -71,7 +71,8 @@
     { id: 'dd', q: 'What is Decision Defense Advisory?',
       k: ['decision defense', 'decision defence', 'vciso', 'virtual ciso', 'fractional ciso', 'full time ciso', 'full-time ciso', 'ciso', 'ongoing advisory', 'governance', 'executive advisory', 'hire a ciso'],
       a: ['Decision Defense Advisory gives leaders ongoing access to strategic cybersecurity guidance. It supports governance maturity, executive risk visibility and defensible security decisions. The Decision Defense Program connects security, business risk and financial exposure, so your team knows what to fix, what to fund and what to defend, on a monthly advisory rhythm.',
-          'A full-time CISO is the right choice when the organisation needs and can support a permanent security executive. Decision Defense Advisory fits teams that need senior strategic judgement now but do not yet need a full-time role, or want focused support alongside an existing leader.'],
+          'A full-time CISO is the right choice when the organisation needs and can support a permanent security executive. Decision Defense Advisory fits teams that need senior strategic judgement now but do not yet need a full-time role, or want focused support alongside an existing leader.',
+          'How it differs from a traditional vCISO: a traditional vCISO centres on programme management (policies, controls and governance, plus compliance, audits and roadmap tracking), so leadership sees activity and status. Decision Defense centres on security and business-risk decisions (from attack path to business impact, with financial ranges and owners), so leadership sees decisions, owners and progress.'],
       l: [L.dd], n: ['board', 'crq', 'pricing'] },
 
     { id: 'crq', q: 'What is cyber risk quantification (CRQ)?',
@@ -123,7 +124,7 @@
       k: ['questionnaire', 'questionnaires', 'security review', 'procurement', 'vendor due diligence', 'buyer', 'enterprise deal', 'deal delayed', 'delays', 'stuck', 'stalled', 'enterprise buyer', 'vendor review'],
       a: ['Yes. We help teams prepare buyer-facing trust evidence, identify readiness gaps, answer questionnaire concerns and communicate current maturity in terms procurement and risk stakeholders can use. We clarify available evidence, identify gaps and help shape accurate responses that do not overpromise. The aim is a reusable response capability, not a one-off scramble for every buyer.',
           'Deals often slow when evidence is incomplete, ownership is unclear or the security story does not match buyer expectations.'],
-      l: [L.deal, L.rts, L.book], n: ['rts', 'soc2', 'pricing'] },
+      l: [L.deal, L.rts, { t: 'Who owns the security questionnaire?', h: 'en/security-questionnaire-founder-responsibility.html' }, { t: 'Why startups fail security reviews', h: 'en/why-startups-fail-security-reviews.html' }, L.book], n: ['rts', 'soc2', 'pricing'] },
 
     { id: 'board', q: 'Can you support board and investor reporting?',
       k: ['board', 'board report', 'board reporting', 'directors', 'investor', 'investors', 'fundraising', 'due diligence', 'diligence', 'funding round', 'vc'],
@@ -153,7 +154,7 @@
 
     { id: 'resources', q: 'Do you have free resources?',
       k: ['free', 'checklist', 'resources', 'learn', 'templates', 'worksheets', 'free tools'],
-      a: ['Yes. There are Ebooks (ten short guides for founders, boards and first-time CISOs), Podcasts (executive conversations where cyber risk meets business decisions), News & Insights, and free tools such as the Cyber Exposure Calculator. The service pages also offer free checklists, for example a security review checklist and an executive primer.'],
+      a: ['Yes. There are Ebooks (ten short guides for founders, boards and first-time CISOs), Podcasts (executive conversations where cyber risk meets business decisions), News & Insights, and free tools such as the Cyber Exposure Calculator. The service, industry and audience pages also offer free guides and checklists, for example the Enterprise Security Review Checklist and Buyer Questionnaire Readiness Pack (Revenue Trust Sprint), the CRQ Executive Primer and Insurer and Investor Evidence Checklist (CRQ), the Ten Questions on Cyber Risk guide (Decision Defense), board and investor diligence templates, and a checklist for each industry page (SaaS, fintech, healthcare, manufacturing and AI). Some are shared after a short request form.'],
       l: [{ t: 'Ebooks', h: 'executive-briefings.html' }, { t: 'Podcasts', h: 'podcast.html' }, { t: 'News & Insights', h: 'news-insights.html' }, { t: 'Webinars', h: 'webinars.html' }, L.calc], n: ['ebooks', 'podcast', 'news'] },
 
     { id: 'proof', q: 'Can I see proof or case studies?',
@@ -173,7 +174,8 @@
 
     { id: 'careers', q: 'Are you hiring?',
       k: ['career', 'careers', 'job', 'jobs', 'hiring', 'vacancy', 'vacancies', 'intern', 'internship', 'apply', 'work for you', 'open roles', 'recruit'],
-      a: ['FCT is a small, senior team that hires deliberately, with a blend of full-time, fractional and internship roles. The Careers page lists the current openings. You can also write to career@fridrickcybertech.com.'],
+      a: ['FCT is a small, senior team that hires deliberately, with a blend of full-time, fractional and internship roles. The Careers page currently lists four open roles: Junior Sales Development Representative (SDR), Social Media Manager (fractional), Founder\u2019s Office Intern (content and ops) and Cybersecurity Risk Intern (six-month, full-time). Each role has an Apply button that opens an application form.',
+          'If you do not see a role that fits, you can send your resume to career@fridrickcybertech.com.'],
       l: [{ t: 'Careers', h: 'careers.html' }, { t: 'Email careers', h: 'mailto:career@fridrickcybertech.com', x: 1 }], n: ['about'] },
 
     { id: 'contact', q: 'How can I contact FCT?',
@@ -183,7 +185,7 @@
 
     { id: 'legal', q: 'Where are the privacy policy and terms?',
       k: ['privacy', 'terms', 'cookie', 'cookies', 'cookie settings', 'data protection', 'gdpr', 'dpdp', 'grievance', 'grievance officer', 'legal', 'policy', 'privacy policy', 'terms and conditions'],
-      a: ['The Privacy Policy and the Website Terms and Conditions are linked in the site footer, together with Cookie settings, where you can switch analytics and marketing tools on or off.',
+      a: ['The Privacy Policy and the Website Terms and Conditions are linked in the site footer, together with Cookie settings, where you can review your analytics and marketing choices. The Privacy Policy lists the tools and providers the site uses.',
           'The Privacy Policy covers what personal data is collected, why, how long it is kept, who it is shared with, international transfers, and your rights under India\u2019s DPDP Act, GDPR, UK GDPR and US state laws. Privacy requests go to privacy@fridrickcybertech.com; the Grievance Officer in India can be reached at contact@fridrickcybertech.com. Legal queries go to legal@fridrickcybertech.com.',
           'The Terms cover acceptable use, that diagnostics, calculators and content are indicative and not professional advice, intellectual property, liability and governing law. Paid engagements run under a separate signed agreement.'],
       l: [{ t: 'Privacy Policy', h: 'legal/privacy-policy.html' }, { t: 'Terms', h: 'legal/terms.html' }, L.contact], n: ['contact', 'confidential'] },
@@ -263,12 +265,12 @@
 
     { id: 'podcast', q: 'Do you have a podcast?',
       k: ['podcast', 'podcasts', 'episode', 'episodes', 'cyber risk series', 'host', 'video', 'youtube', 'listen'],
-      a: ['Yes. The FRIDRICK Cyber Risk Series features executive conversations about cyber risk, revenue exposure, financial impact, trust and the decisions leaders need to make. It is hosted by Fridrick Charles. Episode 01, "Cybersecurity Is a Business Risk", features guest Ram Teja Chalamalalapalli. New episodes are released as the series unfolds.'],
+      a: ['Yes. The FRIDRICK Cyber Risk Series features executive conversations about cyber risk, revenue exposure, financial impact, trust and the decisions leaders need to make. It is hosted by Fridrick Charles. Episode 01, "Cybersecurity Is a Business Risk", features guest Ram Teja Chalamalalapalli and is available to watch. Three more episodes are announced as coming soon: Episode 02 "Why Security Reviews Kill Deals", Episode 03 "From Vulnerability to Financial Loss" and Episode 04 "The CEO\u2019s Cyber Risk Decision". Guests for those are to be announced.'],
       l: [{ t: 'Podcast', h: 'podcast.html' }], n: ['news', 'ebooks'] },
 
     { id: 'news', q: 'Where can I read your articles?',
       k: ['news', 'article', 'articles', 'blog', 'insights', 'news and insights', 'posts', 'publication', 'publications', 'vciso cost', 'soc 2 for startups'],
-      a: ['News & Insights has perspectives from FRIDRICK CYBER TECH on board reporting, cyber risk quantification and enterprise trust readiness. Recent titles include "SOC 2 Readiness Is an Operating Discipline, Not a Documentation Sprint", "How Much Does a vCISO Cost? A Budget Framework for Growing Companies", "Can a Security Gap Reduce Your Startup Valuation?" and "Cybersecurity Due Diligence vs Technical Due Diligence". The newest article appears first.'],
+      a: ['News & Insights has perspectives from FRIDRICK CYBER TECH on board reporting, cyber risk quantification and enterprise trust readiness. Recent titles include "SOC 2 Readiness Is an Operating Discipline, Not a Documentation Sprint", "Your Enterprise Customer Sent You 300 Security Questions. Who Is Responsible for Answering Them?", "How Much Does a vCISO Cost? A Budget Framework for Growing Companies", "Can a Security Gap Reduce Your Startup Valuation?" and "Cybersecurity Due Diligence vs Technical Due Diligence". The newest article appears first.'],
       l: [{ t: 'News & Insights', h: 'news-insights.html' }], n: ['ebooks', 'podcast'] },
 
     { id: 'webinars', q: 'Do you run webinars?',
@@ -337,7 +339,7 @@
       k: ['vciso', 'virtual ciso', 'fractional ciso', 'fractional vciso', 'full time ciso', 'full-time ciso', 'vciso cost', 'how much does a vciso cost', 'internal ciso', 'need a ciso', 'ciso for startups'],
       a: ['Our articles cover this in depth. They explain what a vCISO does, what it typically costs and what shapes the price, what each budget tier should include, when a growing company needs a full-time CISO, and how a vCISO supports SOC 2 and investor reviews.',
           'One article compares a vCISO platform, an internal CISO and an advisory model by cost, company stage and leadership needs. FCT itself is not a full-time security executive; Decision Defense Advisory gives senior strategic judgement without one.'],
-      l: [{ t: 'Do startups need a vCISO?', h: 'en/virtual-ciso-guide-startups-2026.html' }, { t: 'vCISO cost and budget', h: 'en/vciso-cost-budget-framework-startups.html' }, { t: 'vCISO vs internal CISO vs advisory', h: 'en/vciso-platform-vs-internal-ciso-vs-advisory-model.html' }, L.dd], n: ['dd', 'news', 'notfit'] },
+      l: [{ t: 'Do startups need a vCISO?', h: 'en/virtual-ciso-guide-startups-2026.html' }, { t: 'vCISO cost and budget', h: 'en/vciso-cost-budget-framework-startups.html' }, { t: 'vCISO vs internal CISO vs advisory', h: 'en/vciso-platform-vs-internal-ciso-vs-advisory-model.html' }, { t: 'Fractional vCISO: what to expect', h: 'en/startups-fractional-vciso.html' }, L.dd], n: ['dd', 'news', 'notfit'] },
 
     { id: 'breach-cost', q: 'What does a data breach cost?',
       k: ['cost of a data breach', 'data breach cost', 'breach cost', 'cost of breach', 'shadow ai', 'real cost of a fine', 'financial impact of a breach'],
@@ -359,24 +361,29 @@
       k: ['network security', 'network architecture', 'segmentation', 'firewall', 'edr', 'defence in depth', 'defense in depth', 'smb network', 'secure code', 'secure coding'],
       a: ['The article "SMB Network Security Architecture" covers defence in depth on a realistic budget: segmentation, next-generation firewalls, EDR and a six-week rollout plan. A related article, "AI SaaS Security: Early Warning Beats Response", covers secure-code practice for AI SaaS teams.',
           'FCT is an advisory firm; it is not a provider of day-to-day security operations.'],
-      l: [{ t: 'SMB network security', h: 'en/network-security-architecture-for-smbs.html' }, { t: 'AI SaaS security', h: 'en/secure-code-practice.html' }, { t: 'SMB page', h: 'smb.html' }], n: ['smb', 'news', 'notfit'] },
+      l: [{ t: 'SMB network security', h: 'en/network-security-architecture-for-smbs.html' }, { t: 'AI SaaS security', h: 'en/secure-code-practice.html' }, { t: 'Cybersecurity services for SMBs', h: 'en/modern-smb-businesses.html' }, { t: 'SMB page', h: 'smb.html' }], n: ['smb', 'news', 'notfit'] },
 
     { id: 'risk-register', q: 'Why do risk registers and assessments fall short?',
       k: ['risk register', 'risk register mirage', '3 box method', 'three box method', 'heat map', 'risk assessment noise', 'compliance passed breach', 'who owns risk', 'risk ownership', 'hidden risks'],
       a: ['The article "The Risk Register Mirage" explains why cyber assessments create noise, and how a 3-box method links technical findings to decisions in SaaS, fintech and health. Related articles ask who owns risk when compliance passes but a breach still happens, and which hidden risks SOC 2 and GRC tools miss.'],
-      l: [{ t: 'The risk register mirage', h: 'en/risk-register-mirage-cybersecurity-decisions.html' }, { t: 'Compliance passed, breach happened', h: 'en/compliance-passed-breach-happened-risk-ownership.html' }, { t: 'Risks compliance will not catch', h: 'en/hidden-cybersecurity-risks-compliance-wont-catch.html' }], n: ['dd', 'crq', 'news'] },
+      l: [{ t: 'The risk register mirage', h: 'en/risk-register-mirage-cybersecurity-decisions.html' }, { t: 'Compliance passed, breach happened', h: 'en/compliance-passed-breach-happened-risk-ownership.html' }, { t: 'Risks compliance will not catch', h: 'en/hidden-cybersecurity-risks-compliance-wont-catch.html' }, { t: 'AI security compliance and risk', h: 'en/compliance-and-risk-management.html' }], n: ['dd', 'crq', 'news'] },
 
     { id: 'valuation', q: 'Can a security gap affect startup valuation or funding?',
       k: ['startup valuation', 'valuation', 'security gap', 'fundraising', 'late stage', 'technical due diligence', 'funding round', 'raise funding', 'investor confidence'],
       a: ['Our articles cover this: "Can a Security Gap Reduce Startup Valuation?" (what investors examine, which gaps matter most and how founders protect confidence), "Late-Stage Diligence: Financial and Security Proof", "Beyond SOC 2: What Investors Check in Security" and "Cybersecurity vs Technical Due Diligence".',
           'For work with FCT, see Investor & board diligence.'],
-      l: [{ t: 'Security gap and valuation', h: 'en/security-gap-startup-valuation.html' }, { t: 'Beyond SOC 2', h: 'en/beyond-soc-2-investor-cybersecurity-2026.html' }, L.board], n: ['board', 'deal', 'news'] },
+      l: [{ t: 'Security gap and valuation', h: 'en/security-gap-startup-valuation.html' }, { t: 'Beyond SOC 2', h: 'en/beyond-soc-2-investor-cybersecurity-2026.html' }, { t: 'Investor due diligence checklist', h: 'en/investor-due-diligence.html' }, { t: 'Late-stage diligence', h: 'en/late-stage-fundraising-diligence-financials-security.html' }, { t: 'Cyber vs technical due diligence', h: 'en/cybersecurity-vs-technical-due-diligence-startups.html' }, L.board], n: ['board', 'deal', 'news'] },
 
     { id: 'soc2-roadmap', q: 'What do your SOC 2 articles cover?',
       k: ['soc 2 roadmap', 'soc 2 90 day roadmap', 'soc 2 90 day', '90 day', '90-day', 'compliance roadmap', 'soc 2 cost', 'soc 2 timeline', 'soc 2 checklist', 'continuous assurance', 'diy soc 2', 'soc 2 certified but breached', 'soc 2 articles'],
       a: ['Several articles cover SOC 2 for startups: costs, India-specific timelines and an audit checklist; DIY versus expert-led compliance; a 90-day compliance roadmap for funded startups; continuous assurance; SOC 2 as an operating discipline rather than a sprint; and why a certified company can still be breached.',
           'FCT supports readiness and evidence strategy but does not issue certifications or replace an independent auditor.'],
-      l: [{ t: 'SOC 2 for startups: costs and checklist', h: 'en/soc-2-for-startups.html' }, { t: '90-day compliance roadmap', h: 'en/90-day-compliance-roadmap.html' }, { t: 'Continuous assurance', h: 'en/soc2-continuous-assurance-startups-2026.html' }], n: ['soc2', 'news', 'call'] },
+      l: [{ t: 'SOC 2 for startups: costs and checklist', h: 'en/soc-2-for-startups.html' }, { t: '90-day compliance roadmap', h: 'en/90-day-compliance-roadmap.html' }, { t: 'Continuous assurance', h: 'en/soc2-continuous-assurance-startups-2026.html' }, { t: 'SOC 2 in 2026: close deals faster', h: 'en/soc-2-for-startups-in-2026.html' }, { t: 'DIY vs expert-led SOC 2', h: 'en/soc2-for-startups.html' }, { t: 'SOC 2 certified but breached', h: 'en/soc2-compliance-failure-post-certification.html' }, { t: 'SOC 2 as an operating discipline', h: 'en/soc2-readiness-operating-discipline.html' }], n: ['soc2', 'news', 'call'] },
+
+    { id: 'sales-friction', q: 'How does cyber risk advisory help with sales friction?',
+      k: ['sales friction', 'slow deals', 'deals stall', 'security review friction', 'sales cycle', 'close deals faster', 'deal friction', 'sales enablement', 'why startups need cybersecurity', 'cybersecurity from day one', 'cyber crq for startups'],
+      a: ['Several articles look at cyber risk advisory as sales-friction relief for SaaS companies: how unclear evidence and unowned answers slow enterprise reviews, and how a prepared, accurate response speeds them up. Related guides explain why every startup needs cybersecurity from day one and give a founder guide to cyber risk quantification for startups and for founders and CFOs.'],
+      l: [{ t: 'Cut SaaS sales friction', h: 'en/cyber-risk-advisory-for-saas-companies.html' }, { t: 'Advisory that removes sales friction', h: 'en/cyber-risk-advisory-removes-security-review-friction.html' }, { t: 'Cybersecurity from day one', h: 'en/why-every-startup-needs-cybersecurity-from-day-one.html' }, { t: 'CRQ for startups', h: 'en/cyber-risk-quantification-for-startups.html' }, { t: 'CRQ for founders and CFOs', h: 'en/cyber-risk-quantification-for-founders-and-cfo.html' }], n: ['questionnaire', 'rts', 'news'] },
 
     { id: 'bot', q: 'Who am I talking to?',
       k: ['cyberfridn', 'cyber fridn', 'your name', 'what is your name', 'are you ai', 'are you a bot', 'are you human', 'are you real', 'chatbot', 'bot', 'who am i talking', 'this chat', 'who are you really'],
