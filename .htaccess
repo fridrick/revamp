@@ -18,12 +18,16 @@ RewriteRule ^ https://fridrickcybertech.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.fridrickcybertech\.com$ [NC]
 RewriteRule ^ https://fridrickcybertech.com%{REQUEST_URI} [L,R=301]
 
+# Old sub-domain (fridn.) -> main site
+RewriteCond %{HTTP_HOST} ^fridn\.fridrickcybertech\.com$ [NC]
+RewriteRule ^ https://fridrickcybertech.com/ [L,R=301]
+
 # /index.html is the same page as / : send it to the one canonical URL (query string is kept)
 RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
 RewriteRule ^index\.html$ / [R=301,L]
 
 # ---- 301 redirects: old blog URLs (previous site) -> /en/<slug>.html ----------------------------
-RewriteRule ^security-readiness\.html$ / [R=301,L]
+RewriteRule ^security-readiness(?:\.html)?/?$ / [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?cyber-risk-insights/?$ /news-insights.html [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?90-day-compliance-roadmap/?$ /en/90-day-compliance-roadmap.html [R=301,L,NC]
 RewriteRule ^(?:insights/|blog/)?beyond-soc-2-investor-cybersecurity-2026/?$ /en/beyond-soc-2-investor-cybersecurity-2026.html [R=301,L,NC]
@@ -62,6 +66,56 @@ RewriteRule ^(?:insights/|blog/)?why-startups-fail-security-reviews/?$ /en/why-s
 
 # Removed page: /resources.html -> Ebooks and guides
 RewriteRule ^resources(?:\.html)?/?$ /executive-briefings.html [R=301,L,NC]
+
+# ---- 301 redirects: other old pages (previous site, extension-less URLs) -> current pages -----
+RewriteRule ^(?:insights/|blog/)?cost-of-a-data-breach-2026-saas-leaders/?$ /en/cost-of-a-data-breach-2025-saas-leaders.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?how-founders-should-prepare-financials-and-security-evidence-for-late-stage-diligence/?$ /en/late-stage-fundraising-diligence-financials-security.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?vciso-platform-vs-internal-ciso-hire-vs-advisory/?$ /en/vciso-platform-vs-internal-ciso-vs-advisory-model.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-advisory-sales-friction-relief-saas-companies/?$ /en/cyber-risk-advisory-for-saas-companies.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?soc2-for-startups-2026-close-enterprise-deals/?$ /en/soc-2-for-startups-in-2026.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cybersecurity-due-diligence-vs-technical-due-diligence/?$ /en/cybersecurity-vs-technical-due-diligence-startups.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-quantification-for-founders-and-cfos/?$ /en/cyber-risk-quantification-for-founders-and-cfo.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?can-a-security-gap-reduce-startup-valuation/?$ /en/security-gap-startup-valuation.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?pentest-reports-investors-want-to-see/?$ /en/investor-ready-penetration-testing-reports.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?compliance-friction/?$ /en/cyber-risk-advisory-removes-security-review-friction.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-advisory-firm/?$ /about.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?about-fridrick-cyber-tech/?$ /about.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?about-us/?$ /about.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-leadership/?$ /leadership.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?career/?$ /careers.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cybersecurity-careers/?$ /careers.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-financial-exposure-calculator/?$ /calculator.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?fridrick-crq-fair-worksheet/?$ /crq.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-quantification/?$ /crq.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?crq-and-trust-intelligence/?$ /crq.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?use-cases/?$ /case-studies.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?decision-defense-advisory/?$ /decision-defense.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?readiness-resources-and-toolkits/?$ /executive-briefings.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?readiness-resources/?$ /executive-briefings.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?partner-ecosystem/?$ /partners.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?insights/?$ /news-insights.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?articles/?$ /news-insights.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-podcast/?$ /podcast.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?cyber-risk-series/?$ /podcast.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?our-advisory-models/?$ /pricing.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?fridrick-advisory-for-startup/?$ /startups.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?webinar/?$ /webinars.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?contact-cyber-risk-advisor/?$ /contact.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?faq/?$ /advisory-faq.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?fridrick-cyber-tech-privacy-policy/?$ /legal/privacy-policy.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?terms-and-conditions/?$ /legal/terms.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?revenue-trust-sprit/?$ /revenue-trust-sprint.html [R=301,L,NC]
+RewriteRule ^(?:insights/|blog/)?industries/?$ /industries/ai.html [R=301,L,NC]
+
+# Old throw-away test page: tell search engines it is gone
+RewriteRule ^test/?$ - [G,L,NC]
+
+# Old blog/insights URLs with no exact match: send to the articles listing
+RewriteRule ^(?:blog|insights)/.+$ /news-insights.html [R=301,L,NC]
+
+# Old extension-less address of a page that exists now (/about -> /about.html, /industries/saas -> /industries/saas.html)
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^((?:industries/|en/|legal/)?[a-z0-9-]+)/?$ /$1.html [R=301,L,NC]
 
 # ---- Only safe HTTP methods (blocks TRACE/TRACK/PUT/DELETE/CONNECT etc.) ------------------
 RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|POST|OPTIONS)$ [NC]
