@@ -53,3 +53,44 @@
     b.classList.toggle('is-open', open);
   });
 })();
+
+/* FCT transformation: drag-to-compare reveal. Sweeps once on first view, then follows the visitor's drag or arrow keys. */
+(function () {
+  var box = document.querySelector('[data-cl]');
+  if (!box) return;
+  var rng = box.querySelector('.cl-rng');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var raf = 0, used = false;
+  function set(v) {
+    v = Math.max(0, Math.min(100, v));
+    box.style.setProperty('--p', v + '%');
+    rng.value = v;
+    rng.setAttribute('aria-valuetext', v < 35 ? 'Mostly before FCT' : v > 65 ? 'Mostly with FCT' : 'Comparing before and with FCT');
+  }
+  function stop() { if (raf) cancelAnimationFrame(raf); raf = 0; if (!used) { used = true; box.classList.add('is-used'); } }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (e) { box.addEventListener(e, stop, { passive: true }); });
+  rng.addEventListener('input', function () { stop(); set(+rng.value); });
+  set(42);
+  if (reduce || !('IntersectionObserver' in window)) return;
+  var ran = false;
+  new IntersectionObserver(function (es) {
+    if (!es[0].isIntersecting || ran) return;
+    ran = true;
+    var t0 = 0, keys = [[0, 42], [900, 6], [2300, 94], [3900, 42]];
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var t = ts - t0, v = 42;
+      for (var i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          var a = keys[i - 1], b = keys[i], k = (t - a[0]) / (b[0] - a[0]);
+          k = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+          v = a[1] + (b[1] - a[1]) * k; break;
+        }
+        v = keys[i][1];
+      }
+      set(v);
+      if (t < keys[keys.length - 1][0]) raf = requestAnimationFrame(step); else raf = 0;
+    }
+    raf = requestAnimationFrame(step);
+  }, { threshold: 0.45 }).observe(box);
+})();
