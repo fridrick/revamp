@@ -66,9 +66,13 @@
       side.appendChild(el('h4','nf-h','Topics in this issue'));
       var ul=el('ul','nf-chips');kws.forEach(function(k){ul.appendChild(el('li',null,k));});side.appendChild(ul);
     }
-    side.appendChild(el('h4','nf-h','About the newsletter'));
-    var fl=el('ul','nf-facts');['Monthly, one short issue','Written for founders, CTOs, CFOs and first-time CISOs','Opens as a PDF in your browser'].forEach(function(x){fl.appendChild(el('li',null,x));});
-    side.appendChild(fl);
+    [['What it covers',['Security review and questionnaire delays in enterprise deals','Who should own each cyber risk, and what a good answer looks like','Regulation dates that affect buyers, such as DPDP and the EU AI Act']],
+     ['Why leaders read it',['Turns cyber risk into a business decision, not a technical report','A short read that a CEO, CFO or board member can act on','Points to the evidence a buyer or investor will ask for']],
+     ['For sales and buyers',['Sales: fewer stalled deals and faster answers to security questions','Buyers: what to ask a vendor and what good evidence looks like'],],
+     ['Format',['Monthly, one short issue, for founders, CTOs, CFOs and first-time CISOs']]].forEach(function(s){
+      side.appendChild(el('h4','nf-h',s[0]));
+      var fl=el('ul','nf-facts');s[1].forEach(function(x){fl.appendChild(el('li',null,x));});side.appendChild(fl);
+    });
     g.appendChild(c);g.appendChild(b);g.appendChild(side);return g;
   }
   function mosaic(list,base){
@@ -193,5 +197,34 @@
   var box=document.querySelector('.nl-issues');if(!box)return;
   var now=Date.now(),vis=0;
   [].forEach.call(box.querySelectorAll('.nl-card'),function(a){if(Date.parse(a.getAttribute('data-pub'))>now)a.hidden=true;else{if(!vis)a.classList.add('is-lead');vis++;}});
-  if(!vis&&!box.querySelector('.nl-empty')){var p=document.createElement('p');p.className='nl-empty';p.textContent='The first issue is on its way. Subscribe below and you will be told when it is published.';box.appendChild(p);}
+  if(!vis&&!box.querySelector('.nl-empty')){var p=document.createElement('p');p.className='nl-empty';p.textContent='The first issue is on its way. Subscribe below and you will be told when it is published.';box.appendChild(p);return;}
+  /* Search by title, topic or date, filter by month, and load older issues 3 at a time. */
+  var cards=[].filter.call(box.querySelectorAll('.nl-card'),function(a){return !a.hidden;}),PAGE=3,shown=PAGE;
+  var MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function ym(a){var d=new Date(Date.parse(a.getAttribute('data-pub')));return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2);}
+  var bar=document.createElement('div');bar.className='nl-tools';
+  var lab=document.createElement('label');lab.className='nl-sr';lab.setAttribute('for','nlQ');lab.textContent='Search past issues';
+  var q=document.createElement('input');q.type='search';q.id='nlQ';q.placeholder='Search past issues by title, topic or month';q.autocomplete='off';
+  var sl=document.createElement('select');sl.id='nlM';sl.setAttribute('aria-label','Filter by month');
+  var o0=document.createElement('option');o0.value='';o0.textContent='All dates';sl.appendChild(o0);
+  var seen={};cards.forEach(function(a){var k=ym(a);if(seen[k])return;seen[k]=1;var o=document.createElement('option');o.value=k;o.textContent=MN[+k.slice(5)-1]+' '+k.slice(0,4);sl.appendChild(o);});
+  var cnt=document.createElement('p');cnt.className='nl-count';cnt.setAttribute('role','status');cnt.setAttribute('aria-live','polite');
+  var more=document.createElement('button');more.type='button';more.className='nl-more';more.textContent='Load more issues';
+  bar.appendChild(lab);bar.appendChild(q);bar.appendChild(sl);
+  var h=box.querySelector('.nl-h');(h?h.after(bar):box.prepend(bar));bar.after(cnt);box.appendChild(more);
+  var none=document.createElement('p');none.className='nl-empty';none.hidden=true;none.textContent='No issues match your search. Try a different word or choose All dates.';box.insertBefore(none,more);
+  function apply(reset){
+    if(reset)shown=PAGE;
+    var t=q.value.trim().toLowerCase(),m=sl.value,hit=cards.filter(function(a){
+      var d=new Date(Date.parse(a.getAttribute('data-pub')));
+      var txt=(a.textContent+' '+MN[d.getMonth()]+' '+d.getFullYear()).toLowerCase();
+      return (!m||ym(a)===m)&&(!t||t.split(/\s+/).every(function(w){return txt.indexOf(w)>-1;}));
+    });
+    cards.forEach(function(a){a.hidden=hit.indexOf(a)<0||hit.indexOf(a)>=shown;});
+    none.hidden=hit.length>0;more.hidden=hit.length<=shown;
+    cnt.textContent=hit.length?'Showing '+Math.min(shown,hit.length)+' of '+hit.length+(hit.length===1?' issue':' issues'):'';
+  }
+  q.addEventListener('input',function(){apply(true);});sl.addEventListener('change',function(){apply(true);});
+  more.addEventListener('click',function(){shown+=PAGE;apply(false);});
+  apply(true);
 })();
