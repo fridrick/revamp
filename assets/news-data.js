@@ -334,4 +334,15 @@ window.FCT_NEWS = { posts: [
         "read":  5,
         "image":  "assets/blog/state-of-threat-intelligence-2025-hero.jpg"
     }
+], newsletters: [
+    {
+        "no":  1,
+        "slug":  "the-trust-brief-issue-01",
+        "title":  "The Trust Brief, Issue 01: The Sale Now Has a Second Decision",
+        "summary":  "Half of enterprise buyers say security review is their top delay after choosing a vendor. See what leadership must own to get across it.",
+        "published":  "2027-01-02T10:00:00+05:30",
+        "pdf":  "assets/newsletter/the-trust-brief-issue-01.pdf",
+        "keywords":  "security review delays enterprise deals, enterprise security review, cyber risk ownership, evidence pack, trust readiness score, DPDP Rules 2027, EU AI Act dates, AI governance register, vendor risk, cyber risk loss range, The Trust Brief newsletter, FRIDRICK CYBER TECH",
+        "image":  "assets/blog/the-trust-brief-issue-01-hero.jpg"
+    }
 ] };

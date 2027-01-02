@@ -42,9 +42,60 @@
     if(withSum)t.appendChild(el('p','mo-sum',p.summary));
     t.appendChild(meta(p,false));a.appendChild(t);return a;
   }
+  /* Newsletter issues whose date has been reached, newest first. */
+  var NL=(D.newsletters||[]).filter(function(n){return Date.parse(n.published)<=now;})
+    .sort(function(a,b){return Date.parse(b.published)-Date.parse(a.published);});
+  function nfeat(n){
+    var g=el('div','nf-grid');g.style.setProperty('--a','#0a6b1c');
+    var c=el('a','nf-cover');c.href=n.pdf;c.target='_blank';c.rel='noopener';
+    c.setAttribute('aria-label','Open '+n.title+' as a PDF (opens in a new tab)');
+    if(n.image){var im=el('img');im.src=n.image;im.alt='';im.loading='lazy';im.decoding='async';c.appendChild(im);}
+    c.appendChild(el('span','nf-badge','Issue '+('0'+n.no).slice(-2)));
+    var b=el('div','nf-body');
+    b.appendChild(el('span','mo-cat','The Trust Brief \u00B7 Monthly newsletter'));
+    var h=el('h3'),ha=el('a',null,n.title);ha.href=n.pdf;ha.target='_blank';ha.rel='noopener';h.appendChild(ha);b.appendChild(h);
+    b.appendChild(el('p','mo-sum',n.summary));
+    var m=el('p','ni-meta'),t=el('time',null,fmt(n.published,false));t.setAttribute('datetime',n.published);m.appendChild(t);m.appendChild(document.createTextNode(' \u00B7 PDF'));b.appendChild(m);
+    var act=el('p','nf-act'),r=el('a','nf-b nf-b--p','Read the issue');r.href=n.pdf;r.target='_blank';r.rel='noopener';
+    var d=el('a','nf-b','Download PDF');d.href=n.pdf;d.setAttribute('download','');
+    var s=el('a','nf-b','Subscribe by email');s.href='#subscribe';
+    act.appendChild(r);act.appendChild(d);act.appendChild(s);b.appendChild(act);
+    var side=el('div','nf-side');
+    var kws=(n.keywords||'').split(',').map(function(x){return x.trim();}).filter(function(x){return x&&!/fridrick|trust brief/i.test(x);}).slice(0,6);
+    if(kws.length){
+      side.appendChild(el('h4','nf-h','Topics in this issue'));
+      var ul=el('ul','nf-chips');kws.forEach(function(k){ul.appendChild(el('li',null,k));});side.appendChild(ul);
+    }
+    side.appendChild(el('h4','nf-h','About the newsletter'));
+    var fl=el('ul','nf-facts');['Monthly, one short issue','Written for founders, CTOs, CFOs and first-time CISOs','Opens as a PDF in your browser'].forEach(function(x){fl.appendChild(el('li',null,x));});
+    side.appendChild(fl);
+    g.appendChild(c);g.appendChild(b);g.appendChild(side);return g;
+  }
   function mosaic(list,base){
-    var w=el('section','ni-mos');w.setAttribute('aria-labelledby','niFeat');
-    w.appendChild(el('h2','ni-label','Latest articles')).id='niFeat';
+    var w=el('section','ni-mos');w.setAttribute('aria-labelledby',NL.length?'niTabA':'niFeat');
+    var tabs=null,panA=null,panN=null;
+    if(NL.length){
+      tabs=el('div','ni-tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Latest from FCT');
+      var tA=el('button','ni-tab','Latest articles'),tN=el('button','ni-tab','Latest newsletter');
+      tA.type=tN.type='button';tA.id='niTabA';tN.id='niTabN';
+      tA.setAttribute('role','tab');tN.setAttribute('role','tab');
+      tA.setAttribute('aria-controls','niPanA');tN.setAttribute('aria-controls','niPanN');
+      if(Date.now()-Date.parse(NL[0].published)<=45*864e5){tN.appendChild(document.createTextNode(' '));tN.appendChild(el('span','ni-new','New'));}
+      tabs.appendChild(tA);tabs.appendChild(tN);w.appendChild(tabs);
+      var pick=function(n,focus){
+        var a=n===0;
+        tA.setAttribute('aria-selected',a?'true':'false');tN.setAttribute('aria-selected',a?'false':'true');
+        tA.tabIndex=a?0:-1;tN.tabIndex=a?-1:0;panA.hidden=!a;panN.hidden=a;
+        if(focus)(a?tA:tN).focus();
+      };
+      tA.addEventListener('click',function(){pick(0);});tN.addEventListener('click',function(){pick(1);});
+      tabs.addEventListener('keydown',function(e){
+        var k=e.key;if(k==='ArrowRight'||k==='ArrowLeft'||k==='Home'||k==='End'){e.preventDefault();pick(k==='Home'?0:k==='End'?1:(tA.getAttribute('aria-selected')==='true'?1:0),true);}
+      });
+      w._pick=pick;
+    }else{
+      w.appendChild(el('h2','ni-label','Latest articles')).id='niFeat';
+    }
     var g=el('div','mo-grid'),big=list[0];
     var b=el('a','mo-big');b.href=base+big.slug+'.html';b.style.setProperty('--a',col(big));
     b.appendChild(thumb(big,'mo-bimg',base));b.appendChild(el('span','mo-cat',big.category));
@@ -52,7 +103,12 @@
     g.appendChild(b);
     var mid=el('div','mo-mid');list.slice(1,3).forEach(function(p){mid.appendChild(mrow(p,base,true));});g.appendChild(mid);
     var sm=el('div','mo-small');list.slice(3,6).forEach(function(p){sm.appendChild(mrow(p,base,false));});g.appendChild(sm);
-    w.appendChild(g);return w;
+    if(NL.length){
+      panA=el('div','ni-pan');panA.id='niPanA';panA.setAttribute('role','tabpanel');panA.setAttribute('aria-labelledby','niTabA');panA.appendChild(g);
+      panN=el('div','ni-pan');panN.id='niPanN';panN.setAttribute('role','tabpanel');panN.setAttribute('aria-labelledby','niTabN');panN.appendChild(nfeat(NL[0]));
+      w.appendChild(panA);w.appendChild(panN);w._pick(0);
+    }else w.appendChild(g);
+    return w;
   }
   var root=document.getElementById('niRoot');
   if(root){
@@ -136,6 +192,6 @@
 (function(){
   var box=document.querySelector('.nl-issues');if(!box)return;
   var now=Date.now(),vis=0;
-  [].forEach.call(box.querySelectorAll('.nl-row'),function(a){if(Date.parse(a.getAttribute('data-pub'))>now)a.hidden=true;else vis++;});
+  [].forEach.call(box.querySelectorAll('.nl-card'),function(a){if(Date.parse(a.getAttribute('data-pub'))>now)a.hidden=true;else{if(!vis)a.classList.add('is-lead');vis++;}});
   if(!vis&&!box.querySelector('.nl-empty')){var p=document.createElement('p');p.className='nl-empty';p.textContent='The first issue is on its way. Subscribe below and you will be told when it is published.';box.appendChild(p);}
 })();
