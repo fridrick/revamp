@@ -3407,3 +3407,7 @@ html body .crq-who .ic svg{width:34px;height:34px}
 html body .crq-who h3{font:700 .92rem/1.35 var(--fx-b,inherit);color:#fff;text-wrap:balance}
 @media(max-width:1000px){html body .crq-who{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}html body .crq-who article:nth-child(even){margin-top:0}}
 @media(max-width:620px){html body .crq-who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Related-link cards: bold titles */
+html body .crq-rel h3{font-weight:700 !important;letter-spacing:-.005em}
+html body .crq-rel p{font-weight:500;color:#3f4f59}
