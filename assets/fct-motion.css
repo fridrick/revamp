@@ -3374,3 +3374,17 @@ html body header#siteHeader .mega-panel .mm-feature .fx-btn {
   letter-spacing: .07em !important;
   text-transform: uppercase;
 }
+
+/* dd-band blended: sits on the section background instead of a raised card */
+html body .dd-band{background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible;padding:clamp(8px,1.4vw,16px) 0}
+html body .dd-band::before{display:none}
+html body .dd-band .dd-bk::after{background:linear-gradient(90deg,rgba(10,127,46,.35),transparent)}
+html body .dd-band .dd-bf li{background:rgba(255,255,255,.55);border:1px solid rgba(10,80,40,.10);border-radius:16px;box-shadow:0 1px 2px rgba(10,50,25,.05);backdrop-filter:none}
+html body .dd-band .dd-bf li::before{left:14px;right:14px;height:2px;border-radius:2px;background:linear-gradient(90deg,#00B82F,rgba(0,184,47,0))}
+html body .dd-band .dd-bf li:hover{transform:translateY(-3px);background:rgba(255,255,255,.85);border-color:rgba(0,150,45,.35);box-shadow:0 14px 26px -20px rgba(10,50,25,.45)}
+html body .dd-band .dd-bi{box-shadow:none;background:linear-gradient(145deg,#1f3f31,#0d1c15)}
+html body .dd-band .dd-bf b{filter:none}
+html body .dd-band .dd-bc2{border-top:1px solid rgba(10,80,40,.14)}
+html body .dd-band .dd-bn::before{box-shadow:none;height:2px;background:linear-gradient(90deg,rgba(0,170,45,.75),rgba(0,170,45,.25))}
+html body .dd-band .dd-bn i{box-shadow:0 0 0 4px rgba(0,214,57,.13)}
+html body .dd-band .dd-bn .dd-bg{box-shadow:none;background:linear-gradient(180deg,#14d94c,#09a534)}

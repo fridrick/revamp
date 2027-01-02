@@ -130,6 +130,7 @@ Website: https://fridrickcybertech.com/
 
 
 
+
 ## Newsletter
 The Trust Brief is FRIDRICK CYBER TECH's monthly newsletter on cyber risk in leadership language, for founders, CTOs, CFOs and first-time CISOs. Each issue is a PDF that opens in the browser. Archive: https://fridrickcybertech.com/news-insights.html#newsletter
 - [The Trust Brief, Issue 01: The Sale Now Has a Second Decision](https://fridrickcybertech.com/assets/newsletter/the-trust-brief-issue-01.pdf): Half of enterprise buyers say security review is their top delay after choosing a vendor. See what leadership must own to get across it. Topics: security review delays enterprise deals, enterprise security review, cyber risk ownership, evidence pack, trust readiness score, DPDP Rules 2027, EU AI Act dates, AI governance register, vendor risk, cyber risk loss range, The Trust Brief newsletter, FRIDRICK CYBER TECH.
