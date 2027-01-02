@@ -122,7 +122,8 @@
     root.addEventListener('mouseleave', function () { hoverT = setTimeout(function () { setOpen(false); }, 650); });
   }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('is-open')) { setOpen(false); knob.focus(); } });
-  document.addEventListener('click', function (e) { if (!root.contains(e.target)) setOpen(false); });
+  /* composedPath is read at dispatch time: setOpen() swaps the knob icon, which detaches the tapped <svg>, so root.contains(e.target) would wrongly be false and the menu would close again instantly. */
+  document.addEventListener('click', function (e) { var p = e.composedPath ? e.composedPath() : null; var inside = p && p.length ? p.indexOf(root) > -1 : root.contains(e.target); if (!inside) setOpen(false); });
 
   function sections() { return Array.prototype.slice.call(document.querySelectorAll('main section, main .fx-sec, main .page-hero')).filter(function (s) { return s.offsetHeight > 120; }); }
   acts.forEach(function (a) {
