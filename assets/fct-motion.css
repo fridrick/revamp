@@ -3446,3 +3446,6 @@ html body .cq-list.cq-puz li:nth-child(-n+4)::before{display:block;content:"";po
 html body .cq-list.cq-puz li>*{position:relative;z-index:1}
 @media(max-width:520px){html body .cq-list.cq-puz{gap:22px}html body .cq-list.cq-puz li:nth-child(odd)::after{display:none}html body .cq-list.cq-puz li:nth-child(-n+5)::before{display:block;content:"";position:absolute;left:28px;bottom:-23px;width:22px;height:24px;border-radius:6px;background:var(--c)}}
 @media(prefers-reduced-motion:reduce){html body .cq-list.cq-puz li{transition:none}html body .cq-list.cq-puz li:hover{transform:none}}
+
+/* CAOS home: space above the button now the list is gone */
+html body section#caos .cs .fx-btn{margin-top:26px}
