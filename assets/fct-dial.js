@@ -186,3 +186,35 @@
   window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 })();
+
+/* Mobile "Back" pill: lets a visitor return to the page they just came from on this site (for example home -> product page -> back to home).
+   Shown only on phones and tablets, only when the previous page was on this site, and never on the home page. Same CSP-safe pattern as the dial: external file, injected CSS, no inline handlers. */
+(function () {
+  'use strict';
+  if (window.__fctBack) return; window.__fctBack = true;
+  var path = location.pathname.replace(/\/+$/, '');
+  if (path === '' || /\/index\.html$/.test(path)) return;
+  var ref = document.referrer || '';
+  var internal = false;
+  try { internal = !!ref && new URL(ref).origin === location.origin && new URL(ref).pathname !== location.pathname; } catch (e) { internal = false; }
+  var key = 'fctBack:' + path;
+  try { if (internal) sessionStorage.setItem(key, '1'); else if (sessionStorage.getItem(key) === '1') internal = true; } catch (e) { /* storage blocked: rely on referrer only */ }
+  if (!internal || history.length < 2) return;
+
+  var css = '.fct-back{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));z-index:280;display:none;align-items:center;gap:6px;height:40px;padding:0 16px 0 11px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(23,31,39,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:600 13.5px/1 inherit;font-family:inherit;letter-spacing:.01em;cursor:pointer;box-shadow:0 10px 24px -10px rgba(0,0,0,.6);-webkit-tap-highlight-color:transparent}' +
+    '.fct-back svg{width:18px;height:18px;flex:none;color:#00D929}' +
+    '.fct-back.fct-back--up{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 68px)}' +
+    '.fct-back:hover,.fct-back:focus-visible{border-color:#00D929}' +
+    '.fct-back:focus-visible{outline:2px solid #00D929;outline-offset:2px}' +
+    '@media (max-width:900px){.fct-back{display:inline-flex}body.menu-open .fct-back{display:none}}' +
+    '@media print{.fct-back{display:none}}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'fct-back'; b.setAttribute('aria-label', 'Go back to the previous page');
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Back';
+  b.addEventListener('click', function () {
+    if (history.length > 1) history.back(); else location.href = ref;
+  });
+  if (document.querySelector('.fx-sticky')) b.classList.add('fct-back--up');
+  document.body.appendChild(b);
+})();
