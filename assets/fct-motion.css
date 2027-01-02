@@ -3298,3 +3298,79 @@ html body .cp-pill img{display:block;width:122%;max-width:none;flex:none;margin-
   html body .cp-2,html body .cp-4{margin-top:24px}html body .cp-3{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){html body .cp-pill{transition:none}html body .cp-pill:hover{transform:none}}
+
+/* ===== Premium menu typography (top-level menu, mega-menu columns, feature card) =====
+   Noto Sans throughout for a clean, professional read; Newsreader (display serif, weight 500 is the heaviest loaded)
+   only for the feature-card headline, matching the site's page headings. */
+html body header#siteHeader .nav-links .nav-trigger,
+html body header#siteHeader .nav-links .nav-direct {
+  font-family: var(--fx-b);
+  font-weight: 500;
+  letter-spacing: .012em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html body header#siteHeader .mega-panel {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+html body header#siteHeader .mega-panel .mm-heading {
+  font-family: var(--fx-b);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: .22em;
+  color: #7DFFA6;
+}
+html body header#siteHeader .mega-panel .mm-title {
+  font-family: var(--fx-b);
+  font-weight: 600;
+  font-size: 14.5px;
+  line-height: 1.35;
+  letter-spacing: -.003em;
+  color: #fff;
+}
+html body header#siteHeader .mega-panel .mm-desc {
+  font-family: var(--fx-b);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.6;
+  letter-spacing: .003em;
+  color: #b3c0c9;
+}
+html body header#siteHeader .mega-panel .mm-item:hover .mm-title,
+html body header#siteHeader .mega-panel .mm-item:focus-visible .mm-title {
+  color: #7DFFA6;
+}
+html body header#siteHeader .mega-panel .tag {
+  font-family: var(--fx-b);
+  font-weight: 700;
+  font-size: 9.5px;
+  line-height: 1.2;
+  letter-spacing: .14em;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+html body header#siteHeader .mega-panel .mm-feature .mm-title {
+  font-family: var(--fx-d);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -.005em;
+  color: #fff;
+}
+html body header#siteHeader .mega-panel .mm-feature p {
+  font-family: var(--fx-b);
+  font-weight: 400;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #c3ced6;
+}
+html body header#siteHeader .mega-panel .mm-feature .fx-btn {
+  font-family: var(--fx-b);
+  font-weight: 600;
+  font-size: 11.5px !important;
+  line-height: 1.3 !important;
+  letter-spacing: .07em !important;
+  text-transform: uppercase;
+}

@@ -7746,3 +7746,4 @@
 
 /* Standard pages (resources, webinars, ebooks) share this theme: clear the full-width header */
 html body .page-hero.fx-hero{ padding-top:clamp(120px,12vw,148px); }
+
