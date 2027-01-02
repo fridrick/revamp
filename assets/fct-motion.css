@@ -3388,3 +3388,22 @@ html body .dd-band .dd-bc2{border-top:1px solid rgba(10,80,40,.14)}
 html body .dd-band .dd-bn::before{box-shadow:none;height:2px;background:linear-gradient(90deg,rgba(0,170,45,.75),rgba(0,170,45,.25))}
 html body .dd-band .dd-bn i{box-shadow:0 0 0 4px rgba(0,214,57,.13)}
 html body .dd-band .dd-bn .dd-bg{box-shadow:none;background:linear-gradient(180deg,#14d94c,#09a534)}
+
+/* Who this is for: hanging ribbon banners */
+html body .crq-who{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:1120px;padding-top:26px;position:relative;align-items:start}
+html body .crq-who:before{content:"";position:absolute;left:-12px;right:-12px;top:26px;height:1px;background:linear-gradient(90deg,transparent,rgba(16,24,32,.16) 12%,rgba(16,24,32,.16) 88%,transparent)}
+html body .crq-who article{--c1:#0a6b1c;--c2:#0fa53a;position:relative;min-height:0;padding:50px 14px 64px;gap:12px;align-items:center;text-align:center;border-radius:0;color:#fff;background:linear-gradient(180deg,var(--c2),var(--c1));box-shadow:none;clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),50% 100%,0 calc(100% - 34px));filter:none;transition:transform .3s}
+html body .crq-who article:nth-child(6n+2){--c1:#0b5a5a;--c2:#12898a}
+html body .crq-who article:nth-child(6n+3){--c1:#1b2f3a;--c2:#355566}
+html body .crq-who article:nth-child(6n+4){--c1:#07661f;--c2:#1bbf4a}
+html body .crq-who article:nth-child(6n+5){--c1:#0e4f4f;--c2:#1f9a8a}
+html body .crq-who article:nth-child(6n){--c1:#121c24;--c2:#2b4452}
+html body .crq-who article:nth-child(even){margin-top:22px}
+html body .crq-who article:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:rgba(0,0,0,.28)}
+html body .crq-who article:after{content:"";position:absolute;left:0;right:0;top:12px;height:1px;background:rgba(255,255,255,.22)}
+html body .crq-who article:hover{transform:translateY(8px);box-shadow:none}
+html body .crq-who .ic{width:auto;height:auto;border-radius:0;background:none;color:#fff;margin-top:4px}
+html body .crq-who .ic svg{width:34px;height:34px}
+html body .crq-who h3{font:700 .92rem/1.35 var(--fx-b,inherit);color:#fff;text-wrap:balance}
+@media(max-width:1000px){html body .crq-who{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:26px}html body .crq-who article:nth-child(even){margin-top:0}}
+@media(max-width:620px){html body .crq-who{grid-template-columns:repeat(2,minmax(0,1fr))}}
