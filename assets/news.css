@@ -454,3 +454,21 @@ html body .ns-note{color:#52606b}
 .nl-sec .nl-more{display:block;margin:6px auto 0;padding:12px 26px;border:1px solid #00D929;border-radius:999px;background:transparent;color:#7DFFA6;font:600 .9rem var(--fx-b);cursor:pointer;transition:background .2s,color .2s}
 .nl-sec .nl-more:hover,.nl-sec .nl-more:focus-visible{background:#00D929;color:#06140a}
 .nl-sec .nl-more[hidden],.nl-sec .nl-empty[hidden]{display:none}
+
+/* Newsletter panel redesign: two-column hero, topics under the summary, three insight cards below */
+.nf-wrap{display:grid;gap:30px}
+.nf-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.nf-cover{aspect-ratio:16/11;border-radius:14px;box-shadow:0 26px 50px -28px rgba(16,24,32,.55)}
+.nf-body h3{font-size:clamp(1.5rem,2.3vw,2.1rem)}
+.nf-body .mo-sum{-webkit-line-clamp:5;font-size:1.02rem;line-height:1.65}
+.nf-topics{margin-top:22px;padding-top:18px;border-top:1px solid #e3e8ec}
+.nf-topics .nf-chips{margin:10px 0 0}
+.nf-fmt{margin:14px 0 0;font:500 .8rem var(--fx-b);color:#7b8791}
+.nf-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nf-card{position:relative;padding:26px 24px 22px;border:1px solid #e3e8ec;border-top:3px solid #00D929;border-radius:12px;background:#fff;box-shadow:0 14px 34px -26px rgba(16,24,32,.35);transition:transform .25s,box-shadow .25s}
+.nf-card:hover{transform:translateY(-3px);box-shadow:0 22px 40px -24px rgba(16,24,32,.4)}
+.nf-no{display:block;margin:0 0 6px;font:700 .72rem var(--fx-b);letter-spacing:.16em;color:#00A81F}
+.nf-ch{margin:0 0 14px;font:700 1.08rem/1.3 var(--fx-b);color:#101820}
+@media(max-width:900px){.nf-grid{grid-template-columns:1fr;gap:24px}.nf-cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.nf-card{transition:none}.nf-card:hover{transform:none}}
+html body .nf-card .nf-ch{margin:0 0 14px;font:700 1.08rem/1.3 var(--fx-b);letter-spacing:0;text-transform:none;color:#101820}

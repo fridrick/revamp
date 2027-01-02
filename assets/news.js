@@ -60,20 +60,21 @@
     var d=el('a','nf-b','Download PDF');d.href=n.pdf;d.setAttribute('download','');
     var s=el('a','nf-b','Subscribe by email');s.href='#subscribe';
     act.appendChild(r);act.appendChild(d);act.appendChild(s);b.appendChild(act);
-    var side=el('div','nf-side');
     var kws=(n.keywords||'').split(',').map(function(x){return x.trim();}).filter(function(x){return x&&!/fridrick|trust brief/i.test(x);}).slice(0,6);
     if(kws.length){
-      side.appendChild(el('h4','nf-h','Topics in this issue'));
-      var ul=el('ul','nf-chips');kws.forEach(function(k){ul.appendChild(el('li',null,k));});side.appendChild(ul);
+      var tw=el('div','nf-topics');tw.appendChild(el('h4','nf-h','Topics in this issue'));
+      var ul=el('ul','nf-chips');kws.forEach(function(k){ul.appendChild(el('li',null,k));});tw.appendChild(ul);b.appendChild(tw);
     }
-    [['What it covers',['Security review and questionnaire delays in enterprise deals','Who should own each cyber risk, and what a good answer looks like','Regulation dates that affect buyers, such as DPDP and the EU AI Act']],
-     ['Why leaders read it',['Turns cyber risk into a business decision, not a technical report','A short read that a CEO, CFO or board member can act on','Points to the evidence a buyer or investor will ask for']],
-     ['For sales and buyers',['Sales: fewer stalled deals and faster answers to security questions','Buyers: what to ask a vendor and what good evidence looks like'],],
-     ['Format',['Monthly, one short issue, for founders, CTOs, CFOs and first-time CISOs']]].forEach(function(s){
-      side.appendChild(el('h4','nf-h',s[0]));
-      var fl=el('ul','nf-facts');s[1].forEach(function(x){fl.appendChild(el('li',null,x));});side.appendChild(fl);
+    b.appendChild(el('p','nf-fmt','Monthly \u00B7 one short issue \u00B7 for founders, CTOs, CFOs and first-time CISOs'));
+    var cards=el('div','nf-cards');
+    [['01','What it covers',['Security review and questionnaire delays in enterprise deals','Who should own each cyber risk, and what a good answer looks like','Regulation dates that affect buyers, such as DPDP and the EU AI Act']],
+     ['02','Why leaders read it',['Turns cyber risk into a business decision, not a technical report','A short read that a CEO, CFO or board member can act on','Points to the evidence a buyer or investor will ask for']],
+     ['03','For sales and buyers',['Sales: fewer stalled deals and faster answers to security questions','Buyers: what to ask a vendor and what good evidence looks like']]].forEach(function(s){
+      var cd=el('div','nf-card');cd.appendChild(el('span','nf-no',s[0]));cd.appendChild(el('h4','nf-ch',s[1]));
+      var fl=el('ul','nf-facts');s[2].forEach(function(x){fl.appendChild(el('li',null,x));});cd.appendChild(fl);cards.appendChild(cd);
     });
-    g.appendChild(c);g.appendChild(b);g.appendChild(side);return g;
+    g.appendChild(c);g.appendChild(b);
+    var wrap=el('div','nf-wrap');wrap.appendChild(g);wrap.appendChild(cards);return wrap;
   }
   function mosaic(list,base){
     var w=el('section','ni-mos');w.setAttribute('aria-labelledby',NL.length?'niTabA':'niFeat');
